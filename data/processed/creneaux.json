@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T03:52:32+01:00",
+ "generated_at": "2026-12-09T20:13:14+01:00",
  "timezone": "Europe/Paris",
  "curve_sets": {
   "AROMEIFS": {
@@ -7,488 +7,520 @@
     "2026-12-09": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 12,
+     "mean_max_kt": 9,
      "mean_max_at": "2026-12-09T20:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-09T20:00"
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-09T10:00"
     },
     "2026-12-10": {
      "slot_start_h": 8,
      "slot_end_h": 20,
      "mean_max_kt": 20,
-     "mean_max_at": "2026-12-10T17:00",
-     "gust_max_kt": 25,
-     "gust_max_at": "2026-12-10T18:00"
+     "mean_max_at": "2026-12-10T18:00",
+     "gust_max_kt": 26,
+     "gust_max_at": "2026-12-10T19:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-11T16:00",
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-11T08:00",
      "gust_max_kt": 11,
-     "gust_max_at": "2026-12-11T17:00"
+     "gust_max_at": "2026-12-11T12:00"
     },
     "2026-12-12": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
+     "mean_max_kt": 7,
      "mean_max_at": "2026-12-12T08:00",
-     "gust_max_kt": 11,
+     "gust_max_kt": 10,
      "gust_max_at": "2026-12-12T08:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-13T13:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-13T15:00"
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-13T19:00",
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-13T19:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-14T13:00",
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-14T08:00",
      "gust_max_kt": 12,
-     "gust_max_at": "2026-12-14T20:00"
+     "gust_max_at": "2026-12-14T09:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-15T12:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-15T11:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-15T20:00",
+     "gust_max_kt": 6,
+     "gust_max_at": "2026-12-15T19:00"
     },
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-16T14:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-16T20:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-16T20:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 8,
      "mean_max_at": "2026-12-17T12:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-17T13:00"
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-17T12:00"
     },
     "2026-12-18": {
-     "slot_start_h": 14,
-     "slot_end_h": 20,
-     "mean_max_kt": 14,
-     "mean_max_at": "2026-12-18T20:00",
-     "gust_max_kt": 20,
-     "gust_max_at": "2026-12-18T20:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-18T14:00",
+     "gust_max_kt": 9,
+     "gust_max_at": "2026-12-18T13:00"
     },
     "2026-12-19": {
-     "slot_start_h": 8,
-     "slot_end_h": 20,
-     "mean_max_kt": 16,
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 9,
      "mean_max_at": "2026-12-19T20:00",
-     "gust_max_kt": 24,
+     "gust_max_kt": 13,
      "gust_max_at": "2026-12-19T20:00"
     },
     "2026-12-20": {
      "slot_start_h": 8,
      "slot_end_h": 20,
      "mean_max_kt": 14,
-     "mean_max_at": "2026-12-20T18:00",
-     "gust_max_kt": 35,
-     "gust_max_at": "2026-12-20T08:00"
+     "mean_max_at": "2026-12-20T09:00",
+     "gust_max_kt": 21,
+     "gust_max_at": "2026-12-20T12:00"
     },
     "2026-12-21": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-21T08:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-21T12:00"
+     "slot_start_h": 8,
+     "slot_end_h": 20,
+     "mean_max_kt": 17,
+     "mean_max_at": "2026-12-21T19:00",
+     "gust_max_kt": 28,
+     "gust_max_at": "2026-12-21T20:00"
     },
     "2026-12-22": {
-     "slot_start_h": 9,
+     "slot_start_h": 10,
      "slot_end_h": 20,
-     "mean_max_kt": 13,
+     "mean_max_kt": 15,
      "mean_max_at": "2026-12-22T14:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-22T14:00"
+     "gust_max_kt": 23,
+     "gust_max_at": "2026-12-22T13:00"
     },
     "2026-12-23": {
+     "slot_start_h": 12,
+     "slot_end_h": 20,
+     "mean_max_kt": 12,
+     "mean_max_at": "2026-12-23T15:00",
+     "gust_max_kt": 19,
+     "gust_max_at": "2026-12-23T08:00"
+    },
+    "2026-12-24": {
      "slot_start_h": 8,
      "slot_end_h": 13,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-23T08:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-23T08:00"
+     "mean_max_kt": 15,
+     "mean_max_at": "2026-12-24T13:00",
+     "gust_max_kt": 24,
+     "gust_max_at": "2026-12-24T13:00"
     }
    },
    "excenevex": {
     "2026-12-09": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
+     "mean_max_kt": 6,
      "mean_max_at": "2026-12-09T13:00",
-     "gust_max_kt": 8,
-     "gust_max_at": "2026-12-09T13:00"
+     "gust_max_kt": 9,
+     "gust_max_at": "2026-12-09T14:00"
     },
     "2026-12-10": {
      "slot_start_h": 14,
      "slot_end_h": 20,
-     "mean_max_kt": 17,
+     "mean_max_kt": 15,
      "mean_max_at": "2026-12-10T20:00",
-     "gust_max_kt": 26,
-     "gust_max_at": "2026-12-10T20:00"
+     "gust_max_kt": 23,
+     "gust_max_at": "2026-12-10T18:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-11T16:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-11T16:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-11T11:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-11T18:00"
     },
     "2026-12-12": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 8,
-     "mean_max_at": "2026-12-12T08:00",
-     "gust_max_kt": 13,
+     "mean_max_at": "2026-12-12T09:00",
+     "gust_max_kt": 12,
      "gust_max_at": "2026-12-12T08:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-13T16:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-13T18:00"
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-13T20:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-13T20:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-14T13:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-14T20:00"
+     "mean_max_kt": 11,
+     "mean_max_at": "2026-12-14T08:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-14T11:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 2,
      "mean_max_at": "2026-12-15T19:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-15T20:00"
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-15T19:00"
     },
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-16T08:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-16T12:00"
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-16T20:00",
+     "gust_max_kt": 9,
+     "gust_max_at": "2026-12-16T20:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 9,
-     "mean_max_at": "2026-12-17T09:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-17T12:00"
+     "mean_max_at": "2026-12-17T12:00",
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-17T15:00"
     },
     "2026-12-18": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-18T20:00",
-     "gust_max_kt": 20,
-     "gust_max_at": "2026-12-18T20:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-18T13:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-18T13:00"
     },
     "2026-12-19": {
-     "slot_start_h": 8,
-     "slot_end_h": 20,
-     "mean_max_kt": 22,
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 10,
      "mean_max_at": "2026-12-19T20:00",
-     "gust_max_kt": 29,
+     "gust_max_kt": 15,
      "gust_max_at": "2026-12-19T20:00"
     },
     "2026-12-20": {
      "slot_start_h": 8,
      "slot_end_h": 20,
-     "mean_max_kt": 17,
-     "mean_max_at": "2026-12-20T12:00",
-     "gust_max_kt": 41,
-     "gust_max_at": "2026-12-20T08:00"
+     "mean_max_kt": 19,
+     "mean_max_at": "2026-12-20T08:00",
+     "gust_max_kt": 27,
+     "gust_max_at": "2026-12-20T11:00"
     },
     "2026-12-21": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 13,
-     "mean_max_at": "2026-12-21T08:00",
-     "gust_max_kt": 19,
-     "gust_max_at": "2026-12-21T11:00"
+     "slot_start_h": 8,
+     "slot_end_h": 20,
+     "mean_max_kt": 21,
+     "mean_max_at": "2026-12-21T18:00",
+     "gust_max_kt": 31,
+     "gust_max_at": "2026-12-21T20:00"
     },
     "2026-12-22": {
-     "slot_start_h": 10,
+     "slot_start_h": 9,
      "slot_end_h": 20,
-     "mean_max_kt": 16,
-     "mean_max_at": "2026-12-22T15:00",
-     "gust_max_kt": 21,
-     "gust_max_at": "2026-12-22T20:00"
+     "mean_max_kt": 23,
+     "mean_max_at": "2026-12-22T14:00",
+     "gust_max_kt": 32,
+     "gust_max_at": "2026-12-22T15:00"
     },
     "2026-12-23": {
+     "slot_start_h": 12,
+     "slot_end_h": 20,
+     "mean_max_kt": 15,
+     "mean_max_at": "2026-12-23T20:00",
+     "gust_max_kt": 21,
+     "gust_max_at": "2026-12-23T20:00"
+    },
+    "2026-12-24": {
      "slot_start_h": 8,
      "slot_end_h": 13,
-     "mean_max_kt": 13,
-     "mean_max_at": "2026-12-23T08:00",
-     "gust_max_kt": 24,
-     "gust_max_at": "2026-12-23T08:00"
+     "mean_max_kt": 18,
+     "mean_max_at": "2026-12-24T08:00",
+     "gust_max_kt": 29,
+     "gust_max_at": "2026-12-24T13:00"
     }
    },
    "vengeron": {
     "2026-12-09": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-09T18:00",
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-09T19:00",
      "gust_max_kt": 9,
-     "gust_max_at": "2026-12-09T19:00"
+     "gust_max_at": "2026-12-09T10:00"
     },
     "2026-12-10": {
      "slot_start_h": 14,
      "slot_end_h": 20,
-     "mean_max_kt": 19,
+     "mean_max_kt": 16,
      "mean_max_at": "2026-12-10T20:00",
-     "gust_max_kt": 26,
+     "gust_max_kt": 23,
      "gust_max_at": "2026-12-10T20:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
+     "mean_max_kt": 10,
      "mean_max_at": "2026-12-11T16:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-11T14:00"
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-11T16:00"
     },
     "2026-12-12": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
+     "mean_max_kt": 5,
      "mean_max_at": "2026-12-12T08:00",
-     "gust_max_kt": 10,
+     "gust_max_kt": 8,
      "gust_max_at": "2026-12-12T08:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 8,
-     "mean_max_at": "2026-12-13T13:00",
+     "mean_max_at": "2026-12-13T20:00",
      "gust_max_kt": 12,
-     "gust_max_at": "2026-12-13T15:00"
+     "gust_max_at": "2026-12-13T20:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-14T13:00",
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-14T08:00",
      "gust_max_kt": 12,
-     "gust_max_at": "2026-12-14T20:00"
+     "gust_max_at": "2026-12-14T09:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-15T12:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-15T11:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-15T20:00",
+     "gust_max_kt": 6,
+     "gust_max_at": "2026-12-15T19:00"
     },
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-16T14:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-16T20:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-16T20:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 8,
      "mean_max_at": "2026-12-17T12:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-17T13:00"
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-17T12:00"
     },
     "2026-12-18": {
-     "slot_start_h": 14,
-     "slot_end_h": 20,
-     "mean_max_kt": 14,
-     "mean_max_at": "2026-12-18T20:00",
-     "gust_max_kt": 20,
-     "gust_max_at": "2026-12-18T20:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-18T14:00",
+     "gust_max_kt": 9,
+     "gust_max_at": "2026-12-18T13:00"
     },
     "2026-12-19": {
-     "slot_start_h": 8,
-     "slot_end_h": 20,
-     "mean_max_kt": 16,
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 9,
      "mean_max_at": "2026-12-19T20:00",
-     "gust_max_kt": 24,
+     "gust_max_kt": 13,
      "gust_max_at": "2026-12-19T20:00"
     },
     "2026-12-20": {
      "slot_start_h": 8,
      "slot_end_h": 20,
      "mean_max_kt": 14,
-     "mean_max_at": "2026-12-20T18:00",
-     "gust_max_kt": 35,
-     "gust_max_at": "2026-12-20T08:00"
+     "mean_max_at": "2026-12-20T09:00",
+     "gust_max_kt": 21,
+     "gust_max_at": "2026-12-20T12:00"
     },
     "2026-12-21": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-21T08:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-21T12:00"
+     "slot_start_h": 8,
+     "slot_end_h": 20,
+     "mean_max_kt": 17,
+     "mean_max_at": "2026-12-21T19:00",
+     "gust_max_kt": 28,
+     "gust_max_at": "2026-12-21T20:00"
     },
     "2026-12-22": {
-     "slot_start_h": 9,
+     "slot_start_h": 10,
      "slot_end_h": 20,
-     "mean_max_kt": 13,
+     "mean_max_kt": 15,
      "mean_max_at": "2026-12-22T14:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-22T14:00"
+     "gust_max_kt": 23,
+     "gust_max_at": "2026-12-22T13:00"
     },
     "2026-12-23": {
+     "slot_start_h": 12,
+     "slot_end_h": 20,
+     "mean_max_kt": 12,
+     "mean_max_at": "2026-12-23T15:00",
+     "gust_max_kt": 19,
+     "gust_max_at": "2026-12-23T08:00"
+    },
+    "2026-12-24": {
      "slot_start_h": 8,
      "slot_end_h": 13,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-23T08:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-23T08:00"
+     "mean_max_kt": 15,
+     "mean_max_at": "2026-12-24T13:00",
+     "gust_max_kt": 24,
+     "gust_max_at": "2026-12-24T13:00"
     }
    },
    "hermance": {
     "2026-12-09": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 11,
+     "mean_max_kt": 9,
      "mean_max_at": "2026-12-09T20:00",
-     "gust_max_kt": 14,
+     "gust_max_kt": 12,
      "gust_max_at": "2026-12-09T20:00"
     },
     "2026-12-10": {
      "slot_start_h": 13,
      "slot_end_h": 20,
-     "mean_max_kt": 20,
-     "mean_max_at": "2026-12-10T20:00",
-     "gust_max_kt": 26,
-     "gust_max_at": "2026-12-10T20:00"
+     "mean_max_kt": 18,
+     "mean_max_at": "2026-12-10T18:00",
+     "gust_max_kt": 24,
+     "gust_max_at": "2026-12-10T19:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-11T16:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-11T14:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-11T10:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-11T18:00"
     },
     "2026-12-12": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
+     "mean_max_kt": 5,
      "mean_max_at": "2026-12-12T08:00",
-     "gust_max_kt": 10,
+     "gust_max_kt": 8,
      "gust_max_at": "2026-12-12T08:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 8,
-     "mean_max_at": "2026-12-13T13:00",
+     "mean_max_at": "2026-12-13T20:00",
      "gust_max_kt": 12,
-     "gust_max_at": "2026-12-13T15:00"
+     "gust_max_at": "2026-12-13T20:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-14T13:00",
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-14T08:00",
      "gust_max_kt": 12,
-     "gust_max_at": "2026-12-14T20:00"
+     "gust_max_at": "2026-12-14T09:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-15T12:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-15T11:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-15T20:00",
+     "gust_max_kt": 6,
+     "gust_max_at": "2026-12-15T19:00"
     },
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-16T14:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-16T20:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-16T20:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 8,
      "mean_max_at": "2026-12-17T12:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-17T13:00"
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-17T12:00"
     },
     "2026-12-18": {
-     "slot_start_h": 14,
-     "slot_end_h": 20,
-     "mean_max_kt": 14,
-     "mean_max_at": "2026-12-18T20:00",
-     "gust_max_kt": 20,
-     "gust_max_at": "2026-12-18T20:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-18T14:00",
+     "gust_max_kt": 9,
+     "gust_max_at": "2026-12-18T13:00"
     },
     "2026-12-19": {
-     "slot_start_h": 8,
-     "slot_end_h": 20,
-     "mean_max_kt": 16,
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 9,
      "mean_max_at": "2026-12-19T20:00",
-     "gust_max_kt": 24,
+     "gust_max_kt": 13,
      "gust_max_at": "2026-12-19T20:00"
     },
     "2026-12-20": {
      "slot_start_h": 8,
      "slot_end_h": 20,
      "mean_max_kt": 14,
-     "mean_max_at": "2026-12-20T18:00",
-     "gust_max_kt": 35,
-     "gust_max_at": "2026-12-20T08:00"
+     "mean_max_at": "2026-12-20T09:00",
+     "gust_max_kt": 21,
+     "gust_max_at": "2026-12-20T12:00"
     },
     "2026-12-21": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-21T08:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-21T12:00"
+     "slot_start_h": 8,
+     "slot_end_h": 20,
+     "mean_max_kt": 17,
+     "mean_max_at": "2026-12-21T19:00",
+     "gust_max_kt": 28,
+     "gust_max_at": "2026-12-21T20:00"
     },
     "2026-12-22": {
-     "slot_start_h": 9,
+     "slot_start_h": 10,
      "slot_end_h": 20,
-     "mean_max_kt": 13,
+     "mean_max_kt": 15,
      "mean_max_at": "2026-12-22T14:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-22T14:00"
+     "gust_max_kt": 23,
+     "gust_max_at": "2026-12-22T13:00"
     },
     "2026-12-23": {
+     "slot_start_h": 12,
+     "slot_end_h": 20,
+     "mean_max_kt": 12,
+     "mean_max_at": "2026-12-23T15:00",
+     "gust_max_kt": 19,
+     "gust_max_at": "2026-12-23T08:00"
+    },
+    "2026-12-24": {
      "slot_start_h": 8,
      "slot_end_h": 13,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-23T08:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-23T08:00"
+     "mean_max_kt": 15,
+     "mean_max_at": "2026-12-24T13:00",
+     "gust_max_kt": 24,
+     "gust_max_at": "2026-12-24T13:00"
     }
    },
    "plage_de_sevrier": {
@@ -496,462 +528,96 @@
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 5,
-     "mean_max_at": "2026-12-09T14:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-09T14:00"
-    },
-    "2026-12-10": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-10T19:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-10T19:00"
-    },
-    "2026-12-11": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-11T15:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-11T16:00"
-    },
-    "2026-12-12": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-12T16:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-12T16:00"
-    },
-    "2026-12-13": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-13T20:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-13T13:00"
-    },
-    "2026-12-14": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-14T13:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-14T10:00"
-    },
-    "2026-12-15": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-15T13:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-15T12:00"
-    },
-    "2026-12-16": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-16T20:00",
-     "gust_max_kt": 8,
-     "gust_max_at": "2026-12-16T18:00"
-    },
-    "2026-12-17": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-17T08:00",
-     "gust_max_kt": 8,
-     "gust_max_at": "2026-12-17T09:00"
-    },
-    "2026-12-18": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-18T19:00",
-     "gust_max_kt": 25,
-     "gust_max_at": "2026-12-18T20:00"
-    },
-    "2026-12-19": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-19T17:00",
-     "gust_max_kt": 19,
-     "gust_max_at": "2026-12-19T19:00"
-    },
-    "2026-12-20": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-20T09:00",
-     "gust_max_kt": 40,
-     "gust_max_at": "2026-12-20T08:00"
-    },
-    "2026-12-21": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-21T13:00",
-     "gust_max_kt": 20,
-     "gust_max_at": "2026-12-21T14:00"
-    },
-    "2026-12-22": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-22T19:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-22T18:00"
-    },
-    "2026-12-23": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-23T08:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-23T13:00"
-    }
-   },
-   "cap_des_seselets": {
-    "2026-12-09": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-09T14:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-09T14:00"
-    },
-    "2026-12-10": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-10T20:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-10T20:00"
-    },
-    "2026-12-11": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-11T14:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-11T15:00"
-    },
-    "2026-12-12": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-12T14:00",
-     "gust_max_kt": 8,
-     "gust_max_at": "2026-12-12T15:00"
-    },
-    "2026-12-13": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 1,
-     "mean_max_at": "2026-12-13T13:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-13T12:00"
-    },
-    "2026-12-14": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-14T19:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-14T19:00"
-    },
-    "2026-12-15": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 1,
-     "mean_max_at": "2026-12-15T20:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-15T08:00"
-    },
-    "2026-12-16": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-16T08:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-16T08:00"
-    },
-    "2026-12-17": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-17T09:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-17T17:00"
-    },
-    "2026-12-18": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-18T20:00",
-     "gust_max_kt": 19,
-     "gust_max_at": "2026-12-18T20:00"
-    },
-    "2026-12-19": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-19T12:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-19T08:00"
-    },
-    "2026-12-20": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-20T08:00",
-     "gust_max_kt": 40,
-     "gust_max_at": "2026-12-20T08:00"
-    },
-    "2026-12-21": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-21T13:00",
-     "gust_max_kt": 16,
-     "gust_max_at": "2026-12-21T15:00"
-    },
-    "2026-12-22": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-22T19:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-22T18:00"
-    },
-    "2026-12-23": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-23T08:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-23T08:00"
-    }
-   },
-   "parking_pre_rencontre": {
-    "2026-12-09": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 10,
      "mean_max_at": "2026-12-09T12:00",
-     "gust_max_kt": 22,
-     "gust_max_at": "2026-12-09T12:00"
-    },
-    "2026-12-10": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-10T10:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-10T11:00"
-    },
-    "2026-12-11": {
-     "slot_start_h": 12,
-     "slot_end_h": 15,
-     "mean_max_kt": 11,
-     "mean_max_at": "2026-12-11T13:00",
-     "gust_max_kt": 27,
-     "gust_max_at": "2026-12-11T13:00"
-    },
-    "2026-12-12": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-12T14:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-12T15:00"
-    },
-    "2026-12-13": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-13T13:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-13T15:00"
-    },
-    "2026-12-14": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-14T16:00",
-     "gust_max_kt": 30,
-     "gust_max_at": "2026-12-14T17:00"
-    },
-    "2026-12-15": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-15T13:00",
-     "gust_max_kt": 19,
-     "gust_max_at": "2026-12-15T08:00"
-    },
-    "2026-12-16": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-16T13:00"
-    },
-    "2026-12-17": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-17T20:00",
-     "gust_max_kt": 17,
-     "gust_max_at": "2026-12-17T20:00"
-    },
-    "2026-12-18": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-18T19:00",
-     "gust_max_kt": 16,
-     "gust_max_at": "2026-12-18T20:00"
-    },
-    "2026-12-19": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-19T20:00",
-     "gust_max_kt": 21,
-     "gust_max_at": "2026-12-19T19:00"
-    },
-    "2026-12-20": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-20T08:00",
-     "gust_max_kt": 33,
-     "gust_max_at": "2026-12-20T08:00"
-    },
-    "2026-12-21": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-21T13:00",
-     "gust_max_kt": 30,
-     "gust_max_at": "2026-12-21T14:00"
-    },
-    "2026-12-22": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 1,
-     "mean_max_at": "2026-12-22T08:00",
-     "gust_max_kt": 11,
-     "gust_max_at": "2026-12-22T08:00"
-    },
-    "2026-12-23": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-23T13:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-23T13:00"
-    }
-   },
-   "treffort": {
-    "2026-12-09": {
-     "slot_start_h": 11,
-     "slot_end_h": 14,
-     "mean_max_kt": 11,
-     "mean_max_at": "2026-12-09T12:00",
-     "gust_max_kt": 21,
+     "gust_max_kt": 7,
      "gust_max_at": "2026-12-09T13:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-10T13:00",
-     "gust_max_kt": 19,
-     "gust_max_at": "2026-12-10T14:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-10T15:00",
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-10T18:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-11T09:00",
-     "gust_max_kt": 24,
-     "gust_max_at": "2026-12-11T13:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-11T18:00",
+     "gust_max_kt": 9,
+     "gust_max_at": "2026-12-11T08:00"
     },
     "2026-12-12": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-12T08:00",
-     "gust_max_kt": 22,
-     "gust_max_at": "2026-12-12T08:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-12T20:00",
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-12T13:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 4,
-     "mean_max_at": "2026-12-13T14:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-13T16:00"
+     "mean_max_at": "2026-12-13T09:00",
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-13T10:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-14T16:00",
-     "gust_max_kt": 31,
-     "gust_max_at": "2026-12-14T17:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-14T10:00",
+     "gust_max_kt": 7,
+     "gust_max_at": "2026-12-14T20:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-15T13:00",
-     "gust_max_kt": 19,
-     "gust_max_at": "2026-12-15T08:00"
+     "mean_max_kt": 1,
+     "mean_max_at": "2026-12-15T09:00",
+     "gust_max_kt": 6,
+     "gust_max_at": "2026-12-15T14:00"
     },
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-16T20:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-16T14:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-16T15:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 3,
      "mean_max_at": "2026-12-17T20:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-17T20:00"
+     "gust_max_kt": 9,
+     "gust_max_at": "2026-12-17T08:00"
     },
     "2026-12-18": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-18T19:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-18T20:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-18T08:00",
+     "gust_max_kt": 9,
+     "gust_max_at": "2026-12-18T08:00"
     },
     "2026-12-19": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
+     "mean_max_kt": 2,
      "mean_max_at": "2026-12-19T20:00",
-     "gust_max_kt": 19,
-     "gust_max_at": "2026-12-19T19:00"
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-19T20:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-20T09:00",
-     "gust_max_kt": 34,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-20T13:00",
+     "gust_max_kt": 16,
      "gust_max_at": "2026-12-20T08:00"
     },
     "2026-12-21": {
@@ -959,146 +625,552 @@
      "slot_end_h": null,
      "mean_max_kt": 7,
      "mean_max_at": "2026-12-21T14:00",
-     "gust_max_kt": 28,
-     "gust_max_at": "2026-12-21T15:00"
+     "gust_max_kt": 21,
+     "gust_max_at": "2026-12-21T17:00"
     },
     "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-22T08:00",
-     "gust_max_kt": 11,
-     "gust_max_at": "2026-12-22T08:00"
+     "mean_max_kt": 11,
+     "mean_max_at": "2026-12-22T13:00",
+     "gust_max_kt": 31,
+     "gust_max_at": "2026-12-22T16:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-23T13:00",
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-23T08:00",
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-23T09:00"
+    },
+    "2026-12-24": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-24T08:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-24T13:00"
+    }
+   },
+   "cap_des_seselets": {
+    "2026-12-09": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-09T13:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-09T14:00"
+    },
+    "2026-12-10": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-10T19:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-10T19:00"
+    },
+    "2026-12-11": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-11T08:00",
      "gust_max_kt": 15,
-     "gust_max_at": "2026-12-23T13:00"
+     "gust_max_at": "2026-12-11T08:00"
+    },
+    "2026-12-12": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-12T15:00",
+     "gust_max_kt": 6,
+     "gust_max_at": "2026-12-12T15:00"
+    },
+    "2026-12-13": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-13T09:00",
+     "gust_max_kt": 3,
+     "gust_max_at": "2026-12-13T09:00"
+    },
+    "2026-12-14": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-14T13:00",
+     "gust_max_kt": 7,
+     "gust_max_at": "2026-12-14T14:00"
+    },
+    "2026-12-15": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-15T10:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-15T13:00"
+    },
+    "2026-12-16": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-16T13:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-16T17:00"
+    },
+    "2026-12-17": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-17T08:00",
+     "gust_max_kt": 9,
+     "gust_max_at": "2026-12-17T12:00"
+    },
+    "2026-12-18": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-18T13:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-18T17:00"
+    },
+    "2026-12-19": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-19T14:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-19T18:00"
+    },
+    "2026-12-20": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-20T14:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-20T20:00"
+    },
+    "2026-12-21": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-21T14:00",
+     "gust_max_kt": 29,
+     "gust_max_at": "2026-12-21T19:00"
+    },
+    "2026-12-22": {
+     "slot_start_h": 12,
+     "slot_end_h": 15,
+     "mean_max_kt": 11,
+     "mean_max_at": "2026-12-22T13:00",
+     "gust_max_kt": 37,
+     "gust_max_at": "2026-12-22T15:00"
+    },
+    "2026-12-23": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-23T20:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-23T18:00"
+    },
+    "2026-12-24": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-24T08:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-24T08:00"
+    }
+   },
+   "parking_pre_rencontre": {
+    "2026-12-09": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-09T13:00",
+     "gust_max_kt": 22,
+     "gust_max_at": "2026-12-09T13:00"
+    },
+    "2026-12-10": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-10T12:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-10T13:00"
+    },
+    "2026-12-11": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-11T14:00",
+     "gust_max_kt": 30,
+     "gust_max_at": "2026-12-11T08:00"
+    },
+    "2026-12-12": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-12T13:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-12T08:00"
+    },
+    "2026-12-13": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-13T14:00",
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-13T14:00"
+    },
+    "2026-12-14": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-14T15:00",
+     "gust_max_kt": 28,
+     "gust_max_at": "2026-12-14T16:00"
+    },
+    "2026-12-15": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-15T10:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-15T08:00"
+    },
+    "2026-12-16": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-16T13:00",
+     "gust_max_kt": 18,
+     "gust_max_at": "2026-12-16T19:00"
+    },
+    "2026-12-17": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-17T13:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-17T08:00"
+    },
+    "2026-12-18": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-18T13:00",
+     "gust_max_kt": 21,
+     "gust_max_at": "2026-12-18T16:00"
+    },
+    "2026-12-19": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-19T13:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-19T16:00"
+    },
+    "2026-12-20": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-20T19:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-20T08:00"
+    },
+    "2026-12-21": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-21T19:00",
+     "gust_max_kt": 19,
+     "gust_max_at": "2026-12-21T19:00"
+    },
+    "2026-12-22": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-22T10:00",
+     "gust_max_kt": 17,
+     "gust_max_at": "2026-12-22T13:00"
+    },
+    "2026-12-23": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-23T19:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-23T20:00"
+    },
+    "2026-12-24": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-24T13:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-24T13:00"
+    }
+   },
+   "treffort": {
+    "2026-12-09": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 12,
+     "mean_max_at": "2026-12-09T13:00",
+     "gust_max_kt": 21,
+     "gust_max_at": "2026-12-09T13:00"
+    },
+    "2026-12-10": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-10T09:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-10T13:00"
+    },
+    "2026-12-11": {
+     "slot_start_h": 8,
+     "slot_end_h": 19,
+     "mean_max_kt": 13,
+     "mean_max_at": "2026-12-11T10:00",
+     "gust_max_kt": 27,
+     "gust_max_at": "2026-12-11T09:00"
+    },
+    "2026-12-12": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-12T08:00",
+     "gust_max_kt": 21,
+     "gust_max_at": "2026-12-12T08:00"
+    },
+    "2026-12-13": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-13T16:00",
+     "gust_max_kt": 21,
+     "gust_max_at": "2026-12-13T14:00"
+    },
+    "2026-12-14": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-14T14:00",
+     "gust_max_kt": 28,
+     "gust_max_at": "2026-12-14T16:00"
+    },
+    "2026-12-15": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-15T10:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-15T08:00"
+    },
+    "2026-12-16": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-16T13:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-16T20:00"
+    },
+    "2026-12-17": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-17T20:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-17T08:00"
+    },
+    "2026-12-18": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-18T13:00",
+     "gust_max_kt": 19,
+     "gust_max_at": "2026-12-18T15:00"
+    },
+    "2026-12-19": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-19T13:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-19T16:00"
+    },
+    "2026-12-20": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-20T18:00",
+     "gust_max_kt": 17,
+     "gust_max_at": "2026-12-20T08:00"
+    },
+    "2026-12-21": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-21T12:00",
+     "gust_max_kt": 23,
+     "gust_max_at": "2026-12-21T19:00"
+    },
+    "2026-12-22": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-22T10:00",
+     "gust_max_kt": 18,
+     "gust_max_at": "2026-12-22T13:00"
+    },
+    "2026-12-23": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-23T08:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-23T20:00"
+    },
+    "2026-12-24": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-24T13:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-24T08:00"
     }
    },
    "portes_les_valence": {
     "2026-12-09": {
      "slot_start_h": 8,
-     "slot_end_h": 16,
+     "slot_end_h": 17,
      "mean_max_kt": 14,
-     "mean_max_at": "2026-12-09T12:00",
-     "gust_max_kt": 26,
-     "gust_max_at": "2026-12-09T12:00"
+     "mean_max_at": "2026-12-09T11:00",
+     "gust_max_kt": 24,
+     "gust_max_at": "2026-12-09T11:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-10T12:00",
-     "gust_max_kt": 16,
-     "gust_max_at": "2026-12-10T12:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-10T08:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-10T08:00"
     },
     "2026-12-11": {
-     "slot_start_h": 8,
+     "slot_start_h": 10,
      "slot_end_h": 20,
-     "mean_max_kt": 15,
+     "mean_max_kt": 14,
      "mean_max_at": "2026-12-11T14:00",
-     "gust_max_kt": 24,
+     "gust_max_kt": 26,
      "gust_max_at": "2026-12-11T14:00"
     },
     "2026-12-12": {
      "slot_start_h": 8,
      "slot_end_h": 20,
      "mean_max_kt": 15,
-     "mean_max_at": "2026-12-12T18:00",
-     "gust_max_kt": 24,
-     "gust_max_at": "2026-12-12T08:00"
+     "mean_max_at": "2026-12-12T12:00",
+     "gust_max_kt": 23,
+     "gust_max_at": "2026-12-12T12:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-13T13:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-13T13:00"
+     "mean_max_kt": 11,
+     "mean_max_at": "2026-12-13T15:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-13T15:00"
     },
     "2026-12-14": {
-     "slot_start_h": 12,
+     "slot_start_h": 13,
      "slot_end_h": 18,
-     "mean_max_kt": 13,
-     "mean_max_at": "2026-12-14T20:00",
-     "gust_max_kt": 30,
-     "gust_max_at": "2026-12-14T20:00"
+     "mean_max_kt": 11,
+     "mean_max_at": "2026-12-14T16:00",
+     "gust_max_kt": 25,
+     "gust_max_at": "2026-12-14T16:00"
     },
     "2026-12-15": {
-     "slot_start_h": 10,
-     "slot_end_h": 20,
+     "slot_start_h": null,
+     "slot_end_h": null,
      "mean_max_kt": 11,
-     "mean_max_at": "2026-12-15T15:00",
-     "gust_max_kt": 26,
-     "gust_max_at": "2026-12-15T14:00"
+     "mean_max_at": "2026-12-15T11:00",
+     "gust_max_kt": 24,
+     "gust_max_at": "2026-12-15T12:00"
     },
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-16T14:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-16T18:00"
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-16T13:00",
+     "gust_max_kt": 25,
+     "gust_max_at": "2026-12-16T15:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-17T18:00",
-     "gust_max_kt": 22,
-     "gust_max_at": "2026-12-17T19:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-17T13:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-17T16:00"
     },
     "2026-12-18": {
-     "slot_start_h": 16,
-     "slot_end_h": 20,
-     "mean_max_kt": 13,
-     "mean_max_at": "2026-12-18T20:00",
-     "gust_max_kt": 26,
-     "gust_max_at": "2026-12-18T20:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-18T13:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-18T17:00"
     },
     "2026-12-19": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-19T20:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-19T08:00"
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 22,
+     "gust_max_at": "2026-12-19T16:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-20T12:00",
-     "gust_max_kt": 17,
-     "gust_max_at": "2026-12-20T15:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-20T08:00",
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-20T08:00"
     },
     "2026-12-21": {
-     "slot_start_h": 9,
-     "slot_end_h": 17,
-     "mean_max_kt": 13,
-     "mean_max_at": "2026-12-21T13:00",
-     "gust_max_kt": 30,
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-21T12:00",
+     "gust_max_kt": 23,
      "gust_max_at": "2026-12-21T16:00"
     },
     "2026-12-22": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-22T14:00",
-     "gust_max_kt": 11,
-     "gust_max_at": "2026-12-22T08:00"
+     "slot_start_h": 8,
+     "slot_end_h": 14,
+     "mean_max_kt": 12,
+     "mean_max_at": "2026-12-22T11:00",
+     "gust_max_kt": 27,
+     "gust_max_at": "2026-12-22T14:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-23T09:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-23T13:00"
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-23T12:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-23T17:00"
+    },
+    "2026-12-24": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-24T13:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-24T13:00"
     }
    },
    "roche_de_glun": {
@@ -1106,121 +1178,129 @@
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 7,
-     "mean_max_at": "2026-12-09T19:00",
-     "gust_max_kt": 14,
-     "gust_max_at": "2026-12-09T13:00"
+     "mean_max_at": "2026-12-09T18:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-09T18:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-10T08:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-10T09:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-10T10:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-10T10:00"
     },
     "2026-12-11": {
-     "slot_start_h": 8,
-     "slot_end_h": 20,
-     "mean_max_kt": 13,
-     "mean_max_at": "2026-12-11T14:00",
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 11,
+     "mean_max_at": "2026-12-11T20:00",
      "gust_max_kt": 21,
      "gust_max_at": "2026-12-11T14:00"
     },
     "2026-12-12": {
-     "slot_start_h": 16,
-     "slot_end_h": 20,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-12T19:00",
+     "slot_start_h": 12,
+     "slot_end_h": 16,
+     "mean_max_kt": 11,
+     "mean_max_at": "2026-12-12T08:00",
      "gust_max_kt": 20,
      "gust_max_at": "2026-12-12T08:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-13T12:00",
-     "gust_max_kt": 14,
-     "gust_max_at": "2026-12-13T13:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-13T09:00",
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-13T08:00"
     },
     "2026-12-14": {
-     "slot_start_h": 13,
-     "slot_end_h": 16,
-     "mean_max_kt": 11,
-     "mean_max_at": "2026-12-14T14:00",
-     "gust_max_kt": 25,
-     "gust_max_at": "2026-12-14T20:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-14T16:00",
+     "gust_max_kt": 21,
+     "gust_max_at": "2026-12-14T16:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-15T08:00",
-     "gust_max_kt": 24,
-     "gust_max_at": "2026-12-15T13:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-15T10:00",
+     "gust_max_kt": 18,
+     "gust_max_at": "2026-12-15T14:00"
     },
     "2026-12-16": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-16T19:00"
+     "slot_start_h": 9,
+     "slot_end_h": 20,
+     "mean_max_kt": 13,
+     "mean_max_at": "2026-12-16T14:00",
+     "gust_max_kt": 28,
+     "gust_max_at": "2026-12-16T15:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-17T19:00",
-     "gust_max_kt": 20,
-     "gust_max_at": "2026-12-17T20:00"
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-17T13:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-17T08:00"
     },
     "2026-12-18": {
-     "slot_start_h": 16,
-     "slot_end_h": 20,
-     "mean_max_kt": 15,
-     "mean_max_at": "2026-12-18T20:00",
-     "gust_max_kt": 31,
-     "gust_max_at": "2026-12-18T20:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-18T11:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-18T17:00"
     },
     "2026-12-19": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-19T20:00",
-     "gust_max_kt": 21,
-     "gust_max_at": "2026-12-19T08:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 19,
+     "gust_max_at": "2026-12-19T14:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
+     "mean_max_kt": 12,
      "mean_max_at": "2026-12-20T08:00",
-     "gust_max_kt": 14,
+     "gust_max_kt": 28,
      "gust_max_at": "2026-12-20T08:00"
     },
     "2026-12-21": {
-     "slot_start_h": 10,
-     "slot_end_h": 15,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-21T13:00",
-     "gust_max_kt": 27,
-     "gust_max_at": "2026-12-21T16:00"
-    },
-    "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-22T15:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-22T18:00"
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-21T12:00",
+     "gust_max_kt": 25,
+     "gust_max_at": "2026-12-21T14:00"
+    },
+    "2026-12-22": {
+     "slot_start_h": 8,
+     "slot_end_h": 15,
+     "mean_max_kt": 15,
+     "mean_max_at": "2026-12-22T10:00",
+     "gust_max_kt": 31,
+     "gust_max_at": "2026-12-22T13:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-23T13:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-23T13:00"
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-23T12:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-23T16:00"
+    },
+    "2026-12-24": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-24T13:00",
+     "gust_max_kt": 18,
+     "gust_max_at": "2026-12-24T13:00"
     }
    },
    "cruas": {
@@ -1228,121 +1308,129 @@
      "slot_start_h": 8,
      "slot_end_h": 17,
      "mean_max_kt": 18,
-     "mean_max_at": "2026-12-09T15:00",
-     "gust_max_kt": 37,
-     "gust_max_at": "2026-12-09T15:00"
+     "mean_max_at": "2026-12-09T12:00",
+     "gust_max_kt": 36,
+     "gust_max_at": "2026-12-09T13:00"
     },
     "2026-12-10": {
-     "slot_start_h": 11,
-     "slot_end_h": 15,
+     "slot_start_h": null,
+     "slot_end_h": null,
      "mean_max_kt": 11,
-     "mean_max_at": "2026-12-10T12:00",
-     "gust_max_kt": 22,
-     "gust_max_at": "2026-12-10T12:00"
+     "mean_max_at": "2026-12-10T14:00",
+     "gust_max_kt": 21,
+     "gust_max_at": "2026-12-10T14:00"
     },
     "2026-12-11": {
-     "slot_start_h": 9,
-     "slot_end_h": 20,
-     "mean_max_kt": 15,
-     "mean_max_at": "2026-12-11T16:00",
-     "gust_max_kt": 29,
+     "slot_start_h": 12,
+     "slot_end_h": 18,
+     "mean_max_kt": 14,
+     "mean_max_at": "2026-12-11T15:00",
+     "gust_max_kt": 28,
      "gust_max_at": "2026-12-11T15:00"
     },
     "2026-12-12": {
      "slot_start_h": 8,
      "slot_end_h": 20,
-     "mean_max_kt": 15,
-     "mean_max_at": "2026-12-12T09:00",
-     "gust_max_kt": 30,
-     "gust_max_at": "2026-12-12T14:00"
+     "mean_max_kt": 14,
+     "mean_max_at": "2026-12-12T16:00",
+     "gust_max_kt": 29,
+     "gust_max_at": "2026-12-12T08:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 9,
-     "mean_max_at": "2026-12-13T08:00",
-     "gust_max_kt": 22,
-     "gust_max_at": "2026-12-13T08:00"
+     "mean_max_at": "2026-12-13T15:00",
+     "gust_max_kt": 19,
+     "gust_max_at": "2026-12-13T16:00"
     },
     "2026-12-14": {
      "slot_start_h": 14,
-     "slot_end_h": 18,
+     "slot_end_h": 20,
      "mean_max_kt": 11,
-     "mean_max_at": "2026-12-14T20:00",
-     "gust_max_kt": 28,
-     "gust_max_at": "2026-12-14T20:00"
+     "mean_max_at": "2026-12-14T16:00",
+     "gust_max_kt": 27,
+     "gust_max_at": "2026-12-14T19:00"
     },
     "2026-12-15": {
      "slot_start_h": 8,
-     "slot_end_h": 19,
-     "mean_max_kt": 14,
-     "mean_max_at": "2026-12-15T13:00",
-     "gust_max_kt": 31,
-     "gust_max_at": "2026-12-15T15:00"
+     "slot_end_h": 12,
+     "mean_max_kt": 12,
+     "mean_max_at": "2026-12-15T10:00",
+     "gust_max_kt": 27,
+     "gust_max_at": "2026-12-15T08:00"
     },
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-16T14:00",
-     "gust_max_kt": 13,
-     "gust_max_at": "2026-12-16T08:00"
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-16T13:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-16T19:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-17T18:00",
-     "gust_max_kt": 24,
-     "gust_max_at": "2026-12-17T17:00"
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-17T13:00",
+     "gust_max_kt": 19,
+     "gust_max_at": "2026-12-17T08:00"
     },
     "2026-12-18": {
-     "slot_start_h": 17,
-     "slot_end_h": 20,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-18T19:00",
-     "gust_max_kt": 26,
-     "gust_max_at": "2026-12-18T20:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-18T13:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-18T18:00"
     },
     "2026-12-19": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-19T19:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-19T08:00"
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 24,
+     "gust_max_at": "2026-12-19T15:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-20T09:00",
-     "gust_max_kt": 22,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-20T13:00",
+     "gust_max_kt": 16,
      "gust_max_at": "2026-12-20T08:00"
     },
     "2026-12-21": {
-     "slot_start_h": 10,
-     "slot_end_h": 17,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-21T13:00",
-     "gust_max_kt": 30,
-     "gust_max_at": "2026-12-21T17:00"
-    },
-    "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-22T14:00",
-     "gust_max_kt": 16,
-     "gust_max_at": "2026-12-22T08:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-21T13:00",
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-21T16:00"
+    },
+    "2026-12-22": {
+     "slot_start_h": 10,
+     "slot_end_h": 15,
+     "mean_max_kt": 13,
+     "mean_max_at": "2026-12-22T13:00",
+     "gust_max_kt": 30,
+     "gust_max_at": "2026-12-22T15:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-23T13:00",
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-23T12:00",
      "gust_max_kt": 14,
-     "gust_max_at": "2026-12-23T13:00"
+     "gust_max_at": "2026-12-23T19:00"
+    },
+    "2026-12-24": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-24T13:00",
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-24T13:00"
     }
    },
    "st_alban_du_rhone": {
@@ -1350,121 +1438,129 @@
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 6,
-     "mean_max_at": "2026-12-09T10:00",
+     "mean_max_at": "2026-12-09T09:00",
      "gust_max_kt": 12,
-     "gust_max_at": "2026-12-09T10:00"
+     "gust_max_at": "2026-12-09T08:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-10T20:00",
-     "gust_max_kt": 5,
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-10T17:00",
+     "gust_max_kt": 4,
      "gust_max_at": "2026-12-10T16:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-11T09:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-11T12:00"
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-11T14:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-11T08:00"
     },
     "2026-12-12": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 10,
-     "mean_max_at": "2026-12-12T12:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-12T13:00"
+     "mean_max_at": "2026-12-12T14:00",
+     "gust_max_kt": 17,
+     "gust_max_at": "2026-12-12T14:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 2,
-     "mean_max_at": "2026-12-13T13:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-13T14:00"
+     "mean_max_at": "2026-12-13T14:00",
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-13T20:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 5,
-     "mean_max_at": "2026-12-14T20:00",
-     "gust_max_kt": 16,
-     "gust_max_at": "2026-12-14T20:00"
+     "mean_max_at": "2026-12-14T15:00",
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-14T16:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-15T13:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-15T17:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-15T11:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-15T14:00"
     },
     "2026-12-16": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-16T12:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-16T16:00"
+     "slot_start_h": 11,
+     "slot_end_h": 20,
+     "mean_max_kt": 13,
+     "mean_max_at": "2026-12-16T15:00",
+     "gust_max_kt": 29,
+     "gust_max_at": "2026-12-16T17:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-17T18:00",
-     "gust_max_kt": 19,
-     "gust_max_at": "2026-12-17T20:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-17T12:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-17T08:00"
     },
     "2026-12-18": {
-     "slot_start_h": 17,
-     "slot_end_h": 20,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-18T20:00",
-     "gust_max_kt": 29,
-     "gust_max_at": "2026-12-18T20:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-18T13:00",
+     "gust_max_kt": 22,
+     "gust_max_at": "2026-12-18T16:00"
     },
     "2026-12-19": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-19T19:00",
-     "gust_max_kt": 22,
-     "gust_max_at": "2026-12-19T20:00"
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-19T15:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
+     "mean_max_kt": 7,
      "mean_max_at": "2026-12-20T08:00",
-     "gust_max_kt": 19,
+     "gust_max_kt": 24,
      "gust_max_at": "2026-12-20T08:00"
     },
     "2026-12-21": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-21T13:00",
-     "gust_max_kt": 25,
-     "gust_max_at": "2026-12-21T16:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-21T12:00",
+     "gust_max_kt": 22,
+     "gust_max_at": "2026-12-21T17:00"
     },
     "2026-12-22": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-22T14:00",
-     "gust_max_kt": 16,
-     "gust_max_at": "2026-12-22T18:00"
+     "slot_start_h": 8,
+     "slot_end_h": 13,
+     "mean_max_kt": 14,
+     "mean_max_at": "2026-12-22T08:00",
+     "gust_max_kt": 34,
+     "gust_max_at": "2026-12-22T11:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-23T13:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-23T13:00"
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-23T12:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-23T14:00"
+    },
+    "2026-12-24": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-24T13:00",
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-24T13:00"
     }
    },
    "pont_de_chavanay": {
@@ -1472,216 +1568,224 @@
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 7,
-     "mean_max_at": "2026-12-09T09:00",
-     "gust_max_kt": 13,
-     "gust_max_at": "2026-12-09T10:00"
+     "mean_max_at": "2026-12-09T08:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-09T08:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 2,
-     "mean_max_at": "2026-12-10T20:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-10T17:00"
+     "mean_max_at": "2026-12-10T09:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-10T16:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-11T09:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-11T12:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-11T14:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-11T08:00"
     },
     "2026-12-12": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 10,
-     "mean_max_at": "2026-12-12T12:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-12T13:00"
+     "mean_max_at": "2026-12-12T14:00",
+     "gust_max_kt": 17,
+     "gust_max_at": "2026-12-12T14:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 2,
-     "mean_max_at": "2026-12-13T13:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-13T14:00"
+     "mean_max_at": "2026-12-13T14:00",
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-13T20:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 5,
-     "mean_max_at": "2026-12-14T20:00",
-     "gust_max_kt": 16,
-     "gust_max_at": "2026-12-14T20:00"
+     "mean_max_at": "2026-12-14T15:00",
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-14T16:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-15T13:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-15T17:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-15T11:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-15T14:00"
     },
     "2026-12-16": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-16T12:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-16T16:00"
+     "slot_start_h": 11,
+     "slot_end_h": 20,
+     "mean_max_kt": 13,
+     "mean_max_at": "2026-12-16T15:00",
+     "gust_max_kt": 29,
+     "gust_max_at": "2026-12-16T17:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-17T18:00",
-     "gust_max_kt": 19,
-     "gust_max_at": "2026-12-17T20:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-17T12:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-17T08:00"
     },
     "2026-12-18": {
-     "slot_start_h": 17,
-     "slot_end_h": 20,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-18T20:00",
-     "gust_max_kt": 29,
-     "gust_max_at": "2026-12-18T20:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-18T13:00",
+     "gust_max_kt": 22,
+     "gust_max_at": "2026-12-18T16:00"
     },
     "2026-12-19": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-19T19:00",
-     "gust_max_kt": 22,
-     "gust_max_at": "2026-12-19T20:00"
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-19T15:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
+     "mean_max_kt": 7,
      "mean_max_at": "2026-12-20T08:00",
-     "gust_max_kt": 19,
+     "gust_max_kt": 24,
      "gust_max_at": "2026-12-20T08:00"
     },
     "2026-12-21": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-21T13:00",
-     "gust_max_kt": 25,
-     "gust_max_at": "2026-12-21T16:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-21T12:00",
+     "gust_max_kt": 22,
+     "gust_max_at": "2026-12-21T17:00"
     },
     "2026-12-22": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-22T14:00",
-     "gust_max_kt": 16,
-     "gust_max_at": "2026-12-22T18:00"
+     "slot_start_h": 8,
+     "slot_end_h": 13,
+     "mean_max_kt": 14,
+     "mean_max_at": "2026-12-22T08:00",
+     "gust_max_kt": 34,
+     "gust_max_at": "2026-12-22T11:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-23T13:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-23T13:00"
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-23T12:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-23T14:00"
+    },
+    "2026-12-24": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-24T13:00",
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-24T13:00"
     }
    },
    "loire_sur_rhone": {
     "2026-12-09": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-09T09:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-09T10:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-09T16:00",
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-09T08:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-10T16:00",
-     "gust_max_kt": 11,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-10T19:00",
+     "gust_max_kt": 12,
      "gust_max_at": "2026-12-10T20:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-11T15:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-11T16:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-11T13:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-11T13:00"
     },
     "2026-12-12": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-12T08:00",
-     "gust_max_kt": 13,
-     "gust_max_at": "2026-12-12T08:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-12T14:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-12T14:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 2,
-     "mean_max_at": "2026-12-13T13:00",
-     "gust_max_kt": 8,
-     "gust_max_at": "2026-12-13T15:00"
+     "mean_max_at": "2026-12-13T09:00",
+     "gust_max_kt": 3,
+     "gust_max_at": "2026-12-13T16:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 3,
-     "mean_max_at": "2026-12-14T20:00",
-     "gust_max_kt": 8,
-     "gust_max_at": "2026-12-14T20:00"
+     "mean_max_at": "2026-12-14T16:00",
+     "gust_max_kt": 6,
+     "gust_max_at": "2026-12-14T17:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-15T13:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-15T13:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-15T20:00",
+     "gust_max_kt": 6,
+     "gust_max_at": "2026-12-15T20:00"
     },
     "2026-12-16": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-16T16:00"
+     "slot_start_h": 12,
+     "slot_end_h": 20,
+     "mean_max_kt": 13,
+     "mean_max_at": "2026-12-16T17:00",
+     "gust_max_kt": 26,
+     "gust_max_at": "2026-12-16T20:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-17T18:00",
-     "gust_max_kt": 20,
-     "gust_max_at": "2026-12-17T19:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-17T08:00",
+     "gust_max_kt": 21,
+     "gust_max_at": "2026-12-17T08:00"
     },
     "2026-12-18": {
-     "slot_start_h": 15,
-     "slot_end_h": 20,
-     "mean_max_kt": 17,
-     "mean_max_at": "2026-12-18T19:00",
-     "gust_max_kt": 35,
-     "gust_max_at": "2026-12-18T20:00"
+     "slot_start_h": 10,
+     "slot_end_h": 13,
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-18T12:00",
+     "gust_max_kt": 22,
+     "gust_max_at": "2026-12-18T17:00"
     },
     "2026-12-19": {
-     "slot_start_h": 16,
-     "slot_end_h": 20,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-19T18:00",
-     "gust_max_kt": 26,
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 13,
      "gust_max_at": "2026-12-19T20:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
+     "mean_max_kt": 8,
      "mean_max_at": "2026-12-20T08:00",
      "gust_max_kt": 27,
      "gust_max_at": "2026-12-20T08:00"
@@ -1690,25 +1794,33 @@
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 10,
-     "mean_max_at": "2026-12-21T12:00",
-     "gust_max_kt": 24,
-     "gust_max_at": "2026-12-21T15:00"
+     "mean_max_at": "2026-12-21T13:00",
+     "gust_max_kt": 22,
+     "gust_max_at": "2026-12-21T14:00"
     },
     "2026-12-22": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-22T15:00",
-     "gust_max_kt": 21,
-     "gust_max_at": "2026-12-22T18:00"
+     "slot_start_h": 8,
+     "slot_end_h": 11,
+     "mean_max_kt": 17,
+     "mean_max_at": "2026-12-22T08:00",
+     "gust_max_kt": 38,
+     "gust_max_at": "2026-12-22T11:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-23T13:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-23T12:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-23T10:00",
+     "gust_max_kt": 17,
+     "gust_max_at": "2026-12-23T18:00"
+    },
+    "2026-12-24": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-24T13:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-24T13:00"
     }
    },
    "st_cyr_sur_le_rhone": {
@@ -1716,121 +1828,129 @@
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 4,
-     "mean_max_at": "2026-12-09T09:00",
+     "mean_max_at": "2026-12-09T08:00",
      "gust_max_kt": 8,
-     "gust_max_at": "2026-12-09T10:00"
+     "gust_max_at": "2026-12-09T13:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-10T20:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-10T18:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-10T19:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-10T19:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-11T15:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-11T16:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-11T12:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-11T12:00"
     },
     "2026-12-12": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-12T08:00",
-     "gust_max_kt": 13,
-     "gust_max_at": "2026-12-12T08:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-12T14:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-12T14:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 2,
-     "mean_max_at": "2026-12-13T13:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-13T14:00"
+     "mean_max_at": "2026-12-13T09:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-13T20:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-14T13:00",
-     "gust_max_kt": 14,
-     "gust_max_at": "2026-12-14T20:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-14T15:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-14T17:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-15T13:00",
-     "gust_max_kt": 14,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-15T12:00",
+     "gust_max_kt": 10,
      "gust_max_at": "2026-12-15T14:00"
     },
     "2026-12-16": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-16T12:00",
-     "gust_max_kt": 9,
+     "slot_start_h": 11,
+     "slot_end_h": 20,
+     "mean_max_kt": 13,
+     "mean_max_at": "2026-12-16T16:00",
+     "gust_max_kt": 28,
      "gust_max_at": "2026-12-16T15:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-17T16:00",
-     "gust_max_kt": 20,
-     "gust_max_at": "2026-12-17T20:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-17T13:00",
+     "gust_max_kt": 19,
+     "gust_max_at": "2026-12-17T08:00"
     },
     "2026-12-18": {
-     "slot_start_h": 16,
-     "slot_end_h": 20,
-     "mean_max_kt": 14,
-     "mean_max_at": "2026-12-18T20:00",
-     "gust_max_kt": 30,
-     "gust_max_at": "2026-12-18T20:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-18T12:00",
+     "gust_max_kt": 23,
+     "gust_max_at": "2026-12-18T16:00"
     },
     "2026-12-19": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-19T18:00",
-     "gust_max_kt": 22,
-     "gust_max_at": "2026-12-19T20:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-19T16:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
+     "mean_max_kt": 7,
      "mean_max_at": "2026-12-20T08:00",
-     "gust_max_kt": 25,
+     "gust_max_kt": 23,
      "gust_max_at": "2026-12-20T08:00"
     },
     "2026-12-21": {
-     "slot_start_h": 11,
-     "slot_end_h": 15,
-     "mean_max_kt": 11,
-     "mean_max_at": "2026-12-21T13:00",
-     "gust_max_kt": 26,
-     "gust_max_at": "2026-12-21T16:00"
-    },
-    "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-22T13:00",
-     "gust_max_kt": 17,
-     "gust_max_at": "2026-12-22T19:00"
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-21T11:00",
+     "gust_max_kt": 19,
+     "gust_max_at": "2026-12-21T17:00"
+    },
+    "2026-12-22": {
+     "slot_start_h": 8,
+     "slot_end_h": 12,
+     "mean_max_kt": 14,
+     "mean_max_at": "2026-12-22T08:00",
+     "gust_max_kt": 34,
+     "gust_max_at": "2026-12-22T11:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-23T13:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-23T13:00"
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-23T11:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-23T20:00"
+    },
+    "2026-12-24": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-24T13:00",
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-24T13:00"
     }
    },
    "st_romain_des_iles": {
@@ -1838,274 +1958,290 @@
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 4,
-     "mean_max_at": "2026-12-09T12:00",
+     "mean_max_at": "2026-12-09T14:00",
      "gust_max_kt": 6,
-     "gust_max_at": "2026-12-09T13:00"
+     "gust_max_at": "2026-12-09T14:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 7,
-     "mean_max_at": "2026-12-10T15:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-10T18:00"
+     "mean_max_at": "2026-12-10T20:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-10T20:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-11T19:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-11T20:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-11T12:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-11T12:00"
     },
     "2026-12-12": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-12T10:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-12T11:00"
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-12T16:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-12T17:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-13T12:00",
-     "gust_max_kt": 8,
-     "gust_max_at": "2026-12-13T13:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-13T16:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-13T16:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 2,
      "mean_max_at": "2026-12-14T13:00",
-     "gust_max_kt": 11,
-     "gust_max_at": "2026-12-14T20:00"
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-14T16:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-15T12:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-15T16:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-15T09:00",
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-15T13:00"
     },
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 4,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-16T16:00"
+     "mean_max_at": "2026-12-16T20:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-16T13:00"
     },
     "2026-12-17": {
-     "slot_start_h": 14,
-     "slot_end_h": 18,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-17T16:00",
-     "gust_max_kt": 20,
-     "gust_max_at": "2026-12-17T18:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-17T08:00",
+     "gust_max_kt": 22,
+     "gust_max_at": "2026-12-17T08:00"
     },
     "2026-12-18": {
-     "slot_start_h": 14,
-     "slot_end_h": 20,
-     "mean_max_kt": 14,
-     "mean_max_at": "2026-12-18T19:00",
-     "gust_max_kt": 28,
-     "gust_max_at": "2026-12-18T20:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-18T08:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-18T18:00"
     },
     "2026-12-19": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 6,
-     "mean_max_at": "2026-12-19T13:00",
-     "gust_max_kt": 20,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 11,
      "gust_max_at": "2026-12-19T20:00"
     },
     "2026-12-20": {
-     "slot_start_h": 8,
-     "slot_end_h": 13,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-20T08:00",
-     "gust_max_kt": 28,
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-20T13:00",
+     "gust_max_kt": 24,
      "gust_max_at": "2026-12-20T08:00"
     },
     "2026-12-21": {
-     "slot_start_h": 8,
-     "slot_end_h": 14,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-21T10:00",
-     "gust_max_kt": 21,
-     "gust_max_at": "2026-12-21T16:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-21T20:00",
+     "gust_max_kt": 18,
+     "gust_max_at": "2026-12-21T14:00"
     },
     "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-22T11:00",
-     "gust_max_kt": 17,
-     "gust_max_at": "2026-12-22T13:00"
+     "mean_max_kt": 11,
+     "mean_max_at": "2026-12-22T14:00",
+     "gust_max_kt": 22,
+     "gust_max_at": "2026-12-22T17:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-23T13:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-23T08:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-23T19:00",
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-23T20:00"
+    },
+    "2026-12-24": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-24T13:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-24T08:00"
     }
    },
    "pont_darciat": {
     "2026-12-09": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-09T15:00",
-     "gust_max_kt": 8,
-     "gust_max_at": "2026-12-09T16:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-09T14:00",
+     "gust_max_kt": 9,
+     "gust_max_at": "2026-12-09T15:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
+     "mean_max_kt": 7,
      "mean_max_at": "2026-12-10T20:00",
-     "gust_max_kt": 13,
-     "gust_max_at": "2026-12-10T20:00"
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-10T16:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-11T19:00",
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-11T12:00",
      "gust_max_kt": 15,
-     "gust_max_at": "2026-12-11T20:00"
+     "gust_max_at": "2026-12-11T12:00"
     },
     "2026-12-12": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-12T10:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-12T11:00"
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-12T16:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-12T17:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-13T12:00",
-     "gust_max_kt": 8,
-     "gust_max_at": "2026-12-13T13:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-13T16:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-13T16:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 2,
      "mean_max_at": "2026-12-14T13:00",
-     "gust_max_kt": 11,
-     "gust_max_at": "2026-12-14T20:00"
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-14T16:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-15T12:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-15T16:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-15T09:00",
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-15T13:00"
     },
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 4,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-16T16:00"
+     "mean_max_at": "2026-12-16T20:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-16T13:00"
     },
     "2026-12-17": {
-     "slot_start_h": 14,
-     "slot_end_h": 18,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-17T16:00",
-     "gust_max_kt": 20,
-     "gust_max_at": "2026-12-17T18:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-17T08:00",
+     "gust_max_kt": 22,
+     "gust_max_at": "2026-12-17T08:00"
     },
     "2026-12-18": {
-     "slot_start_h": 14,
-     "slot_end_h": 20,
-     "mean_max_kt": 14,
-     "mean_max_at": "2026-12-18T19:00",
-     "gust_max_kt": 28,
-     "gust_max_at": "2026-12-18T20:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-18T08:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-18T18:00"
     },
     "2026-12-19": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 6,
-     "mean_max_at": "2026-12-19T13:00",
-     "gust_max_kt": 20,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 11,
      "gust_max_at": "2026-12-19T20:00"
     },
     "2026-12-20": {
-     "slot_start_h": 8,
-     "slot_end_h": 13,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-20T08:00",
-     "gust_max_kt": 28,
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-20T13:00",
+     "gust_max_kt": 24,
      "gust_max_at": "2026-12-20T08:00"
     },
     "2026-12-21": {
-     "slot_start_h": 8,
-     "slot_end_h": 14,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-21T10:00",
-     "gust_max_kt": 21,
-     "gust_max_at": "2026-12-21T16:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-21T20:00",
+     "gust_max_kt": 18,
+     "gust_max_at": "2026-12-21T14:00"
     },
     "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-22T11:00",
-     "gust_max_kt": 17,
-     "gust_max_at": "2026-12-22T13:00"
+     "mean_max_kt": 11,
+     "mean_max_at": "2026-12-22T14:00",
+     "gust_max_kt": 22,
+     "gust_max_at": "2026-12-22T17:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-23T13:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-23T08:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-23T19:00",
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-23T20:00"
+    },
+    "2026-12-24": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-24T13:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-24T08:00"
     }
    },
    "wwmeyzieu": {
     "2026-12-09": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-09T15:00",
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-09T08:00",
      "gust_max_kt": 4,
-     "gust_max_at": "2026-12-09T15:00"
+     "gust_max_at": "2026-12-09T08:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-10T20:00",
-     "gust_max_kt": 8,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-10T16:00",
+     "gust_max_kt": 7,
      "gust_max_at": "2026-12-10T20:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-11T16:00",
-     "gust_max_kt": 3,
-     "gust_max_at": "2026-12-11T17:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-11T14:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-11T14:00"
     },
     "2026-12-12": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
+     "mean_max_kt": 7,
      "mean_max_at": "2026-12-12T08:00",
      "gust_max_kt": 13,
      "gust_max_at": "2026-12-12T08:00"
@@ -2113,90 +2249,98 @@
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-13T16:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-13T15:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-13T15:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-13T08:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-14T20:00",
-     "gust_max_kt": 8,
-     "gust_max_at": "2026-12-14T20:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-14T08:00",
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-14T08:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-15T17:00",
-     "gust_max_kt": 11,
-     "gust_max_at": "2026-12-15T17:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-15T08:00",
+     "gust_max_kt": 7,
+     "gust_max_at": "2026-12-15T18:00"
     },
     "2026-12-16": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-16T08:00",
-     "gust_max_kt": 8,
-     "gust_max_at": "2026-12-16T18:00"
+     "slot_start_h": 15,
+     "slot_end_h": 20,
+     "mean_max_kt": 12,
+     "mean_max_at": "2026-12-16T19:00",
+     "gust_max_kt": 24,
+     "gust_max_at": "2026-12-16T20:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-17T18:00",
-     "gust_max_kt": 17,
-     "gust_max_at": "2026-12-17T19:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-17T08:00",
+     "gust_max_kt": 19,
+     "gust_max_at": "2026-12-17T08:00"
     },
     "2026-12-18": {
-     "slot_start_h": 15,
-     "slot_end_h": 20,
-     "mean_max_kt": 17,
-     "mean_max_at": "2026-12-18T19:00",
-     "gust_max_kt": 35,
-     "gust_max_at": "2026-12-18T20:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-18T10:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-18T15:00"
     },
     "2026-12-19": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-19T20:00",
-     "gust_max_kt": 24,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 14,
      "gust_max_at": "2026-12-19T20:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
+     "mean_max_kt": 8,
      "mean_max_at": "2026-12-20T08:00",
-     "gust_max_kt": 32,
+     "gust_max_kt": 22,
      "gust_max_at": "2026-12-20T08:00"
     },
     "2026-12-21": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-21T12:00",
-     "gust_max_kt": 22,
-     "gust_max_at": "2026-12-21T16:00"
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-21T18:00",
+     "gust_max_kt": 19,
+     "gust_max_at": "2026-12-21T18:00"
     },
     "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-22T13:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-22T14:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-22T08:00",
+     "gust_max_kt": 38,
+     "gust_max_at": "2026-12-22T13:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
+     "mean_max_kt": 6,
      "mean_max_at": "2026-12-23T11:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-23T13:00"
+     "gust_max_kt": 18,
+     "gust_max_at": "2026-12-23T17:00"
+    },
+    "2026-12-24": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-24T13:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-24T13:00"
     }
    }
   },
@@ -2206,49 +2350,49 @@
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 7,
-     "mean_max_at": "2026-12-09T20:00",
+     "mean_max_at": "2026-12-09T08:00",
      "gust_max_kt": 9,
-     "gust_max_at": "2026-12-09T20:00"
+     "gust_max_at": "2026-12-09T09:00"
     },
     "2026-12-10": {
      "slot_start_h": 8,
      "slot_end_h": 20,
-     "mean_max_kt": 16,
+     "mean_max_kt": 17,
      "mean_max_at": "2026-12-10T20:00",
-     "gust_max_kt": 21,
-     "gust_max_at": "2026-12-10T19:00"
+     "gust_max_kt": 22,
+     "gust_max_at": "2026-12-10T20:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
+     "mean_max_kt": 9,
      "mean_max_at": "2026-12-11T11:00",
-     "gust_max_kt": 14,
-     "gust_max_at": "2026-12-11T08:00"
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-11T12:00"
     },
     "2026-12-12": {
-     "slot_start_h": 11,
-     "slot_end_h": 17,
-     "mean_max_kt": 14,
-     "mean_max_at": "2026-12-12T12:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-12T12:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-12T13:00",
+     "gust_max_kt": 6,
+     "gust_max_at": "2026-12-12T13:00"
     },
     "2026-12-13": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 11,
+     "slot_start_h": 15,
+     "slot_end_h": 18,
+     "mean_max_kt": 12,
      "mean_max_at": "2026-12-13T19:00",
-     "gust_max_kt": 14,
-     "gust_max_at": "2026-12-13T19:00"
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-13T20:00"
     },
     "2026-12-14": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-14T20:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-14T20:00"
+     "slot_start_h": 8,
+     "slot_end_h": 13,
+     "mean_max_kt": 14,
+     "mean_max_at": "2026-12-14T13:00",
+     "gust_max_kt": 18,
+     "gust_max_at": "2026-12-14T13:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
@@ -2261,89 +2405,89 @@
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-16T20:00",
-     "gust_max_kt": 3,
-     "gust_max_at": "2026-12-16T13:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-16T16:00",
+     "gust_max_kt": 6,
+     "gust_max_at": "2026-12-16T16:00"
     },
     "2026-12-17": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-17T08:00",
-     "gust_max_kt": 14,
-     "gust_max_at": "2026-12-17T19:00"
+     "slot_start_h": 8,
+     "slot_end_h": 20,
+     "mean_max_kt": 16,
+     "mean_max_at": "2026-12-17T12:00",
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-17T12:00"
     },
     "2026-12-18": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-18T11:00",
-     "gust_max_kt": 13,
-     "gust_max_at": "2026-12-18T10:00"
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-18T20:00",
+     "gust_max_kt": 9,
+     "gust_max_at": "2026-12-18T20:00"
     },
     "2026-12-19": {
      "slot_start_h": 8,
-     "slot_end_h": 12,
-     "mean_max_kt": 11,
-     "mean_max_at": "2026-12-19T10:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-19T20:00"
+     "slot_end_h": 20,
+     "mean_max_kt": 15,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 17,
+     "gust_max_at": "2026-12-19T10:00"
     },
     "2026-12-20": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-20T20:00",
-     "gust_max_kt": 17,
-     "gust_max_at": "2026-12-20T08:00"
+     "slot_start_h": 9,
+     "slot_end_h": 20,
+     "mean_max_kt": 15,
+     "mean_max_at": "2026-12-20T19:00",
+     "gust_max_kt": 19,
+     "gust_max_at": "2026-12-20T20:00"
     },
     "2026-12-21": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-21T10:00",
-     "gust_max_kt": 11,
-     "gust_max_at": "2026-12-21T16:00"
+     "slot_start_h": 8,
+     "slot_end_h": 20,
+     "mean_max_kt": 15,
+     "mean_max_at": "2026-12-21T08:00",
+     "gust_max_kt": 17,
+     "gust_max_at": "2026-12-21T08:00"
     },
     "2026-12-22": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-22T18:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-22T16:00"
+     "slot_start_h": 8,
+     "slot_end_h": 20,
+     "mean_max_kt": 14,
+     "mean_max_at": "2026-12-22T13:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-22T13:00"
     },
     "2026-12-23": {
-     "slot_start_h": 13,
-     "slot_end_h": 16,
-     "mean_max_kt": 11,
-     "mean_max_at": "2026-12-23T14:00",
-     "gust_max_kt": 11,
-     "gust_max_at": "2026-12-23T10:00"
+     "slot_start_h": 8,
+     "slot_end_h": 15,
+     "mean_max_kt": 12,
+     "mean_max_at": "2026-12-23T08:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-23T08:00"
     },
     "2026-12-24": {
-     "slot_start_h": 8,
-     "slot_end_h": 13,
-     "mean_max_kt": 13,
-     "mean_max_at": "2026-12-24T12:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-24T14:00"
+     "slot_start_h": 13,
+     "slot_end_h": 20,
+     "mean_max_kt": 14,
+     "mean_max_at": "2026-12-24T20:00",
+     "gust_max_kt": 19,
+     "gust_max_at": "2026-12-24T20:00"
     }
    },
    "excenevex": {
     "2026-12-09": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
+     "mean_max_kt": 5,
      "mean_max_at": "2026-12-09T08:00",
-     "gust_max_kt": 8,
+     "gust_max_kt": 9,
      "gust_max_at": "2026-12-09T08:00"
     },
     "2026-12-10": {
      "slot_start_h": 13,
      "slot_end_h": 20,
-     "mean_max_kt": 16,
+     "mean_max_kt": 15,
      "mean_max_at": "2026-12-10T20:00",
      "gust_max_kt": 21,
      "gust_max_at": "2026-12-10T20:00"
@@ -2351,34 +2495,34 @@
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-11T08:00",
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-11T11:00",
      "gust_max_kt": 12,
-     "gust_max_at": "2026-12-11T08:00"
+     "gust_max_at": "2026-12-11T12:00"
     },
     "2026-12-12": {
-     "slot_start_h": 11,
-     "slot_end_h": 18,
-     "mean_max_kt": 14,
-     "mean_max_at": "2026-12-12T12:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-12T12:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 12,
+     "mean_max_at": "2026-12-12T08:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-12T08:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-13T19:00",
-     "gust_max_kt": 14,
-     "gust_max_at": "2026-12-13T19:00"
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-13T16:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-13T16:00"
     },
     "2026-12-14": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-14T20:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-14T20:00"
+     "slot_start_h": 8,
+     "slot_end_h": 13,
+     "mean_max_kt": 14,
+     "mean_max_at": "2026-12-14T09:00",
+     "gust_max_kt": 18,
+     "gust_max_at": "2026-12-14T09:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
@@ -2391,89 +2535,89 @@
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-16T20:00",
-     "gust_max_kt": 3,
-     "gust_max_at": "2026-12-16T13:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-16T16:00",
+     "gust_max_kt": 6,
+     "gust_max_at": "2026-12-16T16:00"
     },
     "2026-12-17": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-17T08:00",
-     "gust_max_kt": 14,
-     "gust_max_at": "2026-12-17T19:00"
+     "slot_start_h": 8,
+     "slot_end_h": 20,
+     "mean_max_kt": 16,
+     "mean_max_at": "2026-12-17T12:00",
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-17T12:00"
     },
     "2026-12-18": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-18T11:00",
-     "gust_max_kt": 13,
-     "gust_max_at": "2026-12-18T10:00"
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-18T20:00",
+     "gust_max_kt": 9,
+     "gust_max_at": "2026-12-18T20:00"
     },
     "2026-12-19": {
      "slot_start_h": 8,
-     "slot_end_h": 12,
-     "mean_max_kt": 11,
-     "mean_max_at": "2026-12-19T10:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-19T20:00"
+     "slot_end_h": 20,
+     "mean_max_kt": 15,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 17,
+     "gust_max_at": "2026-12-19T10:00"
     },
     "2026-12-20": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-20T20:00",
-     "gust_max_kt": 17,
-     "gust_max_at": "2026-12-20T08:00"
+     "slot_start_h": 9,
+     "slot_end_h": 20,
+     "mean_max_kt": 15,
+     "mean_max_at": "2026-12-20T19:00",
+     "gust_max_kt": 19,
+     "gust_max_at": "2026-12-20T20:00"
     },
     "2026-12-21": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-21T10:00",
-     "gust_max_kt": 11,
-     "gust_max_at": "2026-12-21T16:00"
+     "slot_start_h": 8,
+     "slot_end_h": 20,
+     "mean_max_kt": 15,
+     "mean_max_at": "2026-12-21T08:00",
+     "gust_max_kt": 17,
+     "gust_max_at": "2026-12-21T08:00"
     },
     "2026-12-22": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-22T18:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-22T16:00"
+     "slot_start_h": 8,
+     "slot_end_h": 20,
+     "mean_max_kt": 14,
+     "mean_max_at": "2026-12-22T13:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-22T13:00"
     },
     "2026-12-23": {
-     "slot_start_h": 13,
-     "slot_end_h": 16,
-     "mean_max_kt": 11,
-     "mean_max_at": "2026-12-23T14:00",
-     "gust_max_kt": 11,
-     "gust_max_at": "2026-12-23T10:00"
+     "slot_start_h": 8,
+     "slot_end_h": 15,
+     "mean_max_kt": 12,
+     "mean_max_at": "2026-12-23T08:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-23T08:00"
     },
     "2026-12-24": {
-     "slot_start_h": 8,
-     "slot_end_h": 13,
-     "mean_max_kt": 13,
-     "mean_max_at": "2026-12-24T12:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-24T14:00"
+     "slot_start_h": 13,
+     "slot_end_h": 20,
+     "mean_max_kt": 14,
+     "mean_max_at": "2026-12-24T20:00",
+     "gust_max_kt": 19,
+     "gust_max_at": "2026-12-24T20:00"
     }
    },
    "vengeron": {
     "2026-12-09": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-09T08:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-09T09:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-09T10:00",
+     "gust_max_kt": 7,
+     "gust_max_at": "2026-12-09T08:00"
     },
     "2026-12-10": {
-     "slot_start_h": 16,
+     "slot_start_h": 14,
      "slot_end_h": 20,
-     "mean_max_kt": 13,
+     "mean_max_kt": 14,
      "mean_max_at": "2026-12-10T20:00",
      "gust_max_kt": 19,
      "gust_max_at": "2026-12-10T20:00"
@@ -2482,33 +2626,33 @@
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 7,
-     "mean_max_at": "2026-12-11T14:00",
+     "mean_max_at": "2026-12-11T19:00",
      "gust_max_kt": 9,
-     "gust_max_at": "2026-12-11T15:00"
+     "gust_max_at": "2026-12-11T20:00"
     },
     "2026-12-12": {
-     "slot_start_h": 12,
-     "slot_end_h": 17,
-     "mean_max_kt": 13,
-     "mean_max_at": "2026-12-12T13:00",
-     "gust_max_kt": 17,
-     "gust_max_at": "2026-12-12T13:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-12T20:00",
+     "gust_max_kt": 6,
+     "gust_max_at": "2026-12-12T08:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 6,
-     "mean_max_at": "2026-12-13T18:00",
+     "mean_max_at": "2026-12-13T10:00",
      "gust_max_kt": 8,
-     "gust_max_at": "2026-12-13T20:00"
+     "gust_max_at": "2026-12-13T18:00"
     },
     "2026-12-14": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-14T20:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-14T20:00"
+     "slot_start_h": 8,
+     "slot_end_h": 13,
+     "mean_max_kt": 12,
+     "mean_max_at": "2026-12-14T09:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-14T09:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
@@ -2521,74 +2665,74 @@
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-16T20:00",
-     "gust_max_kt": 3,
-     "gust_max_at": "2026-12-16T20:00"
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-16T16:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-16T16:00"
     },
     "2026-12-17": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-17T08:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-17T12:00"
+     "slot_start_h": 11,
+     "slot_end_h": 15,
+     "mean_max_kt": 11,
+     "mean_max_at": "2026-12-17T13:00",
+     "gust_max_kt": 18,
+     "gust_max_at": "2026-12-17T13:00"
     },
     "2026-12-18": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-18T12:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-18T15:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-18T20:00",
+     "gust_max_kt": 3,
+     "gust_max_at": "2026-12-18T20:00"
     },
     "2026-12-19": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
+     "slot_start_h": 10,
+     "slot_end_h": 17,
+     "mean_max_kt": 12,
      "mean_max_at": "2026-12-19T13:00",
-     "gust_max_kt": 3,
-     "gust_max_at": "2026-12-19T15:00"
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-19T08:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-20T17:00",
-     "gust_max_kt": 13,
-     "gust_max_at": "2026-12-20T08:00"
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-20T14:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-20T20:00"
     },
     "2026-12-21": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-21T10:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-21T15:00"
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-21T20:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-21T10:00"
     },
     "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-22T16:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-22T13:00"
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-22T12:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-22T11:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-23T16:00",
-     "gust_max_kt": 8,
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-23T08:00",
+     "gust_max_kt": 10,
      "gust_max_at": "2026-12-23T08:00"
     },
     "2026-12-24": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-24T13:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-24T10:00"
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-24T16:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-24T16:00"
     }
    },
    "hermance": {
@@ -2596,14 +2740,14 @@
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 6,
-     "mean_max_at": "2026-12-09T20:00",
+     "mean_max_at": "2026-12-09T08:00",
      "gust_max_kt": 8,
-     "gust_max_at": "2026-12-09T20:00"
+     "gust_max_at": "2026-12-09T08:00"
     },
     "2026-12-10": {
-     "slot_start_h": 17,
+     "slot_start_h": 12,
      "slot_end_h": 20,
-     "mean_max_kt": 14,
+     "mean_max_kt": 16,
      "mean_max_at": "2026-12-10T20:00",
      "gust_max_kt": 21,
      "gust_max_at": "2026-12-10T20:00"
@@ -2612,33 +2756,33 @@
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 7,
-     "mean_max_at": "2026-12-11T13:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-11T10:00"
+     "mean_max_at": "2026-12-11T12:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-11T11:00"
     },
     "2026-12-12": {
-     "slot_start_h": 12,
-     "slot_end_h": 16,
-     "mean_max_kt": 12,
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
      "mean_max_at": "2026-12-12T12:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-12T13:00"
+     "gust_max_kt": 7,
+     "gust_max_at": "2026-12-12T08:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 8,
-     "mean_max_at": "2026-12-13T18:00",
+     "mean_max_at": "2026-12-13T12:00",
      "gust_max_kt": 12,
-     "gust_max_at": "2026-12-13T18:00"
+     "gust_max_at": "2026-12-13T12:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-14T20:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-14T20:00"
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-14T13:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-14T08:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
@@ -2651,116 +2795,116 @@
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-16T20:00",
-     "gust_max_kt": 3,
-     "gust_max_at": "2026-12-16T20:00"
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-16T16:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-16T16:00"
     },
     "2026-12-17": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-17T08:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-17T12:00"
+     "slot_start_h": 11,
+     "slot_end_h": 15,
+     "mean_max_kt": 11,
+     "mean_max_at": "2026-12-17T13:00",
+     "gust_max_kt": 18,
+     "gust_max_at": "2026-12-17T13:00"
     },
     "2026-12-18": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-18T12:00",
-     "gust_max_kt": 15,
-     "gust_max_at": "2026-12-18T15:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-18T20:00",
+     "gust_max_kt": 3,
+     "gust_max_at": "2026-12-18T20:00"
     },
     "2026-12-19": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
+     "slot_start_h": 10,
+     "slot_end_h": 17,
+     "mean_max_kt": 12,
      "mean_max_at": "2026-12-19T13:00",
-     "gust_max_kt": 3,
-     "gust_max_at": "2026-12-19T15:00"
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-19T08:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-20T17:00",
-     "gust_max_kt": 13,
-     "gust_max_at": "2026-12-20T08:00"
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-20T14:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-20T20:00"
     },
     "2026-12-21": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-21T10:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-21T15:00"
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-21T20:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-21T10:00"
     },
     "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-22T16:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-22T13:00"
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-22T12:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-22T11:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-23T16:00",
-     "gust_max_kt": 8,
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-23T08:00",
+     "gust_max_kt": 10,
      "gust_max_at": "2026-12-23T08:00"
     },
     "2026-12-24": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-24T13:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-24T10:00"
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-24T16:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-24T16:00"
     }
    },
    "plage_de_sevrier": {
     "2026-12-09": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-09T08:00",
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-09T11:00",
      "gust_max_kt": 6,
      "gust_max_at": "2026-12-09T08:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
+     "mean_max_kt": 5,
      "mean_max_at": "2026-12-10T20:00",
-     "gust_max_kt": 9,
+     "gust_max_kt": 7,
      "gust_max_at": "2026-12-10T20:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 4,
-     "mean_max_at": "2026-12-11T08:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-11T08:00"
+     "mean_max_at": "2026-12-11T16:00",
+     "gust_max_kt": 7,
+     "gust_max_at": "2026-12-11T20:00"
     },
     "2026-12-12": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-12T16:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-12T17:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-12T14:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-12T10:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-13T20:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-13T20:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-13T10:00",
+     "gust_max_kt": 6,
+     "gust_max_at": "2026-12-13T08:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
@@ -2781,116 +2925,116 @@
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
+     "mean_max_kt": 3,
      "mean_max_at": "2026-12-16T20:00",
      "gust_max_kt": 2,
-     "gust_max_at": "2026-12-16T08:00"
+     "gust_max_at": "2026-12-16T13:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-17T19:00",
-     "gust_max_kt": 5,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-17T13:00",
+     "gust_max_kt": 10,
      "gust_max_at": "2026-12-17T13:00"
     },
     "2026-12-18": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-18T08:00",
-     "gust_max_kt": 17,
-     "gust_max_at": "2026-12-18T08:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-18T20:00",
+     "gust_max_kt": 3,
+     "gust_max_at": "2026-12-18T20:00"
     },
     "2026-12-19": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
+     "mean_max_kt": 7,
      "mean_max_at": "2026-12-19T13:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-19T20:00"
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-19T10:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 3,
-     "mean_max_at": "2026-12-20T19:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-20T12:00"
+     "mean_max_at": "2026-12-20T12:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-20T13:00"
     },
     "2026-12-21": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 3,
-     "mean_max_at": "2026-12-21T08:00",
+     "mean_max_at": "2026-12-21T18:00",
      "gust_max_kt": 4,
-     "gust_max_at": "2026-12-21T13:00"
+     "gust_max_at": "2026-12-21T12:00"
     },
     "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 3,
-     "mean_max_at": "2026-12-22T16:00",
+     "mean_max_at": "2026-12-22T20:00",
      "gust_max_kt": 4,
-     "gust_max_at": "2026-12-22T13:00"
+     "gust_max_at": "2026-12-22T09:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 3,
-     "mean_max_at": "2026-12-23T18:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-23T13:00"
+     "mean_max_at": "2026-12-23T08:00",
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-23T08:00"
     },
     "2026-12-24": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-24T12:00",
-     "gust_max_kt": 2,
-     "gust_max_at": "2026-12-24T12:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-24T20:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-24T14:00"
     }
    },
    "cap_des_seselets": {
     "2026-12-09": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
+     "mean_max_kt": 8,
      "mean_max_at": "2026-12-09T15:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-09T16:00"
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-09T15:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-10T20:00",
-     "gust_max_kt": 6,
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-10T18:00",
+     "gust_max_kt": 9,
      "gust_max_at": "2026-12-10T20:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
+     "mean_max_kt": 6,
      "mean_max_at": "2026-12-11T20:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-11T12:00"
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-11T20:00"
     },
     "2026-12-12": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-12T14:00",
-     "gust_max_kt": 14,
-     "gust_max_at": "2026-12-12T15:00"
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-12T10:00",
+     "gust_max_kt": 9,
+     "gust_max_at": "2026-12-12T10:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 3,
-     "mean_max_at": "2026-12-13T15:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-13T20:00"
+     "mean_max_at": "2026-12-13T13:00",
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-13T10:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
@@ -2913,122 +3057,122 @@
      "slot_end_h": null,
      "mean_max_kt": 4,
      "mean_max_at": "2026-12-16T20:00",
-     "gust_max_kt": 2,
-     "gust_max_at": "2026-12-16T11:00"
+     "gust_max_kt": 1,
+     "gust_max_at": "2026-12-16T08:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 4,
-     "mean_max_at": "2026-12-17T20:00",
-     "gust_max_kt": 2,
-     "gust_max_at": "2026-12-17T18:00"
+     "mean_max_at": "2026-12-17T08:00",
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-17T15:00"
     },
     "2026-12-18": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-18T08:00",
-     "gust_max_kt": 14,
-     "gust_max_at": "2026-12-18T11:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-18T09:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-18T19:00"
     },
     "2026-12-19": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 4,
      "mean_max_at": "2026-12-19T14:00",
-     "gust_max_kt": 2,
-     "gust_max_at": "2026-12-19T20:00"
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-19T13:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 4,
-     "mean_max_at": "2026-12-20T20:00",
-     "gust_max_kt": 1,
-     "gust_max_at": "2026-12-20T13:00"
+     "mean_max_at": "2026-12-20T19:00",
+     "gust_max_kt": 2,
+     "gust_max_at": "2026-12-20T10:00"
     },
     "2026-12-21": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 4,
-     "mean_max_at": "2026-12-21T08:00",
-     "gust_max_kt": 2,
+     "mean_max_at": "2026-12-21T13:00",
+     "gust_max_kt": 1,
      "gust_max_at": "2026-12-21T08:00"
     },
     "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-22T08:00",
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-22T11:00",
      "gust_max_kt": 2,
-     "gust_max_at": "2026-12-22T20:00"
+     "gust_max_at": "2026-12-22T12:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-23T19:00",
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-23T10:00",
      "gust_max_kt": 2,
-     "gust_max_at": "2026-12-23T13:00"
+     "gust_max_at": "2026-12-23T10:00"
     },
     "2026-12-24": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-24T08:00",
-     "gust_max_kt": 1,
-     "gust_max_at": "2026-12-24T19:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-24T20:00",
+     "gust_max_kt": 2,
+     "gust_max_at": "2026-12-24T13:00"
     }
    },
    "parking_pre_rencontre": {
     "2026-12-09": {
      "slot_start_h": 8,
      "slot_end_h": 20,
-     "mean_max_kt": 16,
-     "mean_max_at": "2026-12-09T14:00",
-     "gust_max_kt": 30,
+     "mean_max_kt": 17,
+     "mean_max_at": "2026-12-09T15:00",
+     "gust_max_kt": 33,
      "gust_max_at": "2026-12-09T15:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 11,
-     "mean_max_at": "2026-12-10T09:00",
-     "gust_max_kt": 20,
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-10T08:00",
+     "gust_max_kt": 19,
      "gust_max_at": "2026-12-10T08:00"
     },
     "2026-12-11": {
      "slot_start_h": 8,
      "slot_end_h": 20,
-     "mean_max_kt": 16,
-     "mean_max_at": "2026-12-11T14:00",
-     "gust_max_kt": 30,
-     "gust_max_at": "2026-12-11T14:00"
+     "mean_max_kt": 18,
+     "mean_max_at": "2026-12-11T16:00",
+     "gust_max_kt": 33,
+     "gust_max_at": "2026-12-11T17:00"
     },
     "2026-12-12": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 11,
-     "mean_max_at": "2026-12-12T08:00",
-     "gust_max_kt": 21,
-     "gust_max_at": "2026-12-12T08:00"
+     "slot_start_h": 12,
+     "slot_end_h": 15,
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-12T12:00",
+     "gust_max_kt": 19,
+     "gust_max_at": "2026-12-12T13:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-13T11:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-13T11:00"
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-13T14:00",
+     "gust_max_kt": 17,
+     "gust_max_at": "2026-12-13T14:00"
     },
     "2026-12-14": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
+     "slot_start_h": 8,
+     "slot_end_h": 13,
+     "mean_max_kt": 13,
      "mean_max_at": "2026-12-14T13:00",
-     "gust_max_kt": 11,
-     "gust_max_at": "2026-12-14T11:00"
+     "gust_max_kt": 24,
+     "gust_max_at": "2026-12-14T13:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
@@ -3041,7 +3185,7 @@
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
+     "mean_max_kt": 3,
      "mean_max_at": "2026-12-16T08:00",
      "gust_max_kt": 3,
      "gust_max_at": "2026-12-16T08:00"
@@ -3049,116 +3193,116 @@
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-17T16:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-17T20:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-17T19:00",
+     "gust_max_kt": 3,
+     "gust_max_at": "2026-12-17T17:00"
     },
     "2026-12-18": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-18T13:00",
-     "gust_max_kt": 15,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-18T12:00",
+     "gust_max_kt": 7,
      "gust_max_at": "2026-12-18T08:00"
     },
     "2026-12-19": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-19T20:00",
-     "gust_max_kt": 11,
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 9,
      "gust_max_at": "2026-12-19T16:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 5,
-     "mean_max_at": "2026-12-20T08:00",
-     "gust_max_kt": 2,
-     "gust_max_at": "2026-12-20T16:00"
+     "mean_max_at": "2026-12-20T12:00",
+     "gust_max_kt": 7,
+     "gust_max_at": "2026-12-20T12:00"
     },
     "2026-12-21": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
+     "mean_max_kt": 6,
      "mean_max_at": "2026-12-21T20:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-21T12:00"
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-21T18:00"
     },
     "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-22T08:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-22T12:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-22T13:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-22T08:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-23T12:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-23T10:00"
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-23T15:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-23T19:00"
     },
     "2026-12-24": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 4,
-     "mean_max_at": "2026-12-24T10:00",
-     "gust_max_kt": 3,
-     "gust_max_at": "2026-12-24T09:00"
+     "mean_max_at": "2026-12-24T08:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-24T08:00"
     }
    },
    "treffort": {
     "2026-12-09": {
-     "slot_start_h": 11,
-     "slot_end_h": 18,
-     "mean_max_kt": 14,
+     "slot_start_h": 9,
+     "slot_end_h": 17,
+     "mean_max_kt": 15,
      "mean_max_at": "2026-12-09T15:00",
-     "gust_max_kt": 25,
+     "gust_max_kt": 26,
      "gust_max_at": "2026-12-09T15:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-10T08:00",
-     "gust_max_kt": 20,
-     "gust_max_at": "2026-12-10T08:00"
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-10T09:00",
+     "gust_max_kt": 18,
+     "gust_max_at": "2026-12-10T13:00"
     },
     "2026-12-11": {
      "slot_start_h": 8,
-     "slot_end_h": 17,
-     "mean_max_kt": 13,
+     "slot_end_h": 20,
+     "mean_max_kt": 15,
      "mean_max_at": "2026-12-11T13:00",
-     "gust_max_kt": 23,
-     "gust_max_at": "2026-12-11T14:00"
+     "gust_max_kt": 28,
+     "gust_max_at": "2026-12-11T15:00"
     },
     "2026-12-12": {
-     "slot_start_h": 11,
-     "slot_end_h": 17,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-12T14:00",
-     "gust_max_kt": 21,
-     "gust_max_at": "2026-12-12T14:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-12T12:00",
+     "gust_max_kt": 18,
+     "gust_max_at": "2026-12-12T12:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-13T12:00",
-     "gust_max_kt": 13,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-13T15:00",
+     "gust_max_kt": 10,
      "gust_max_at": "2026-12-13T15:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
+     "mean_max_kt": 12,
      "mean_max_at": "2026-12-14T13:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-14T11:00"
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-14T13:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
@@ -3171,7 +3315,7 @@
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
+     "mean_max_kt": 2,
      "mean_max_at": "2026-12-16T08:00",
      "gust_max_kt": 3,
      "gust_max_at": "2026-12-16T08:00"
@@ -3179,116 +3323,116 @@
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-17T16:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-17T20:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-17T17:00",
+     "gust_max_kt": 3,
+     "gust_max_at": "2026-12-17T17:00"
     },
     "2026-12-18": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
+     "mean_max_kt": 5,
      "mean_max_at": "2026-12-18T13:00",
-     "gust_max_kt": 15,
+     "gust_max_kt": 7,
      "gust_max_at": "2026-12-18T08:00"
     },
     "2026-12-19": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-19T20:00",
-     "gust_max_kt": 11,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 9,
      "gust_max_at": "2026-12-19T16:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 6,
-     "mean_max_at": "2026-12-20T08:00",
-     "gust_max_kt": 2,
-     "gust_max_at": "2026-12-20T16:00"
+     "mean_max_at": "2026-12-20T12:00",
+     "gust_max_kt": 7,
+     "gust_max_at": "2026-12-20T12:00"
     },
     "2026-12-21": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-21T19:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-21T12:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-21T10:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-21T18:00"
     },
     "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-22T14:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-22T12:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-22T12:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-22T08:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-23T12:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-23T10:00"
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-23T15:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-23T19:00"
     },
     "2026-12-24": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 5,
-     "mean_max_at": "2026-12-24T10:00",
-     "gust_max_kt": 3,
-     "gust_max_at": "2026-12-24T09:00"
+     "mean_max_at": "2026-12-24T08:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-24T08:00"
     }
    },
    "portes_les_valence": {
     "2026-12-09": {
      "slot_start_h": 8,
      "slot_end_h": 20,
-     "mean_max_kt": 19,
-     "mean_max_at": "2026-12-09T11:00",
-     "gust_max_kt": 32,
-     "gust_max_at": "2026-12-09T12:00"
+     "mean_max_kt": 18,
+     "mean_max_at": "2026-12-09T13:00",
+     "gust_max_kt": 29,
+     "gust_max_at": "2026-12-09T14:00"
     },
     "2026-12-10": {
-     "slot_start_h": 8,
-     "slot_end_h": 11,
-     "mean_max_kt": 11,
-     "mean_max_at": "2026-12-10T08:00",
-     "gust_max_kt": 17,
-     "gust_max_at": "2026-12-10T08:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-10T13:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-10T11:00"
     },
     "2026-12-11": {
-     "slot_start_h": 8,
+     "slot_start_h": 9,
      "slot_end_h": 20,
-     "mean_max_kt": 15,
+     "mean_max_kt": 16,
      "mean_max_at": "2026-12-11T13:00",
-     "gust_max_kt": 24,
+     "gust_max_kt": 26,
      "gust_max_at": "2026-12-11T14:00"
     },
     "2026-12-12": {
-     "slot_start_h": 9,
+     "slot_start_h": 8,
      "slot_end_h": 20,
-     "mean_max_kt": 18,
-     "mean_max_at": "2026-12-12T14:00",
-     "gust_max_kt": 29,
-     "gust_max_at": "2026-12-12T16:00"
+     "mean_max_kt": 15,
+     "mean_max_at": "2026-12-12T10:00",
+     "gust_max_kt": 24,
+     "gust_max_at": "2026-12-12T11:00"
     },
     "2026-12-13": {
-     "slot_start_h": 8,
-     "slot_end_h": 19,
-     "mean_max_kt": 14,
-     "mean_max_at": "2026-12-13T13:00",
-     "gust_max_kt": 24,
-     "gust_max_at": "2026-12-13T13:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-13T15:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-13T15:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-14T15:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-14T11:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-14T13:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-14T12:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
@@ -3302,123 +3446,123 @@
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 5,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 2,
-     "gust_max_at": "2026-12-16T19:00"
+     "mean_max_at": "2026-12-16T20:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-16T20:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 8,
-     "mean_max_at": "2026-12-17T13:00",
+     "mean_max_at": "2026-12-17T12:00",
      "gust_max_kt": 12,
-     "gust_max_at": "2026-12-17T19:00"
+     "gust_max_at": "2026-12-17T10:00"
     },
     "2026-12-18": {
-     "slot_start_h": 13,
-     "slot_end_h": 16,
-     "mean_max_kt": 11,
-     "mean_max_at": "2026-12-18T14:00",
-     "gust_max_kt": 31,
+     "slot_start_h": 11,
+     "slot_end_h": 17,
+     "mean_max_kt": 12,
+     "mean_max_at": "2026-12-18T13:00",
+     "gust_max_kt": 20,
      "gust_max_at": "2026-12-18T19:00"
     },
     "2026-12-19": {
-     "slot_start_h": 11,
-     "slot_end_h": 15,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-19T13:00",
-     "gust_max_kt": 24,
+     "slot_start_h": 8,
+     "slot_end_h": 20,
+     "mean_max_kt": 19,
+     "mean_max_at": "2026-12-19T10:00",
+     "gust_max_kt": 25,
      "gust_max_at": "2026-12-19T19:00"
     },
     "2026-12-20": {
-     "slot_start_h": 11,
-     "slot_end_h": 16,
-     "mean_max_kt": 13,
-     "mean_max_at": "2026-12-20T13:00",
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-20T12:00",
      "gust_max_kt": 14,
-     "gust_max_at": "2026-12-20T08:00"
+     "gust_max_at": "2026-12-20T10:00"
     },
     "2026-12-21": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-21T13:00",
-     "gust_max_kt": 17,
-     "gust_max_at": "2026-12-21T14:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-21T17:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-21T20:00"
     },
     "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-22T15:00",
-     "gust_max_kt": 16,
-     "gust_max_at": "2026-12-22T13:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-22T10:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-22T10:00"
     },
     "2026-12-23": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-23T08:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-23T13:00"
+     "slot_start_h": 15,
+     "slot_end_h": 20,
+     "mean_max_kt": 12,
+     "mean_max_at": "2026-12-23T18:00",
+     "gust_max_kt": 21,
+     "gust_max_at": "2026-12-23T17:00"
     },
     "2026-12-24": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-24T13:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-24T13:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-24T08:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-24T08:00"
     }
    },
    "roche_de_glun": {
     "2026-12-09": {
      "slot_start_h": 14,
      "slot_end_h": 20,
-     "mean_max_kt": 14,
-     "mean_max_at": "2026-12-09T18:00",
-     "gust_max_kt": 21,
-     "gust_max_at": "2026-12-09T18:00"
+     "mean_max_kt": 13,
+     "mean_max_at": "2026-12-09T15:00",
+     "gust_max_kt": 22,
+     "gust_max_at": "2026-12-09T20:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-10T08:00",
-     "gust_max_kt": 11,
-     "gust_max_at": "2026-12-10T08:00"
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-10T13:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-10T13:00"
     },
     "2026-12-11": {
-     "slot_start_h": 11,
-     "slot_end_h": 16,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-11T14:00",
-     "gust_max_kt": 19,
-     "gust_max_at": "2026-12-11T14:00"
+     "slot_start_h": 10,
+     "slot_end_h": 18,
+     "mean_max_kt": 14,
+     "mean_max_at": "2026-12-11T15:00",
+     "gust_max_kt": 22,
+     "gust_max_at": "2026-12-11T15:00"
     },
     "2026-12-12": {
-     "slot_start_h": 10,
-     "slot_end_h": 17,
-     "mean_max_kt": 14,
+     "slot_start_h": 12,
+     "slot_end_h": 16,
+     "mean_max_kt": 12,
      "mean_max_at": "2026-12-12T13:00",
-     "gust_max_kt": 24,
+     "gust_max_kt": 20,
      "gust_max_at": "2026-12-12T13:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-13T13:00",
-     "gust_max_kt": 18,
-     "gust_max_at": "2026-12-13T13:00"
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-13T08:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-13T15:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-14T08:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-14T08:00"
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-14T13:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-14T13:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
@@ -3432,123 +3576,123 @@
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 3,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 2,
-     "gust_max_at": "2026-12-16T19:00"
+     "mean_max_at": "2026-12-16T20:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-16T20:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-17T13:00",
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-17T12:00",
      "gust_max_kt": 12,
-     "gust_max_at": "2026-12-17T19:00"
+     "gust_max_at": "2026-12-17T10:00"
     },
     "2026-12-18": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-18T15:00",
-     "gust_max_kt": 31,
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-18T13:00",
+     "gust_max_kt": 20,
      "gust_max_at": "2026-12-18T19:00"
     },
     "2026-12-19": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-19T13:00",
-     "gust_max_kt": 24,
+     "slot_start_h": 8,
+     "slot_end_h": 20,
+     "mean_max_kt": 16,
+     "mean_max_at": "2026-12-19T11:00",
+     "gust_max_kt": 25,
      "gust_max_at": "2026-12-19T19:00"
     },
     "2026-12-20": {
-     "slot_start_h": 11,
-     "slot_end_h": 16,
-     "mean_max_kt": 13,
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 7,
      "mean_max_at": "2026-12-20T13:00",
      "gust_max_kt": 14,
-     "gust_max_at": "2026-12-20T08:00"
+     "gust_max_at": "2026-12-20T10:00"
     },
     "2026-12-21": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-21T13:00",
-     "gust_max_kt": 17,
-     "gust_max_at": "2026-12-21T14:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-21T18:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-21T20:00"
     },
     "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-22T13:00",
-     "gust_max_kt": 16,
-     "gust_max_at": "2026-12-22T13:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-22T08:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-22T10:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-23T08:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-23T13:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-23T17:00",
+     "gust_max_kt": 21,
+     "gust_max_at": "2026-12-23T17:00"
     },
     "2026-12-24": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-24T13:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-24T13:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-24T08:00",
+     "gust_max_kt": 14,
+     "gust_max_at": "2026-12-24T08:00"
     }
    },
    "cruas": {
     "2026-12-09": {
      "slot_start_h": 8,
      "slot_end_h": 20,
-     "mean_max_kt": 27,
-     "mean_max_at": "2026-12-09T12:00",
-     "gust_max_kt": 43,
-     "gust_max_at": "2026-12-09T13:00"
+     "mean_max_kt": 26,
+     "mean_max_at": "2026-12-09T13:00",
+     "gust_max_kt": 41,
+     "gust_max_at": "2026-12-09T09:00"
     },
     "2026-12-10": {
      "slot_start_h": 8,
      "slot_end_h": 18,
-     "mean_max_kt": 14,
-     "mean_max_at": "2026-12-10T10:00",
-     "gust_max_kt": 22,
-     "gust_max_at": "2026-12-10T13:00"
+     "mean_max_kt": 18,
+     "mean_max_at": "2026-12-10T15:00",
+     "gust_max_kt": 27,
+     "gust_max_at": "2026-12-10T15:00"
     },
     "2026-12-11": {
-     "slot_start_h": 11,
-     "slot_end_h": 17,
+     "slot_start_h": 12,
+     "slot_end_h": 18,
      "mean_max_kt": 14,
-     "mean_max_at": "2026-12-11T13:00",
-     "gust_max_kt": 23,
-     "gust_max_at": "2026-12-11T14:00"
+     "mean_max_at": "2026-12-11T16:00",
+     "gust_max_kt": 21,
+     "gust_max_at": "2026-12-11T17:00"
     },
     "2026-12-12": {
      "slot_start_h": 8,
      "slot_end_h": 20,
-     "mean_max_kt": 21,
-     "mean_max_at": "2026-12-12T15:00",
+     "mean_max_kt": 20,
+     "mean_max_at": "2026-12-12T10:00",
      "gust_max_kt": 34,
-     "gust_max_at": "2026-12-12T15:00"
+     "gust_max_at": "2026-12-12T11:00"
     },
     "2026-12-13": {
-     "slot_start_h": 8,
-     "slot_end_h": 19,
-     "mean_max_kt": 20,
-     "mean_max_at": "2026-12-13T16:00",
-     "gust_max_kt": 32,
-     "gust_max_at": "2026-12-13T16:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 11,
+     "mean_max_at": "2026-12-13T11:00",
+     "gust_max_kt": 17,
+     "gust_max_at": "2026-12-13T11:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-14T13:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-14T11:00"
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-14T09:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-14T09:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
@@ -3561,124 +3705,124 @@
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-16T09:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-16T08:00",
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-16T08:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-17T20:00",
-     "gust_max_kt": 23,
-     "gust_max_at": "2026-12-17T20:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-17T12:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-17T14:00"
     },
     "2026-12-18": {
-     "slot_start_h": 14,
-     "slot_end_h": 19,
-     "mean_max_kt": 10,
-     "mean_max_at": "2026-12-18T16:00",
-     "gust_max_kt": 40,
-     "gust_max_at": "2026-12-18T12:00"
+     "slot_start_h": 10,
+     "slot_end_h": 20,
+     "mean_max_kt": 14,
+     "mean_max_at": "2026-12-18T14:00",
+     "gust_max_kt": 26,
+     "gust_max_at": "2026-12-18T20:00"
     },
     "2026-12-19": {
      "slot_start_h": 8,
-     "slot_end_h": 14,
-     "mean_max_kt": 11,
-     "mean_max_at": "2026-12-19T12:00",
-     "gust_max_kt": 31,
-     "gust_max_at": "2026-12-19T08:00"
+     "slot_end_h": 20,
+     "mean_max_kt": 21,
+     "mean_max_at": "2026-12-19T11:00",
+     "gust_max_kt": 32,
+     "gust_max_at": "2026-12-19T09:00"
     },
     "2026-12-20": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 5,
+     "slot_start_h": 11,
+     "slot_end_h": 14,
+     "mean_max_kt": 11,
      "mean_max_at": "2026-12-20T13:00",
-     "gust_max_kt": 22,
-     "gust_max_at": "2026-12-20T08:00"
+     "gust_max_kt": 26,
+     "gust_max_at": "2026-12-20T10:00"
     },
     "2026-12-21": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-21T14:00",
-     "gust_max_kt": 3,
-     "gust_max_at": "2026-12-21T13:00"
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-21T13:00",
+     "gust_max_kt": 22,
+     "gust_max_at": "2026-12-21T19:00"
     },
     "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 8,
      "mean_max_at": "2026-12-22T16:00",
-     "gust_max_kt": 21,
-     "gust_max_at": "2026-12-22T14:00"
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-22T16:00"
     },
     "2026-12-23": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-23T16:00",
-     "gust_max_kt": 2,
-     "gust_max_at": "2026-12-23T08:00"
+     "slot_start_h": 14,
+     "slot_end_h": 20,
+     "mean_max_kt": 12,
+     "mean_max_at": "2026-12-23T17:00",
+     "gust_max_kt": 24,
+     "gust_max_at": "2026-12-23T14:00"
     },
     "2026-12-24": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 7,
      "mean_max_at": "2026-12-24T13:00",
-     "gust_max_kt": 2,
+     "gust_max_kt": 16,
      "gust_max_at": "2026-12-24T08:00"
     }
    },
    "st_alban_du_rhone": {
     "2026-12-09": {
-     "slot_start_h": 8,
-     "slot_end_h": 12,
-     "mean_max_kt": 12,
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 13,
      "mean_max_at": "2026-12-09T08:00",
-     "gust_max_kt": 19,
+     "gust_max_kt": 21,
      "gust_max_at": "2026-12-09T08:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-10T20:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-10T20:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-10T19:00",
+     "gust_max_kt": 6,
+     "gust_max_at": "2026-12-10T16:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
+     "mean_max_kt": 9,
      "mean_max_at": "2026-12-11T13:00",
-     "gust_max_kt": 14,
-     "gust_max_at": "2026-12-11T14:00"
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-11T15:00"
     },
     "2026-12-12": {
-     "slot_start_h": 10,
-     "slot_end_h": 16,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-12T14:00",
-     "gust_max_kt": 20,
-     "gust_max_at": "2026-12-12T14:00"
+     "slot_start_h": 11,
+     "slot_end_h": 14,
+     "mean_max_kt": 11,
+     "mean_max_at": "2026-12-12T12:00",
+     "gust_max_kt": 18,
+     "gust_max_at": "2026-12-12T12:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-13T13:00",
-     "gust_max_kt": 14,
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-13T12:00",
+     "gust_max_kt": 4,
      "gust_max_at": "2026-12-13T13:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-14T13:00",
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-14T08:00",
      "gust_max_kt": 5,
-     "gust_max_at": "2026-12-14T20:00"
+     "gust_max_at": "2026-12-14T08:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
@@ -3691,490 +3835,100 @@
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-16T13:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-16T20:00",
+     "gust_max_kt": 2,
+     "gust_max_at": "2026-12-16T18:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 5,
-     "mean_max_at": "2026-12-17T13:00",
-     "gust_max_kt": 2,
-     "gust_max_at": "2026-12-17T14:00"
+     "mean_max_at": "2026-12-17T08:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-17T13:00"
     },
     "2026-12-18": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-18T16:00",
-     "gust_max_kt": 22,
-     "gust_max_at": "2026-12-18T08:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-18T13:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-18T15:00"
     },
     "2026-12-19": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-19T13:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-19T20:00"
+     "slot_start_h": 8,
+     "slot_end_h": 19,
+     "mean_max_kt": 13,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-19T08:00"
     },
     "2026-12-20": {
-     "slot_start_h": 11,
-     "slot_end_h": 17,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-20T13:00",
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-20T17:00",
      "gust_max_kt": 4,
-     "gust_max_at": "2026-12-20T13:00"
+     "gust_max_at": "2026-12-20T18:00"
     },
     "2026-12-21": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-21T13:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-21T13:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-21T08:00",
+     "gust_max_kt": 2,
+     "gust_max_at": "2026-12-21T08:00"
     },
     "2026-12-22": {
-     "slot_start_h": 12,
-     "slot_end_h": 17,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-22T14:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-22T13:00"
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-22T20:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-22T20:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-23T08:00",
-     "gust_max_kt": 3,
-     "gust_max_at": "2026-12-23T08:00"
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-23T16:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-23T13:00"
     },
     "2026-12-24": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 1,
-     "mean_max_at": "2026-12-24T10:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-24T12:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-24T08:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-24T20:00"
     }
    },
    "pont_de_chavanay": {
     "2026-12-09": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-09T08:00",
-     "gust_max_kt": 14,
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-09T10:00",
+     "gust_max_kt": 15,
      "gust_max_at": "2026-12-09T09:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-10T13:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-10T14:00"
-    },
-    "2026-12-11": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-11T13:00",
-     "gust_max_kt": 13,
-     "gust_max_at": "2026-12-11T15:00"
-    },
-    "2026-12-12": {
-     "slot_start_h": 10,
-     "slot_end_h": 16,
-     "mean_max_kt": 13,
-     "mean_max_at": "2026-12-12T13:00",
-     "gust_max_kt": 21,
-     "gust_max_at": "2026-12-12T13:00"
-    },
-    "2026-12-13": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-13T16:00",
-     "gust_max_kt": 13,
-     "gust_max_at": "2026-12-13T16:00"
-    },
-    "2026-12-14": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-14T13:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-14T20:00"
-    },
-    "2026-12-15": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-15T10:00",
-     "gust_max_kt": 3,
-     "gust_max_at": "2026-12-15T08:00"
-    },
-    "2026-12-16": {
-     "slot_start_h": null,
-     "slot_end_h": null,
      "mean_max_kt": 4,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-16T13:00"
-    },
-    "2026-12-17": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-17T13:00",
-     "gust_max_kt": 2,
-     "gust_max_at": "2026-12-17T14:00"
-    },
-    "2026-12-18": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-18T16:00",
-     "gust_max_kt": 22,
-     "gust_max_at": "2026-12-18T08:00"
-    },
-    "2026-12-19": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-19T13:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-19T20:00"
-    },
-    "2026-12-20": {
-     "slot_start_h": 11,
-     "slot_end_h": 17,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-20T13:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-20T13:00"
-    },
-    "2026-12-21": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-21T13:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-21T13:00"
-    },
-    "2026-12-22": {
-     "slot_start_h": 12,
-     "slot_end_h": 17,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-22T14:00",
+     "mean_max_at": "2026-12-10T18:00",
      "gust_max_kt": 6,
-     "gust_max_at": "2026-12-22T13:00"
-    },
-    "2026-12-23": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-23T08:00",
-     "gust_max_kt": 3,
-     "gust_max_at": "2026-12-23T08:00"
-    },
-    "2026-12-24": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 1,
-     "mean_max_at": "2026-12-24T10:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-24T12:00"
-    }
-   },
-   "loire_sur_rhone": {
-    "2026-12-09": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-09T11:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-09T08:00"
-    },
-    "2026-12-10": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-10T20:00",
-     "gust_max_kt": 11,
-     "gust_max_at": "2026-12-10T20:00"
-    },
-    "2026-12-11": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-11T14:00",
-     "gust_max_kt": 14,
-     "gust_max_at": "2026-12-11T14:00"
-    },
-    "2026-12-12": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-12T13:00",
-     "gust_max_kt": 16,
-     "gust_max_at": "2026-12-12T14:00"
-    },
-    "2026-12-13": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-13T20:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-13T20:00"
-    },
-    "2026-12-14": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-14T20:00",
-     "gust_max_kt": 8,
-     "gust_max_at": "2026-12-14T20:00"
-    },
-    "2026-12-15": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-15T09:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-15T08:00"
-    },
-    "2026-12-16": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-16T13:00"
-    },
-    "2026-12-17": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-17T14:00",
-     "gust_max_kt": 2,
-     "gust_max_at": "2026-12-17T14:00"
-    },
-    "2026-12-18": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-18T15:00",
-     "gust_max_kt": 22,
-     "gust_max_at": "2026-12-18T08:00"
-    },
-    "2026-12-19": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-19T13:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-19T20:00"
-    },
-    "2026-12-20": {
-     "slot_start_h": 13,
-     "slot_end_h": 16,
-     "mean_max_kt": 11,
-     "mean_max_at": "2026-12-20T14:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-20T13:00"
-    },
-    "2026-12-21": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-21T13:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-21T13:00"
-    },
-    "2026-12-22": {
-     "slot_start_h": 13,
-     "slot_end_h": 16,
-     "mean_max_kt": 11,
-     "mean_max_at": "2026-12-22T14:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-22T13:00"
-    },
-    "2026-12-23": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-23T08:00",
-     "gust_max_kt": 3,
-     "gust_max_at": "2026-12-23T08:00"
-    },
-    "2026-12-24": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-24T11:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-24T12:00"
-    }
-   },
-   "st_cyr_sur_le_rhone": {
-    "2026-12-09": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-09T08:00",
-     "gust_max_kt": 11,
-     "gust_max_at": "2026-12-09T08:00"
-    },
-    "2026-12-10": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-10T20:00",
-     "gust_max_kt": 11,
-     "gust_max_at": "2026-12-10T20:00"
+     "gust_max_at": "2026-12-10T08:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 10,
      "mean_max_at": "2026-12-11T14:00",
-     "gust_max_kt": 16,
-     "gust_max_at": "2026-12-11T15:00"
-    },
-    "2026-12-12": {
-     "slot_start_h": 11,
-     "slot_end_h": 16,
-     "mean_max_kt": 12,
-     "mean_max_at": "2026-12-12T13:00",
-     "gust_max_kt": 20,
-     "gust_max_at": "2026-12-12T13:00"
-    },
-    "2026-12-13": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-13T11:00",
-     "gust_max_kt": 11,
-     "gust_max_at": "2026-12-13T11:00"
-    },
-    "2026-12-14": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-14T20:00",
-     "gust_max_kt": 8,
-     "gust_max_at": "2026-12-14T20:00"
-    },
-    "2026-12-15": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-15T09:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-15T08:00"
-    },
-    "2026-12-16": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-16T13:00"
-    },
-    "2026-12-17": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-17T14:00",
-     "gust_max_kt": 2,
-     "gust_max_at": "2026-12-17T14:00"
-    },
-    "2026-12-18": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-18T15:00",
-     "gust_max_kt": 22,
-     "gust_max_at": "2026-12-18T08:00"
-    },
-    "2026-12-19": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-19T13:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-19T20:00"
-    },
-    "2026-12-20": {
-     "slot_start_h": 13,
-     "slot_end_h": 16,
-     "mean_max_kt": 11,
-     "mean_max_at": "2026-12-20T14:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-20T13:00"
-    },
-    "2026-12-21": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-21T13:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-21T13:00"
-    },
-    "2026-12-22": {
-     "slot_start_h": 13,
-     "slot_end_h": 16,
-     "mean_max_kt": 11,
-     "mean_max_at": "2026-12-22T14:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-22T13:00"
-    },
-    "2026-12-23": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-23T08:00",
-     "gust_max_kt": 3,
-     "gust_max_at": "2026-12-23T08:00"
-    },
-    "2026-12-24": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-24T11:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-24T12:00"
-    }
-   },
-   "st_romain_des_iles": {
-    "2026-12-09": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-09T15:00",
-     "gust_max_kt": 7,
-     "gust_max_at": "2026-12-09T17:00"
-    },
-    "2026-12-10": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-10T19:00",
-     "gust_max_kt": 13,
-     "gust_max_at": "2026-12-10T20:00"
-    },
-    "2026-12-11": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-11T18:00",
-     "gust_max_kt": 13,
-     "gust_max_at": "2026-12-11T16:00"
+     "gust_max_kt": 17,
+     "gust_max_at": "2026-12-11T14:00"
     },
     "2026-12-12": {
      "slot_start_h": null,
@@ -4182,242 +3936,242 @@
      "mean_max_kt": 9,
      "mean_max_at": "2026-12-12T12:00",
      "gust_max_kt": 15,
-     "gust_max_at": "2026-12-12T14:00"
+     "gust_max_at": "2026-12-12T13:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-13T13:00",
-     "gust_max_kt": 14,
-     "gust_max_at": "2026-12-13T20:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-13T17:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-13T18:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-14T18:00",
-     "gust_max_kt": 16,
-     "gust_max_at": "2026-12-14T17:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-14T13:00",
+     "gust_max_kt": 7,
+     "gust_max_at": "2026-12-14T13:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-15T08:00",
-     "gust_max_kt": 17,
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-15T10:00",
+     "gust_max_kt": 3,
      "gust_max_at": "2026-12-15T08:00"
     },
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-16T13:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-16T20:00",
+     "gust_max_kt": 2,
+     "gust_max_at": "2026-12-16T18:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-17T13:00",
-     "gust_max_kt": 6,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-17T08:00",
+     "gust_max_kt": 12,
      "gust_max_at": "2026-12-17T13:00"
     },
     "2026-12-18": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-18T10:00",
-     "gust_max_kt": 16,
-     "gust_max_at": "2026-12-18T08:00"
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-18T13:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-18T15:00"
     },
     "2026-12-19": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-19T13:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-19T10:00"
+     "slot_start_h": 8,
+     "slot_end_h": 19,
+     "mean_max_kt": 13,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-19T08:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-20T11:00",
-     "gust_max_kt": 14,
-     "gust_max_at": "2026-12-20T08:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-20T17:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-20T18:00"
     },
     "2026-12-21": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-21T12:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-21T11:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-21T08:00",
+     "gust_max_kt": 2,
+     "gust_max_at": "2026-12-21T08:00"
     },
     "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-22T14:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-22T15:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-22T20:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-22T20:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-23T08:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-23T10:00"
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-23T16:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-23T13:00"
     },
     "2026-12-24": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 4,
-     "mean_max_at": "2026-12-24T10:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-24T10:00"
+     "mean_max_at": "2026-12-24T08:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-24T20:00"
     }
    },
-   "pont_darciat": {
+   "loire_sur_rhone": {
     "2026-12-09": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-09T17:00",
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-09T08:00",
      "gust_max_kt": 8,
-     "gust_max_at": "2026-12-09T18:00"
+     "gust_max_at": "2026-12-09T08:00"
     },
     "2026-12-10": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
+     "mean_max_kt": 10,
      "mean_max_at": "2026-12-10T19:00",
-     "gust_max_kt": 14,
+     "gust_max_kt": 16,
      "gust_max_at": "2026-12-10T19:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-11T19:00",
-     "gust_max_kt": 14,
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-11T13:00",
+     "gust_max_kt": 15,
      "gust_max_at": "2026-12-11T14:00"
     },
     "2026-12-12": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-12T12:00",
-     "gust_max_kt": 14,
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-12T14:00",
+     "gust_max_kt": 11,
      "gust_max_at": "2026-12-12T14:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-13T13:00",
-     "gust_max_kt": 14,
-     "gust_max_at": "2026-12-13T20:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-13T09:00",
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-13T13:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-14T18:00",
-     "gust_max_kt": 16,
-     "gust_max_at": "2026-12-14T17:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-14T20:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-14T20:00"
     },
     "2026-12-15": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 8,
-     "mean_max_at": "2026-12-15T08:00",
-     "gust_max_kt": 17,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-15T09:00",
+     "gust_max_kt": 6,
      "gust_max_at": "2026-12-15T08:00"
     },
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-16T13:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-16T20:00",
+     "gust_max_kt": 2,
+     "gust_max_at": "2026-12-16T18:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-17T13:00",
-     "gust_max_kt": 6,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-17T08:00",
+     "gust_max_kt": 12,
      "gust_max_at": "2026-12-17T13:00"
     },
     "2026-12-18": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-18T10:00",
-     "gust_max_kt": 16,
-     "gust_max_at": "2026-12-18T08:00"
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-18T14:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-18T15:00"
     },
     "2026-12-19": {
-     "slot_start_h": null,
-     "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-19T13:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-19T10:00"
+     "slot_start_h": 8,
+     "slot_end_h": 20,
+     "mean_max_kt": 12,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-19T08:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 6,
-     "mean_max_at": "2026-12-20T11:00",
-     "gust_max_kt": 14,
-     "gust_max_at": "2026-12-20T08:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-20T19:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-20T18:00"
     },
     "2026-12-21": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-21T12:00",
-     "gust_max_kt": 5,
-     "gust_max_at": "2026-12-21T11:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-21T08:00",
+     "gust_max_kt": 2,
+     "gust_max_at": "2026-12-21T08:00"
     },
     "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-22T14:00",
-     "gust_max_kt": 6,
-     "gust_max_at": "2026-12-22T15:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-22T20:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-22T20:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
-     "mean_max_at": "2026-12-23T08:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-23T10:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-23T16:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-23T13:00"
     },
     "2026-12-24": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 4,
-     "mean_max_at": "2026-12-24T10:00",
-     "gust_max_kt": 10,
-     "gust_max_at": "2026-12-24T10:00"
+     "mean_max_at": "2026-12-24T20:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-24T20:00"
     }
    },
-   "wwmeyzieu": {
+   "st_cyr_sur_le_rhone": {
     "2026-12-09": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-09T09:00",
-     "gust_max_kt": 8,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-09T08:00",
+     "gust_max_kt": 11,
      "gust_max_at": "2026-12-09T08:00"
     },
     "2026-12-10": {
@@ -4425,32 +4179,422 @@
      "slot_end_h": null,
      "mean_max_kt": 6,
      "mean_max_at": "2026-12-10T20:00",
-     "gust_max_kt": 12,
+     "gust_max_kt": 10,
      "gust_max_at": "2026-12-10T20:00"
     },
     "2026-12-11": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
-     "mean_max_at": "2026-12-11T19:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-11T20:00"
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-11T13:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-11T14:00"
     },
     "2026-12-12": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 8,
      "mean_max_at": "2026-12-12T14:00",
-     "gust_max_kt": 16,
+     "gust_max_kt": 14,
      "gust_max_at": "2026-12-12T14:00"
     },
     "2026-12-13": {
      "slot_start_h": null,
      "slot_end_h": null,
      "mean_max_kt": 3,
-     "mean_max_at": "2026-12-13T17:00",
+     "mean_max_at": "2026-12-13T13:00",
      "gust_max_kt": 6,
-     "gust_max_at": "2026-12-13T15:00"
+     "gust_max_at": "2026-12-13T14:00"
+    },
+    "2026-12-14": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-14T08:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-14T20:00"
+    },
+    "2026-12-15": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-15T09:00",
+     "gust_max_kt": 6,
+     "gust_max_at": "2026-12-15T08:00"
+    },
+    "2026-12-16": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-16T20:00",
+     "gust_max_kt": 2,
+     "gust_max_at": "2026-12-16T18:00"
+    },
+    "2026-12-17": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-17T08:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-17T13:00"
+    },
+    "2026-12-18": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-18T14:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-18T15:00"
+    },
+    "2026-12-19": {
+     "slot_start_h": 8,
+     "slot_end_h": 20,
+     "mean_max_kt": 12,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-19T08:00"
+    },
+    "2026-12-20": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-20T19:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-20T18:00"
+    },
+    "2026-12-21": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-21T08:00",
+     "gust_max_kt": 2,
+     "gust_max_at": "2026-12-21T08:00"
+    },
+    "2026-12-22": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-22T20:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-22T20:00"
+    },
+    "2026-12-23": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-23T16:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-23T13:00"
+    },
+    "2026-12-24": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-24T20:00",
+     "gust_max_kt": 4,
+     "gust_max_at": "2026-12-24T20:00"
+    }
+   },
+   "st_romain_des_iles": {
+    "2026-12-09": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-09T13:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-09T14:00"
+    },
+    "2026-12-10": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-10T20:00",
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-10T20:00"
+    },
+    "2026-12-11": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-11T12:00",
+     "gust_max_kt": 17,
+     "gust_max_at": "2026-12-11T13:00"
+    },
+    "2026-12-12": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-12T12:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-12T13:00"
+    },
+    "2026-12-13": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-13T15:00",
+     "gust_max_kt": 9,
+     "gust_max_at": "2026-12-13T16:00"
+    },
+    "2026-12-14": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-14T13:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-14T17:00"
+    },
+    "2026-12-15": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-15T08:00",
+     "gust_max_kt": 17,
+     "gust_max_at": "2026-12-15T08:00"
+    },
+    "2026-12-16": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-16T19:00",
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-16T18:00"
+    },
+    "2026-12-17": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-17T13:00",
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-17T13:00"
+    },
+    "2026-12-18": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-18T13:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-18T15:00"
+    },
+    "2026-12-19": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-19T10:00"
+    },
+    "2026-12-20": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-20T13:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-20T16:00"
+    },
+    "2026-12-21": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-21T08:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-21T10:00"
+    },
+    "2026-12-22": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-22T20:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-22T13:00"
+    },
+    "2026-12-23": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-23T08:00",
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-23T13:00"
+    },
+    "2026-12-24": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-24T20:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-24T20:00"
+    }
+   },
+   "pont_darciat": {
+    "2026-12-09": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-09T20:00",
+     "gust_max_kt": 9,
+     "gust_max_at": "2026-12-09T14:00"
+    },
+    "2026-12-10": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-10T19:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-10T19:00"
+    },
+    "2026-12-11": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 10,
+     "mean_max_at": "2026-12-11T12:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-11T12:00"
+    },
+    "2026-12-12": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-12T12:00",
+     "gust_max_kt": 7,
+     "gust_max_at": "2026-12-12T12:00"
+    },
+    "2026-12-13": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-13T11:00",
+     "gust_max_kt": 11,
+     "gust_max_at": "2026-12-13T12:00"
+    },
+    "2026-12-14": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-14T13:00",
+     "gust_max_kt": 16,
+     "gust_max_at": "2026-12-14T17:00"
+    },
+    "2026-12-15": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-15T08:00",
+     "gust_max_kt": 17,
+     "gust_max_at": "2026-12-15T08:00"
+    },
+    "2026-12-16": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-16T19:00",
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-16T18:00"
+    },
+    "2026-12-17": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 8,
+     "mean_max_at": "2026-12-17T13:00",
+     "gust_max_kt": 20,
+     "gust_max_at": "2026-12-17T13:00"
+    },
+    "2026-12-18": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-18T13:00",
+     "gust_max_kt": 8,
+     "gust_max_at": "2026-12-18T15:00"
+    },
+    "2026-12-19": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-19T12:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-19T10:00"
+    },
+    "2026-12-20": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-20T13:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-20T16:00"
+    },
+    "2026-12-21": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-21T08:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-21T10:00"
+    },
+    "2026-12-22": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-22T20:00",
+     "gust_max_kt": 10,
+     "gust_max_at": "2026-12-22T13:00"
+    },
+    "2026-12-23": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-23T08:00",
+     "gust_max_kt": 13,
+     "gust_max_at": "2026-12-23T13:00"
+    },
+    "2026-12-24": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-24T20:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-24T20:00"
+    }
+   },
+   "wwmeyzieu": {
+    "2026-12-09": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-09T08:00",
+     "gust_max_kt": 9,
+     "gust_max_at": "2026-12-09T08:00"
+    },
+    "2026-12-10": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-10T17:00",
+     "gust_max_kt": 6,
+     "gust_max_at": "2026-12-10T20:00"
+    },
+    "2026-12-11": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-11T14:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-11T14:00"
+    },
+    "2026-12-12": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 6,
+     "mean_max_at": "2026-12-12T11:00",
+     "gust_max_kt": 12,
+     "gust_max_at": "2026-12-12T12:00"
+    },
+    "2026-12-13": {
+     "slot_start_h": null,
+     "slot_end_h": null,
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-13T08:00",
+     "gust_max_kt": 7,
+     "gust_max_at": "2026-12-13T09:00"
     },
     "2026-12-14": {
      "slot_start_h": null,
@@ -4471,74 +4615,74 @@
     "2026-12-16": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-16T13:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-16T13:00"
+     "mean_max_kt": 2,
+     "mean_max_at": "2026-12-16T20:00",
+     "gust_max_kt": 2,
+     "gust_max_at": "2026-12-16T19:00"
     },
     "2026-12-17": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-17T16:00",
-     "gust_max_kt": 2,
-     "gust_max_at": "2026-12-17T18:00"
+     "mean_max_kt": 7,
+     "mean_max_at": "2026-12-17T13:00",
+     "gust_max_kt": 15,
+     "gust_max_at": "2026-12-17T13:00"
     },
     "2026-12-18": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 2,
-     "mean_max_at": "2026-12-18T20:00",
-     "gust_max_kt": 20,
+     "mean_max_kt": 5,
+     "mean_max_at": "2026-12-18T15:00",
+     "gust_max_kt": 13,
      "gust_max_at": "2026-12-18T19:00"
     },
     "2026-12-19": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-19T13:00",
-     "gust_max_kt": 11,
-     "gust_max_at": "2026-12-19T20:00"
+     "mean_max_kt": 9,
+     "mean_max_at": "2026-12-19T18:00",
+     "gust_max_kt": 21,
+     "gust_max_at": "2026-12-19T08:00"
     },
     "2026-12-20": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 9,
-     "mean_max_at": "2026-12-20T16:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-20T08:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-20T19:00",
+     "gust_max_kt": 7,
+     "gust_max_at": "2026-12-20T17:00"
     },
     "2026-12-21": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 4,
+     "mean_max_kt": 3,
      "mean_max_at": "2026-12-21T13:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-21T11:00"
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-21T10:00"
     },
     "2026-12-22": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 5,
-     "mean_max_at": "2026-12-22T13:00",
-     "gust_max_kt": 12,
-     "gust_max_at": "2026-12-22T16:00"
+     "mean_max_kt": 3,
+     "mean_max_at": "2026-12-22T20:00",
+     "gust_max_kt": 7,
+     "gust_max_at": "2026-12-22T20:00"
     },
     "2026-12-23": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 7,
+     "mean_max_kt": 3,
      "mean_max_at": "2026-12-23T08:00",
-     "gust_max_kt": 4,
-     "gust_max_at": "2026-12-23T11:00"
+     "gust_max_kt": 5,
+     "gust_max_at": "2026-12-23T08:00"
     },
     "2026-12-24": {
      "slot_start_h": null,
      "slot_end_h": null,
-     "mean_max_kt": 3,
-     "mean_max_at": "2026-12-24T13:00",
-     "gust_max_kt": 9,
-     "gust_max_at": "2026-12-24T10:00"
+     "mean_max_kt": 4,
+     "mean_max_at": "2026-12-24T19:00",
+     "gust_max_kt": 7,
+     "gust_max_at": "2026-12-24T20:00"
     }
    }
   }
