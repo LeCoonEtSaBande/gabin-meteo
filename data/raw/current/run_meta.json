@@ -1,20 +1,13 @@
 {
-  "run_id": "2026-12-15T18:15:00+01:00",
-  "fetched_at": "2026-12-16T02:24:12+01:00",
-  "last_update_at": "2026-12-16T02:24:12+01:00",
-  "last_update_label": "16/12/2026 02:24",
+  "run_id": "2026-12-16T06:15:00+01:00",
+  "fetched_at": "2026-12-16T17:09:33+01:00",
+  "last_update_at": "2026-12-16T17:09:33+01:00",
+  "last_update_label": "16/12/2026 17:09",
   "timezone": "Europe/Paris",
-  "n_forecast_rows": 21478,
-  "n_ok": 125,
+  "n_forecast_rows": 23166,
+  "n_ok": 126,
   "n_partial": 0,
-  "n_failed": 1,
+  "n_failed": 0,
   "nulls_replaced_by_zero": 0,
-  "failed": [
-    {
-      "spot_key": "cap_des_seselets",
-      "model_key": "AROMEHD",
-      "error_message": "Réseau : _ssl.c:994: The handshake operation timed out",
-      "http_status": ""
-    }
-  ]
+  "failed": []
 }
