@@ -1,7 +1,7 @@
 # Gabin-meteo — prévisions de vent des spots (Rhône-Alpes / Léman)
 
-- Prévisions collectées le : 16/12/2026 02:24 (Europe/Paris)
-- Fichiers générés le : 2026-12-16T02:33:07+01:00
+- Prévisions collectées le : 16/12/2026 17:09 (Europe/Paris)
+- Fichiers générés le : 2026-12-16T17:13:03+01:00
 - Collecte prévue 3 fois par jour (vers 7h30, 13h30 et 19h30, une heure plus tôt en hiver). GitHub la retarde parfois de plusieurs heures : se fier à la date de collecte ci-dessus.
 - Carte : https://lecoonetsabande.github.io/gabin-meteo/
 - Archive des prévisions de la veille à 23 h (AROME HD et ICON-CH1 bruts) : https://raw.githubusercontent.com/LeCoonEtSaBande/gabin-meteo/archive-previsions/index.md
@@ -43,343 +43,343 @@ Courbe des puces : AROMEIFS pour les spots AROME HD, ICONIFS (ICON-CH1 → ICON-
 
 | Spot | Moy. max | Raf. | Dir. | Créneau | Icône | Pluie sur le créneau, sinon 8h-20h (mm) | T° 15h |
 |---|---|---|---|---|---|---|---|
-| Plage de la pointe - Messery | 6 | 8 | 237° OSO | aucun | soleil-couvert | 0.0 | 6°C |
-| Plage d'Excenevex | 3 | 5 | 232° SO | aucun | soleil-couvert | 0.0 | 6°C |
-| Plage du Vengeron | 3 | 4 | 262° O | aucun | soleil-couvert | 0.0 | 8°C |
-| Plage d'Hermance | 4 | 5 | 236° SO | aucun | soleil-couvert | 0.0 | 8°C |
-| Lac d'Annecy - Plage de Sévrier | 5 | 7 | 336° NNO | aucun | soleil-couvert | 0.0 | 10°C |
-| Lac du Bourget - Cap des Séselets | 4 | 5 | 141° SE | aucun | soleil-couvert | 0.0 | 9°C |
-| Grand Lac de Laffrey - Parking du pré de la rencontre | 17 | 32 | 201° SSO | 11h-20h | soleil-couvert | 0.0 | 11°C |
-| Lac du Monteynard - Treffort - Parking du camping de la Plage | 11 | 18 | 167° SSE | 17h-20h | couvert | 0.0 | 14°C |
-| Portes-lès-Valence - Parking des Surfeurs | 16 | 26 | 197° SSO | 09h-20h | soleil-couvert | 0.0 | 12°C |
-| La Roche-de-Glun - Base Nautique | 10 | 21 | 199° SSO | aucun | soleil-couvert | 0.0 | 12°C |
-| Cruas - Nuclear Spot | 9 | 18 | 195° SSO | aucun | soleil-couvert | 0.0 | 12°C |
-| Centrale de Saint-Alban-du-Rhône | 15 | 25 | 170° S | 11h-20h | soleil-couvert | 0.0 | 12°C |
-| Nord du Pont de Chavanay | 14 | 25 | 173° S | 12h-18h | soleil | 0.0 | 12°C |
-| Loire-sur-Rhône / Chasse-sur-Rhône | 17 | 37 | 173° S | 09h-20h | soleil | 0.0 | 13°C |
-| Saint-Cyr-sur-le-Rhône | 15 | 33 | 197° SSO | 11h-20h | soleil | 0.0 | 13°C |
-| Saint-Romain-des-Iles | 8 | 12 | 188° S | aucun | soleil-couvert | 0.0 | 10°C |
-| Nord du Pont d'Arciat | 8 | 12 | 189° S | aucun | soleil-couvert | 0.0 | 9°C |
-| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 16 | 27 | 193° SSO | 12h-20h | soleil | 0.0 | 12°C |
+| Plage de la pointe - Messery | 6 | 8 | 212° SSO | aucun | soleil-couvert | 0.0 | 6°C |
+| Plage d'Excenevex | 3 | 4 | 233° SO | aucun | couvert | 0.0 | 6°C |
+| Plage du Vengeron | 3 | 0 | 225° SO | aucun | soleil-couvert | 0.0 | 7°C |
+| Plage d'Hermance | 5 | 7 | 213° SSO | aucun | soleil-couvert | 0.0 | 8°C |
+| Lac d'Annecy - Plage de Sévrier | 5 | 7 | 341° NNO | aucun | couvert | 0.0 | 10°C |
+| Lac du Bourget - Cap des Séselets | 4 | 5 | 143° SE | aucun | couvert | 0.0 | 8°C |
+| Grand Lac de Laffrey - Parking du pré de la rencontre | 17 | 32 | 200° SSO | 10h-20h | soleil-couvert | 0.0 | 11°C |
+| Lac du Monteynard - Treffort - Parking du camping de la Plage | 11 | 18 | 183° S | 17h-20h | couvert | 0.0 | 14°C |
+| Portes-lès-Valence - Parking des Surfeurs | 15 | 26 | 197° SSO | 10h-20h | soleil-couvert | 0.0 | 12°C |
+| La Roche-de-Glun - Base Nautique | 10 | 23 | 177° S | aucun | soleil-couvert | 0.0 | 12°C |
+| Cruas - Nuclear Spot | 10 | 18 | 198° SSO | aucun | couvert | 0.0 | 11°C |
+| Centrale de Saint-Alban-du-Rhône | 15 | 26 | 169° S | 11h-20h | soleil-couvert | 0.0 | 12°C |
+| Nord du Pont de Chavanay | 14 | 26 | 171° S | 12h-18h | soleil | 0.0 | 12°C |
+| Loire-sur-Rhône / Chasse-sur-Rhône | 17 | 38 | 175° S | 10h-20h | soleil | 0.0 | 12°C |
+| Saint-Cyr-sur-le-Rhône | 15 | 33 | 198° SSO | 11h-20h | soleil | 0.0 | 12°C |
+| Saint-Romain-des-Iles | 8 | 13 | 193° SSO | aucun | soleil-couvert | 0.0 | 9°C |
+| Nord du Pont d'Arciat | 9 | 12 | 209° SSO | aucun | soleil-couvert | 0.0 | 8°C |
+| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 15 | 26 | 192° SSO | 13h-20h | soleil | 0.0 | 11°C |
 
 ### jeu. 17/12/2026
 
 | Spot | Moy. max | Raf. | Dir. | Créneau | Icône | Pluie sur le créneau, sinon 8h-20h (mm) | T° 15h |
 |---|---|---|---|---|---|---|---|
-| Plage de la pointe - Messery | 5 | 7 | 52° NE | aucun | soleil-couvert | 0.0 | 8°C |
-| Plage d'Excenevex | 8 | 10 | 83° E | aucun | soleil-couvert | 0.0 | 8°C |
-| Plage du Vengeron | 6 | 8 | 11° N | aucun | soleil-couvert | 0.0 | 10°C |
-| Plage d'Hermance | 5 | 8 | 49° NE | aucun | soleil-couvert | 0.0 | 10°C |
-| Lac d'Annecy - Plage de Sévrier | 5 | 7 | 68° ENE | aucun | soleil-couvert | 0.0 | 12°C |
-| Lac du Bourget - Cap des Séselets | 3 | 4 | 340° NNO | aucun | soleil-couvert | 0.0 | 10°C |
-| Grand Lac de Laffrey - Parking du pré de la rencontre | 19 | 36 | 173° S | 08h-20h | couvert | 0.2 | 10°C |
-| Lac du Monteynard - Treffort - Parking du camping de la Plage | 12 | 20 | 178° S | 12h-16h | couvert | 0.0 | 12°C |
-| Portes-lès-Valence - Parking des Surfeurs | 14 | 23 | 216° SO | 10h-15h | couvert | 0.1 | 12°C |
-| La Roche-de-Glun - Base Nautique | 12 | 27 | 188° S | 14h-17h | couvert | 0.1 | 14°C |
-| Cruas - Nuclear Spot | 7 | 14 | 200° SSO | aucun | pluie | 2.0 | 12°C |
-| Centrale de Saint-Alban-du-Rhône | 16 | 26 | 181° S | 08h-20h | couvert | 0.0 | 13°C |
-| Nord du Pont de Chavanay | 14 | 26 | 188° S | 08h-20h | couvert | 0.0 | 13°C |
-| Loire-sur-Rhône / Chasse-sur-Rhône | 9 | 22 | 175° S | aucun | soleil-couvert | 0.0 | 13°C |
-| Saint-Cyr-sur-le-Rhône | 14 | 31 | 195° SSO | 12h-16h | couvert | 0.0 | 13°C |
-| Saint-Romain-des-Iles | 10 | 17 | 189° S | aucun | soleil-couvert | 0.0 | 13°C |
-| Nord du Pont d'Arciat | 9 | 14 | 192° SSO | aucun | soleil-couvert | 0.0 | 12°C |
-| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 10 | 16 | 187° S | aucun | soleil-couvert | 0.0 | 10°C |
+| Plage de la pointe - Messery | 7 | 9 | 98° E | aucun | couvert | 0.0 | 8°C |
+| Plage d'Excenevex | 7 | 10 | 105° ESE | aucun | couvert | 0.0 | 8°C |
+| Plage du Vengeron | 6 | 8 | 14° NNE | aucun | soleil-couvert | 0.0 | 9°C |
+| Plage d'Hermance | 8 | 10 | 77° ENE | aucun | soleil-couvert | 0.0 | 9°C |
+| Lac d'Annecy - Plage de Sévrier | 4 | 4 | 186° S | aucun | soleil-couvert | 0.0 | 10°C |
+| Lac du Bourget - Cap des Séselets | 4 | 5 | 141° SE | aucun | soleil-couvert | 0.0 | 10°C |
+| Grand Lac de Laffrey - Parking du pré de la rencontre | 21 | 40 | 196° SSO | 08h-20h | couvert | 0.0 | 9°C |
+| Lac du Monteynard - Treffort - Parking du camping de la Plage | 13 | 22 | 203° SSO | 10h-16h | couvert | 0.0 | 12°C |
+| Portes-lès-Valence - Parking des Surfeurs | 13 | 24 | 208° SSO | 10h-17h | couvert | 0.5 | 13°C |
+| La Roche-de-Glun - Base Nautique | 13 | 32 | 177° S | 13h-17h | couvert | 0.1 | 14°C |
+| Cruas - Nuclear Spot | 9 | 20 | 193° SSO | aucun | pluie | 1.1 | 13°C |
+| Centrale de Saint-Alban-du-Rhône | 16 | 26 | 185° S | 09h-20h | soleil-couvert | 0.0 | 13°C |
+| Nord du Pont de Chavanay | 17 | 29 | 188° S | 08h-20h | soleil-couvert | 0.0 | 13°C |
+| Loire-sur-Rhône / Chasse-sur-Rhône | 12 | 29 | 179° S | 11h-16h | soleil-couvert | 0.0 | 13°C |
+| Saint-Cyr-sur-le-Rhône | 16 | 35 | 190° S | 10h-20h | soleil-couvert | 0.0 | 13°C |
+| Saint-Romain-des-Iles | 12 | 19 | 195° SSO | aucun | soleil-couvert | 0.0 | 13°C |
+| Nord du Pont d'Arciat | 9 | 14 | 202° SSO | aucun | soleil-couvert | 0.0 | 11°C |
+| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 9 | 16 | 186° S | aucun | soleil-couvert | 0.0 | 11°C |
 
 ### ven. 18/12/2026
 
 | Spot | Moy. max | Raf. | Dir. | Créneau | Icône | Pluie sur le créneau, sinon 8h-20h (mm) | T° 15h |
 |---|---|---|---|---|---|---|---|
-| Plage de la pointe - Messery | 4 | 6 | 229° SO | aucun | couvert | 0.1 | 8°C |
-| Plage d'Excenevex | 5 | 8 | 119° ESE | aucun | couvert | 0.0 | 8°C |
-| Plage du Vengeron | 3 | 4 | 205° SSO | aucun | couvert | 0.1 | 8°C |
-| Plage d'Hermance | 3 | 6 | 164° SSE | aucun | couvert | 0.1 | 8°C |
-| Lac d'Annecy - Plage de Sévrier | 6 | 8 | 354° N | aucun | soleil-couvert | 0.1 | 11°C |
-| Lac du Bourget - Cap des Séselets | 4 | 5 | 68° ENE | aucun | couvert | 0.0 | 9°C |
-| Grand Lac de Laffrey - Parking du pré de la rencontre | 25 | 50 | 171° S | 08h-20h | couvert | 0.7 | 7°C |
-| Lac du Monteynard - Treffort - Parking du camping de la Plage | 15 | 25 | 177° S | 10h-15h | couvert | 0.1 | 11°C |
-| Portes-lès-Valence - Parking des Surfeurs | 18 | 28 | 199° SSO | 08h-20h | couvert | 0.7 | 12°C |
-| La Roche-de-Glun - Base Nautique | 18 | 30 | 196° SSO | 08h-20h | couvert | 0.4 | 12°C |
-| Cruas - Nuclear Spot | 14 | 24 | 181° S | 12h-17h | soleil-couvert | 0.4 | 12°C |
-| Centrale de Saint-Alban-du-Rhône | 19 | 33 | 186° S | 08h-20h | couvert | 0.3 | 12°C |
-| Nord du Pont de Chavanay | 19 | 33 | 186° S | 08h-20h | couvert | 0.3 | 12°C |
-| Loire-sur-Rhône / Chasse-sur-Rhône | 18 | 37 | 195° SSO | 09h-20h | soleil-couvert | 0.3 | 11°C |
-| Saint-Cyr-sur-le-Rhône | 18 | 37 | 195° SSO | 09h-20h | soleil-couvert | 0.3 | 11°C |
-| Saint-Romain-des-Iles | 16 | 23 | 184° S | 13h-20h | soleil-couvert | 0.4 | 12°C |
-| Nord du Pont d'Arciat | 16 | 23 | 184° S | 13h-20h | soleil-couvert | 0.4 | 12°C |
-| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 19 | 32 | 200° SSO | 11h-20h | couvert | 0.0 | 11°C |
+| Plage de la pointe - Messery | 9 | 11 | 198° SSO | aucun | pluie | 1.1 | 8°C |
+| Plage d'Excenevex | 8 | 10 | 204° SSO | aucun | pluie | 1.1 | 8°C |
+| Plage du Vengeron | 9 | 12 | 205° SSO | aucun | pluie | 0.9 | 8°C |
+| Plage d'Hermance | 6 | 8 | 184° S | aucun | pluie | 0.7 | 8°C |
+| Lac d'Annecy - Plage de Sévrier | 5 | 8 | 26° NNE | aucun | couvert | 0.6 | 10°C |
+| Lac du Bourget - Cap des Séselets | 5 | 7 | 30° NNE | aucun | couvert | 0.1 | 9°C |
+| Grand Lac de Laffrey - Parking du pré de la rencontre | 22 | 43 | 172° S | 08h-20h | pluie | 3.0 | 6°C |
+| Lac du Monteynard - Treffort - Parking du camping de la Plage | 10 | 20 | 176° S | aucun | pluie | 1.3 | 9°C |
+| Portes-lès-Valence - Parking des Surfeurs | 16 | 26 | 206° SSO | 11h-19h | pluie | 6.0 | 11°C |
+| La Roche-de-Glun - Base Nautique | 16 | 29 | 200° SSO | 13h-20h | orage | 6.1 | 11°C |
+| Cruas - Nuclear Spot | 11 | 21 | 181° S | aucun | pluie | 11.6 | 10°C |
+| Centrale de Saint-Alban-du-Rhône | 15 | 24 | 178° S | 08h-18h | pluie | 1.2 | 11°C |
+| Nord du Pont de Chavanay | 14 | 30 | 179° S | 11h-18h | pluie | 1.2 | 11°C |
+| Loire-sur-Rhône / Chasse-sur-Rhône | 16 | 34 | 192° SSO | 09h-20h | pluie | 1.5 | 11°C |
+| Saint-Cyr-sur-le-Rhône | 16 | 34 | 192° SSO | 13h-20h | pluie | 1.5 | 11°C |
+| Saint-Romain-des-Iles | 15 | 24 | 178° S | 08h-17h | soleil-couvert | 0.9 | 11°C |
+| Nord du Pont d'Arciat | 16 | 24 | 181° S | 09h-17h | couvert | 0.9 | 11°C |
+| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 19 | 31 | 189° S | 10h-20h | couvert | 0.6 | 11°C |
 
 ### sam. 19/12/2026
 
 | Spot | Moy. max | Raf. | Dir. | Créneau | Icône | Pluie sur le créneau, sinon 8h-20h (mm) | T° 15h |
 |---|---|---|---|---|---|---|---|
-| Plage de la pointe - Messery | 14 | 18 | 217° SO | aucun | couvert | 0.2 | 10°C |
-| Plage d'Excenevex | 10 | 12 | 227° SO | aucun | couvert | 0.6 | 10°C |
-| Plage du Vengeron | 14 | 17 | 221° SO | 13h-17h | couvert | 0.0 | 11°C |
-| Plage d'Hermance | 10 | 15 | 224° SO | aucun | couvert | 0.0 | 10°C |
-| Lac d'Annecy - Plage de Sévrier | 7 | 10 | 348° NNO | aucun | couvert | 0.1 | 11°C |
-| Lac du Bourget - Cap des Séselets | 5 | 7 | 29° NNE | aucun | couvert | 0.0 | 10°C |
-| Grand Lac de Laffrey - Parking du pré de la rencontre | 25 | 50 | 171° S | 08h-20h | pluie | 0.7 | 8°C |
-| Lac du Monteynard - Treffort - Parking du camping de la Plage | 15 | 27 | 176° S | 11h-17h | couvert | 0.0 | 11°C |
-| Portes-lès-Valence - Parking des Surfeurs | 24 | 36 | 191° S | 08h-20h | pluie | 2.6 | 11°C |
-| La Roche-de-Glun - Base Nautique | 22 | 38 | 189° S | 08h-20h | pluie | 2.1 | 11°C |
-| Cruas - Nuclear Spot | 15 | 26 | 179° S | 08h-16h | pluie | 1.5 | 11°C |
-| Centrale de Saint-Alban-du-Rhône | 24 | 43 | 182° S | 08h-20h | pluie | 1.2 | 12°C |
-| Nord du Pont de Chavanay | 24 | 43 | 182° S | 08h-20h | pluie | 1.2 | 12°C |
-| Loire-sur-Rhône / Chasse-sur-Rhône | 23 | 48 | 189° S | 08h-20h | pluie | 2.0 | 11°C |
-| Saint-Cyr-sur-le-Rhône | 23 | 48 | 189° S | 08h-20h | pluie | 2.0 | 11°C |
-| Saint-Romain-des-Iles | 26 | 40 | 184° S | 08h-20h | pluie | 3.4 | 11°C |
-| Nord du Pont d'Arciat | 26 | 40 | 184° S | 08h-20h | pluie | 3.4 | 11°C |
-| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 28 | 48 | 187° S | 08h-20h | pluie | 3.3 | 10°C |
+| Plage de la pointe - Messery | 17 | 23 | 228° SO | 08h-13h | pluie | 2.8 | 8°C |
+| Plage d'Excenevex | 15 | 19 | 244° OSO | 08h-12h | pluie | 1.7 | 8°C |
+| Plage du Vengeron | 12 | 16 | 224° SO | aucun | pluie | 6.5 | 9°C |
+| Plage d'Hermance | 14 | 21 | 224° SO | aucun | pluie | 6.8 | 8°C |
+| Lac d'Annecy - Plage de Sévrier | 8 | 13 | 150° SSE | aucun | pluie | 2.1 | 10°C |
+| Lac du Bourget - Cap des Séselets | 12 | 15 | 204° SSO | aucun | orage | 8.1 | 10°C |
+| Grand Lac de Laffrey - Parking du pré de la rencontre | 25 | 49 | 163° SSE | 08h-20h | pluie | 2.0 | 7°C |
+| Lac du Monteynard - Treffort - Parking du camping de la Plage | 11 | 19 | 141° SE | 11h-15h | couvert | 0.0 | 9°C |
+| Portes-lès-Valence - Parking des Surfeurs | 20 | 33 | 193° SSO | 08h-20h | orage | 8.7 | 10°C |
+| La Roche-de-Glun - Base Nautique | 19 | 32 | 193° SSO | 08h-20h | pluie | 4.1 | 10°C |
+| Cruas - Nuclear Spot | 16 | 29 | 170° S | 16h-20h | orage | 5.5 | 11°C |
+| Centrale de Saint-Alban-du-Rhône | 16 | 29 | 176° S | 08h-20h | orage | 10.2 | 11°C |
+| Nord du Pont de Chavanay | 16 | 29 | 176° S | 08h-20h | orage | 10.2 | 11°C |
+| Loire-sur-Rhône / Chasse-sur-Rhône | 19 | 36 | 189° S | 08h-20h | orage | 8.5 | 10°C |
+| Saint-Cyr-sur-le-Rhône | 19 | 36 | 189° S | 08h-20h | orage | 8.5 | 10°C |
+| Saint-Romain-des-Iles | 22 | 34 | 184° S | 08h-19h | pluie | 3.0 | 11°C |
+| Nord du Pont d'Arciat | 22 | 34 | 184° S | 08h-19h | pluie | 3.0 | 11°C |
+| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 18 | 32 | 193° SSO | 08h-18h | pluie | 6.2 | 10°C |
 
 ### dim. 20/12/2026
 
 | Spot | Moy. max | Raf. | Dir. | Créneau | Icône | Pluie sur le créneau, sinon 8h-20h (mm) | T° 15h |
 |---|---|---|---|---|---|---|---|
-| Plage de la pointe - Messery | 7 | 9 | 177° S | aucun | orage | 15.7 | 6°C |
-| Plage d'Excenevex | 6 | 9 | 153° SSE | aucun | orage | 19.8 | 6°C |
-| Plage du Vengeron | 11 | 14 | 135° SE | aucun | orage | 14.9 | 6°C |
-| Plage d'Hermance | 7 | 10 | 153° SSE | aucun | orage | 16.6 | 6°C |
-| Lac d'Annecy - Plage de Sévrier | 6 | 9 | 62° ENE | aucun | orage | 21.9 | 6°C |
-| Lac du Bourget - Cap des Séselets | 13 | 17 | 202° SSO | aucun | orage | 9.4 | 7°C |
-| Grand Lac de Laffrey - Parking du pré de la rencontre | 6 | 11 | 176° S | aucun | orage | 14.9 | 3°C |
-| Lac du Monteynard - Treffort - Parking du camping de la Plage | 5 | 8 | 182° S | aucun | orage | 13.0 | 6°C |
-| Portes-lès-Valence - Parking des Surfeurs | 6 | 14 | 192° SSO | aucun | pluie | 1.2 | 11°C |
-| La Roche-de-Glun - Base Nautique | 8 | 16 | 176° S | aucun | soleil-couvert | 0.8 | 11°C |
-| Cruas - Nuclear Spot | 5 | 12 | 224° SO | aucun | soleil-couvert | 0.3 | 10°C |
-| Centrale de Saint-Alban-du-Rhône | 5 | 12 | 152° SSE | aucun | pluie | 2.5 | 9°C |
-| Nord du Pont de Chavanay | 5 | 12 | 152° SSE | aucun | pluie | 2.5 | 9°C |
-| Loire-sur-Rhône / Chasse-sur-Rhône | 7 | 15 | 157° SSE | aucun | pluie | 1.0 | 9°C |
-| Saint-Cyr-sur-le-Rhône | 5 | 12 | 185° S | aucun | pluie | 3.6 | 9°C |
-| Saint-Romain-des-Iles | 8 | 16 | 173° S | aucun | soleil-couvert | 0.0 | 10°C |
-| Nord du Pont d'Arciat | 8 | 16 | 173° S | aucun | soleil-couvert | 0.0 | 10°C |
-| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 6 | 12 | 129° SE | aucun | soleil-couvert | 0.1 | 10°C |
+| Plage de la pointe - Messery | 4 | 5 | 198° SSO | aucun | pluie | 4.5 | 7°C |
+| Plage d'Excenevex | 5 | 11 | 7° N | aucun | pluie | 4.5 | 7°C |
+| Plage du Vengeron | 7 | 8 | 220° SO | aucun | pluie | 4.2 | 8°C |
+| Plage d'Hermance | 3 | 5 | 344° NNO | aucun | pluie | 3.7 | 7°C |
+| Lac d'Annecy - Plage de Sévrier | 9 | 17 | 130° SE | aucun | orage | 5.6 | 10°C |
+| Lac du Bourget - Cap des Séselets | 10 | 12 | 143° SE | aucun | pluie | 2.7 | 11°C |
+| Grand Lac de Laffrey - Parking du pré de la rencontre | 18 | 34 | 181° S | 08h-20h | pluie | 5.0 | 5°C |
+| Lac du Monteynard - Treffort - Parking du camping de la Plage | 8 | 13 | 168° SSE | aucun | pluie | 4.5 | 8°C |
+| Portes-lès-Valence - Parking des Surfeurs | 14 | 21 | 190° S | 11h-17h | soleil-couvert | 0.4 | 12°C |
+| La Roche-de-Glun - Base Nautique | 14 | 24 | 186° S | 11h-18h | soleil-couvert | 0.0 | 12°C |
+| Cruas - Nuclear Spot | 9 | 15 | 163° SSE | aucun | orage | 9.9 | 11°C |
+| Centrale de Saint-Alban-du-Rhône | 14 | 24 | 170° S | 13h-17h | soleil-couvert | 0.0 | 12°C |
+| Nord du Pont de Chavanay | 14 | 24 | 170° S | 13h-17h | soleil-couvert | 0.0 | 12°C |
+| Loire-sur-Rhône / Chasse-sur-Rhône | 14 | 27 | 186° S | 12h-18h | soleil-couvert | 0.0 | 11°C |
+| Saint-Cyr-sur-le-Rhône | 14 | 27 | 186° S | 12h-18h | soleil-couvert | 0.0 | 11°C |
+| Saint-Romain-des-Iles | 13 | 19 | 182° S | 14h-18h | soleil-couvert | 0.0 | 12°C |
+| Nord du Pont d'Arciat | 13 | 19 | 182° S | 14h-18h | soleil-couvert | 0.0 | 12°C |
+| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 17 | 27 | 189° S | 12h-18h | soleil-couvert | 0.3 | 11°C |
 
 ### lun. 21/12/2026
 
 | Spot | Moy. max | Raf. | Dir. | Créneau | Icône | Pluie sur le créneau, sinon 8h-20h (mm) | T° 15h |
 |---|---|---|---|---|---|---|---|
-| Plage de la pointe - Messery | 6 | 9 | 205° SSO | aucun | pluie | 1.5 | 8°C |
-| Plage d'Excenevex | 6 | 9 | 205° SSO | aucun | pluie | 1.5 | 8°C |
-| Plage du Vengeron | 6 | 9 | 205° SSO | aucun | pluie | 1.5 | 8°C |
-| Plage d'Hermance | 6 | 9 | 205° SSO | aucun | pluie | 1.5 | 8°C |
-| Lac d'Annecy - Plage de Sévrier | 3 | 5 | 110° ESE | aucun | pluie | 1.2 | 6°C |
-| Lac du Bourget - Cap des Séselets | 2 | 4 | 85° E | aucun | couvert | 0.9 | 5°C |
-| Grand Lac de Laffrey - Parking du pré de la rencontre | 4 | 10 | 330° NNO | aucun | soleil-couvert | 0.0 | 4°C |
-| Lac du Monteynard - Treffort - Parking du camping de la Plage | 4 | 10 | 3° N | aucun | soleil-couvert | 0.0 | 6°C |
-| Portes-lès-Valence - Parking des Surfeurs | 6 | 16 | 29° NNE | aucun | soleil-couvert | 0.9 | 9°C |
-| La Roche-de-Glun - Base Nautique | 5 | 15 | 26° NNE | aucun | pluie | 1.3 | 8°C |
-| Cruas - Nuclear Spot | 6 | 21 | 6° N | aucun | soleil-couvert | 0.0 | 9°C |
-| Centrale de Saint-Alban-du-Rhône | 6 | 19 | 336° NNO | aucun | pluie | 1.9 | 8°C |
-| Nord du Pont de Chavanay | 6 | 19 | 336° NNO | aucun | pluie | 1.9 | 8°C |
-| Loire-sur-Rhône / Chasse-sur-Rhône | 10 | 21 | 307° NO | aucun | pluie | 1.8 | 8°C |
-| Saint-Cyr-sur-le-Rhône | 9 | 22 | 308° NO | aucun | pluie | 1.5 | 8°C |
-| Saint-Romain-des-Iles | 12 | 25 | 300° ONO | 08h-16h | pluie | 4.5 | 7°C |
-| Nord du Pont d'Arciat | 12 | 25 | 300° ONO | 08h-16h | pluie | 4.5 | 7°C |
-| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 9 | 18 | 301° ONO | aucun | pluie | 3.6 | 8°C |
+| Plage de la pointe - Messery | 12 | 16 | 217° SO | aucun | pluie | 1.5 | 8°C |
+| Plage d'Excenevex | 10 | 13 | 230° SO | aucun | pluie | 1.3 | 8°C |
+| Plage du Vengeron | 10 | 13 | 216° SO | aucun | pluie | 1.4 | 8°C |
+| Plage d'Hermance | 9 | 14 | 219° SO | aucun | pluie | 1.6 | 8°C |
+| Lac d'Annecy - Plage de Sévrier | 3 | 4 | 356° N | aucun | pluie | 2.2 | 5°C |
+| Lac du Bourget - Cap des Séselets | 4 | 5 | 120° ESE | aucun | pluie | 3.1 | 5°C |
+| Grand Lac de Laffrey - Parking du pré de la rencontre | 9 | 16 | 23° NNE | aucun | pluie | 10.4 | 2°C |
+| Lac du Monteynard - Treffort - Parking du camping de la Plage | 9 | 15 | 5° N | aucun | pluie | 2.4 | 4°C |
+| Portes-lès-Valence - Parking des Surfeurs | 6 | 14 | 43° NE | aucun | pluie | 3.3 | 7°C |
+| La Roche-de-Glun - Base Nautique | 4 | 8 | 95° E | aucun | pluie | 4.2 | 6°C |
+| Cruas - Nuclear Spot | 6 | 17 | 43° NE | aucun | couvert | 0.3 | 8°C |
+| Centrale de Saint-Alban-du-Rhône | 6 | 15 | 331° NNO | aucun | pluie | 5.7 | 8°C |
+| Nord du Pont de Chavanay | 6 | 15 | 331° NNO | aucun | pluie | 5.7 | 8°C |
+| Loire-sur-Rhône / Chasse-sur-Rhône | 9 | 18 | 314° NO | aucun | pluie | 3.0 | 8°C |
+| Saint-Cyr-sur-le-Rhône | 8 | 18 | 318° NO | aucun | pluie | 4.8 | 8°C |
+| Saint-Romain-des-Iles | 13 | 23 | 305° NO | 08h-14h | pluie | 3.0 | 7°C |
+| Nord du Pont d'Arciat | 13 | 23 | 305° NO | 08h-14h | pluie | 3.0 | 7°C |
+| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 9 | 17 | 307° NO | aucun | pluie | 4.5 | 7°C |
 
 ### mar. 22/12/2026
 
 | Spot | Moy. max | Raf. | Dir. | Créneau | Icône | Pluie sur le créneau, sinon 8h-20h (mm) | T° 15h |
 |---|---|---|---|---|---|---|---|
-| Plage de la pointe - Messery | 11 | 19 | 240° OSO | aucun | pluie | 6.6 | 5°C |
-| Plage d'Excenevex | 11 | 19 | 240° OSO | aucun | pluie | 6.6 | 5°C |
-| Plage du Vengeron | 11 | 19 | 240° OSO | aucun | pluie | 6.6 | 5°C |
-| Plage d'Hermance | 11 | 19 | 240° OSO | aucun | pluie | 6.6 | 5°C |
-| Lac d'Annecy - Plage de Sévrier | 4 | 9 | 182° S | aucun | pluie | 9.2 | 2°C |
-| Lac du Bourget - Cap des Séselets | 4 | 12 | 177° S | aucun | pluie | 17.5 | 3°C |
-| Grand Lac de Laffrey - Parking du pré de la rencontre | 9 | 23 | 337° NNO | aucun | pluie | 17.5 | -1°C |
-| Lac du Monteynard - Treffort - Parking du camping de la Plage | 9 | 27 | 354° N | aucun | pluie | 10.7 | 0°C |
-| Portes-lès-Valence - Parking des Surfeurs | 14 | 29 | 4° N | 12h-20h | soleil-couvert | 0.8 | 7°C |
-| La Roche-de-Glun - Base Nautique | 12 | 26 | 4° N | 13h-20h | soleil-couvert | 0.7 | 7°C |
-| Cruas - Nuclear Spot | 13 | 30 | 2° N | 12h-20h | soleil-couvert | 0.8 | 8°C |
-| Centrale de Saint-Alban-du-Rhône | 10 | 23 | 335° NNO | aucun | soleil-couvert | 0.7 | 6°C |
-| Nord du Pont de Chavanay | 10 | 23 | 335° NNO | aucun | soleil-couvert | 0.7 | 6°C |
-| Loire-sur-Rhône / Chasse-sur-Rhône | 11 | 23 | 324° NO | 11h-16h | couvert | 0.3 | 5°C |
-| Saint-Cyr-sur-le-Rhône | 11 | 25 | 328° NNO | 12h-16h | soleil-couvert | 0.5 | 5°C |
-| Saint-Romain-des-Iles | 13 | 22 | 307° NO | 08h-16h | soleil-couvert | 0.0 | 5°C |
-| Nord du Pont d'Arciat | 13 | 22 | 307° NO | 08h-16h | soleil-couvert | 0.0 | 5°C |
-| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 8 | 16 | 299° ONO | aucun | pluie | 1.3 | 6°C |
+| Plage de la pointe - Messery | 10 | 16 | 238° OSO | aucun | pluie | 3.3 | 7°C |
+| Plage d'Excenevex | 10 | 16 | 238° OSO | aucun | pluie | 3.3 | 7°C |
+| Plage du Vengeron | 10 | 16 | 238° OSO | aucun | pluie | 3.3 | 7°C |
+| Plage d'Hermance | 10 | 16 | 238° OSO | aucun | pluie | 3.3 | 7°C |
+| Lac d'Annecy - Plage de Sévrier | 6 | 12 | 136° SE | aucun | pluie | 4.2 | 4°C |
+| Lac du Bourget - Cap des Séselets | 4 | 11 | 119° ESE | aucun | pluie | 5.4 | 5°C |
+| Grand Lac de Laffrey - Parking du pré de la rencontre | 4 | 17 | 7° N | aucun | pluie | 3.0 | 3°C |
+| Lac du Monteynard - Treffort - Parking du camping de la Plage | 5 | 19 | 358° N | aucun | pluie | 1.8 | 4°C |
+| Portes-lès-Valence - Parking des Surfeurs | 15 | 31 | 3° N | 11h-20h | couvert | 0.3 | 6°C |
+| La Roche-de-Glun - Base Nautique | 14 | 28 | 357° N | 11h-20h | couvert | 0.3 | 6°C |
+| Cruas - Nuclear Spot | 13 | 34 | 4° N | 12h-20h | soleil-couvert | 0.0 | 7°C |
+| Centrale de Saint-Alban-du-Rhône | 10 | 22 | 336° NNO | aucun | pluie | 2.5 | 6°C |
+| Nord du Pont de Chavanay | 10 | 22 | 336° NNO | aucun | pluie | 2.5 | 6°C |
+| Loire-sur-Rhône / Chasse-sur-Rhône | 12 | 22 | 338° NNO | 12h-20h | pluie | 1.1 | 6°C |
+| Saint-Cyr-sur-le-Rhône | 10 | 22 | 333° NNO | 14h-20h | couvert | 0.7 | 6°C |
+| Saint-Romain-des-Iles | 9 | 18 | 332° NNO | aucun | pluie | 1.3 | 6°C |
+| Nord du Pont d'Arciat | 9 | 18 | 332° NNO | aucun | pluie | 1.3 | 6°C |
+| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 11 | 24 | 343° NNO | 12h-16h | couvert | 0.5 | 6°C |
 
 ### mer. 23/12/2026
 
 | Spot | Moy. max | Raf. | Dir. | Créneau | Icône | Pluie sur le créneau, sinon 8h-20h (mm) | T° 15h |
 |---|---|---|---|---|---|---|---|
-| Plage de la pointe - Messery | 5 | 8 | 67° ENE | aucun | soleil-couvert | 0.0 | 6°C |
-| Plage d'Excenevex | 8 | 11 | 40° NE | aucun | soleil-couvert | 0.0 | 6°C |
-| Plage du Vengeron | 5 | 8 | 67° ENE | aucun | soleil-couvert | 0.0 | 6°C |
-| Plage d'Hermance | 5 | 8 | 67° ENE | aucun | soleil-couvert | 0.0 | 6°C |
-| Lac d'Annecy - Plage de Sévrier | 3 | 9 | 12° NNE | aucun | soleil-couvert | 0.0 | 2°C |
-| Lac du Bourget - Cap des Séselets | 1 | 6 | 105° ESE | aucun | soleil-couvert | 0.0 | 4°C |
-| Grand Lac de Laffrey - Parking du pré de la rencontre | 5 | 19 | 7° N | aucun | couvert | 0.0 | -1°C |
-| Lac du Monteynard - Treffort - Parking du camping de la Plage | 5 | 17 | 358° N | aucun | couvert | 0.0 | -1°C |
-| Portes-lès-Valence - Parking des Surfeurs | 16 | 33 | 10° N | 08h-20h | soleil-couvert | 0.0 | 5°C |
-| La Roche-de-Glun - Base Nautique | 14 | 29 | 6° N | 08h-20h | soleil-couvert | 0.0 | 5°C |
-| Cruas - Nuclear Spot | 15 | 34 | 11° N | 08h-20h | soleil-couvert | 0.0 | 6°C |
-| Centrale de Saint-Alban-du-Rhône | 9 | 20 | 341° NNO | aucun | soleil-couvert | 0.0 | 5°C |
-| Nord du Pont de Chavanay | 9 | 20 | 341° NNO | aucun | soleil-couvert | 0.0 | 5°C |
-| Loire-sur-Rhône / Chasse-sur-Rhône | 7 | 16 | 340° NNO | aucun | soleil-couvert | 0.0 | 4°C |
-| Saint-Cyr-sur-le-Rhône | 9 | 19 | 336° NNO | aucun | soleil-couvert | 0.0 | 4°C |
-| Saint-Romain-des-Iles | 4 | 11 | 321° NO | aucun | soleil-couvert | 0.0 | 3°C |
-| Nord du Pont d'Arciat | 4 | 11 | 321° NO | aucun | soleil-couvert | 0.0 | 3°C |
-| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 6 | 14 | 340° NNO | aucun | soleil-couvert | 0.0 | 4°C |
+| Plage de la pointe - Messery | 12 | 18 | 39° NE | aucun | soleil-couvert | 0.0 | 6°C |
+| Plage d'Excenevex | 13 | 19 | 32° NNE | aucun | soleil-couvert | 0.0 | 6°C |
+| Plage du Vengeron | 12 | 18 | 39° NE | aucun | soleil-couvert | 0.0 | 6°C |
+| Plage d'Hermance | 12 | 18 | 39° NE | aucun | soleil-couvert | 0.0 | 6°C |
+| Lac d'Annecy - Plage de Sévrier | 7 | 18 | 24° NNE | aucun | soleil-couvert | 0.0 | 2°C |
+| Lac du Bourget - Cap des Séselets | 7 | 20 | 33° NNE | aucun | soleil-couvert | 0.0 | 5°C |
+| Grand Lac de Laffrey - Parking du pré de la rencontre | 8 | 22 | 341° NNO | aucun | couvert | 0.0 | -1°C |
+| Lac du Monteynard - Treffort - Parking du camping de la Plage | 8 | 25 | 348° NNO | aucun | soleil-couvert | 0.0 | 0°C |
+| Portes-lès-Valence - Parking des Surfeurs | 20 | 44 | 7° N | 08h-20h | couvert | 0.0 | 6°C |
+| La Roche-de-Glun - Base Nautique | 16 | 35 | 3° N | 08h-20h | couvert | 0.0 | 6°C |
+| Cruas - Nuclear Spot | 18 | 42 | 16° NNE | 08h-20h | soleil-couvert | 0.0 | 6°C |
+| Centrale de Saint-Alban-du-Rhône | 12 | 29 | 350° N | 08h-17h | couvert | 0.0 | 6°C |
+| Nord du Pont de Chavanay | 12 | 29 | 350° N | 08h-17h | couvert | 0.0 | 6°C |
+| Loire-sur-Rhône / Chasse-sur-Rhône | 12 | 27 | 347° NNO | 09h-16h | couvert | 0.0 | 5°C |
+| Saint-Cyr-sur-le-Rhône | 12 | 28 | 346° NNO | 09h-16h | couvert | 0.0 | 5°C |
+| Saint-Romain-des-Iles | 10 | 18 | 351° N | aucun | couvert | 0.0 | 5°C |
+| Nord du Pont d'Arciat | 10 | 18 | 351° N | aucun | couvert | 0.0 | 5°C |
+| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 11 | 24 | 347° NNO | 10h-15h | soleil-couvert | 0.0 | 5°C |
 
 ### jeu. 24/12/2026
 
 | Spot | Moy. max | Raf. | Dir. | Créneau | Icône | Pluie sur le créneau, sinon 8h-20h (mm) | T° 15h |
 |---|---|---|---|---|---|---|---|
-| Plage de la pointe - Messery | 3 | 5 | 162° SSE | aucun | couvert | 0.0 | 6°C |
-| Plage d'Excenevex | 3 | 6 | 78° ENE | aucun | couvert | 0.0 | 6°C |
-| Plage du Vengeron | 3 | 5 | 162° SSE | aucun | couvert | 0.0 | 6°C |
-| Plage d'Hermance | 3 | 5 | 162° SSE | aucun | couvert | 0.0 | 6°C |
-| Lac d'Annecy - Plage de Sévrier | 2 | 6 | 287° ONO | aucun | soleil-couvert | 0.0 | 4°C |
-| Lac du Bourget - Cap des Séselets | 3 | 10 | 34° NE | aucun | soleil-couvert | 0.0 | 6°C |
-| Grand Lac de Laffrey - Parking du pré de la rencontre | 2 | 14 | 3° N | aucun | soleil | 0.0 | 2°C |
-| Lac du Monteynard - Treffort - Parking du camping de la Plage | 2 | 13 | 140° SE | aucun | soleil | 0.0 | 3°C |
-| Portes-lès-Valence - Parking des Surfeurs | 9 | 22 | 350° N | aucun | couvert | 0.0 | 7°C |
-| La Roche-de-Glun - Base Nautique | 8 | 18 | 333° NNO | aucun | couvert | 0.0 | 6°C |
-| Cruas - Nuclear Spot | 10 | 26 | 21° NNE | 12h-15h | soleil-couvert | 0.0 | 8°C |
-| Centrale de Saint-Alban-du-Rhône | 4 | 10 | 15° NNE | aucun | couvert | 0.6 | 5°C |
-| Nord du Pont de Chavanay | 4 | 10 | 15° NNE | aucun | couvert | 0.6 | 5°C |
-| Loire-sur-Rhône / Chasse-sur-Rhône | 2 | 6 | 15° NNE | aucun | couvert | 0.6 | 4°C |
-| Saint-Cyr-sur-le-Rhône | 3 | 10 | 12° NNE | aucun | couvert | 0.6 | 4°C |
-| Saint-Romain-des-Iles | 2 | 4 | 147° SSE | aucun | pluie | 1.2 | 4°C |
-| Nord du Pont d'Arciat | 2 | 4 | 147° SSE | aucun | pluie | 1.2 | 4°C |
-| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 1 | 5 | 297° ONO | aucun | couvert | 0.0 | 4°C |
+| Plage de la pointe - Messery | 13 | 17 | 25° NNE | 08h-20h | soleil | 0.0 | 5°C |
+| Plage d'Excenevex | 15 | 20 | 23° NNE | 08h-20h | soleil | 0.0 | 5°C |
+| Plage du Vengeron | 13 | 17 | 25° NNE | 08h-20h | soleil | 0.0 | 5°C |
+| Plage d'Hermance | 13 | 17 | 25° NNE | 08h-20h | soleil | 0.0 | 5°C |
+| Lac d'Annecy - Plage de Sévrier | 8 | 20 | 15° NNE | aucun | couvert | 0.0 | 2°C |
+| Lac du Bourget - Cap des Séselets | 8 | 19 | 33° NNE | aucun | soleil | 0.0 | 5°C |
+| Grand Lac de Laffrey - Parking du pré de la rencontre | 6 | 27 | 357° N | aucun | couvert | 0.0 | -2°C |
+| Lac du Monteynard - Treffort - Parking du camping de la Plage | 6 | 23 | 351° N | aucun | couvert | 0.0 | -1°C |
+| Portes-lès-Valence - Parking des Surfeurs | 18 | 38 | 1° N | 08h-20h | soleil-couvert | 0.0 | 6°C |
+| La Roche-de-Glun - Base Nautique | 16 | 34 | 4° N | 08h-20h | couvert | 0.0 | 6°C |
+| Cruas - Nuclear Spot | 19 | 42 | 12° NNE | 08h-20h | soleil-couvert | 0.0 | 6°C |
+| Centrale de Saint-Alban-du-Rhône | 12 | 28 | 352° N | 08h-20h | soleil-couvert | 0.0 | 6°C |
+| Nord du Pont de Chavanay | 12 | 28 | 352° N | 08h-20h | soleil-couvert | 0.0 | 6°C |
+| Loire-sur-Rhône / Chasse-sur-Rhône | 13 | 28 | 353° N | 08h-19h | soleil-couvert | 0.0 | 6°C |
+| Saint-Cyr-sur-le-Rhône | 13 | 27 | 353° N | 08h-20h | couvert | 0.0 | 6°C |
+| Saint-Romain-des-Iles | 10 | 19 | 349° N | 11h-14h | couvert | 0.0 | 6°C |
+| Nord du Pont d'Arciat | 10 | 19 | 349° N | 11h-14h | couvert | 0.0 | 6°C |
+| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 12 | 27 | 354° N | 09h-18h | soleil-couvert | 0.0 | 6°C |
 
 ### ven. 25/12/2026
 
 | Spot | Moy. max | Raf. | Dir. | Créneau | Icône | Pluie sur le créneau, sinon 8h-20h (mm) | T° 15h |
 |---|---|---|---|---|---|---|---|
-| Plage de la pointe - Messery | 4 | 7 | 73° ENE | aucun | soleil | 0.0 | 7°C |
-| Plage d'Excenevex | 4 | 7 | 55° NE | aucun | soleil-couvert | 0.0 | 7°C |
-| Plage du Vengeron | 4 | 7 | 73° ENE | aucun | soleil | 0.0 | 7°C |
-| Plage d'Hermance | 4 | 7 | 73° ENE | aucun | soleil | 0.0 | 7°C |
-| Lac d'Annecy - Plage de Sévrier | 3 | 9 | 320° NO | aucun | soleil | 0.0 | 4°C |
-| Lac du Bourget - Cap des Séselets | 4 | 12 | 43° NE | aucun | soleil | 0.0 | 6°C |
-| Grand Lac de Laffrey - Parking du pré de la rencontre | 1 | 12 | 90° E | aucun | soleil | 0.0 | 3°C |
-| Lac du Monteynard - Treffort - Parking du camping de la Plage | 1 | 11 | 142° SE | aucun | soleil | 0.0 | 2°C |
-| Portes-lès-Valence - Parking des Surfeurs | 14 | 28 | 6° N | 08h-19h | soleil-couvert | 0.0 | 8°C |
-| La Roche-de-Glun - Base Nautique | 11 | 22 | 2° N | 09h-14h | couvert | 0.0 | 8°C |
-| Cruas - Nuclear Spot | 12 | 28 | 15° NNE | 08h-20h | soleil-couvert | 0.0 | 10°C |
-| Centrale de Saint-Alban-du-Rhône | 8 | 17 | 2° N | aucun | soleil-couvert | 0.0 | 9°C |
-| Nord du Pont de Chavanay | 8 | 17 | 2° N | aucun | soleil-couvert | 0.0 | 9°C |
-| Loire-sur-Rhône / Chasse-sur-Rhône | 6 | 12 | 343° NNO | aucun | soleil-couvert | 0.0 | 8°C |
-| Saint-Cyr-sur-le-Rhône | 8 | 16 | 349° N | aucun | soleil-couvert | 0.0 | 8°C |
-| Saint-Romain-des-Iles | 4 | 7 | 340° NNO | aucun | couvert | 0.0 | 9°C |
-| Nord du Pont d'Arciat | 4 | 7 | 340° NNO | aucun | couvert | 0.0 | 9°C |
-| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 5 | 10 | 334° NNO | aucun | couvert | 0.0 | 8°C |
+| Plage de la pointe - Messery | 9 | 16 | 36° NE | aucun | soleil-couvert | 0.0 | 4°C |
+| Plage d'Excenevex | 8 | 15 | 28° NNE | aucun | soleil-couvert | 0.0 | 4°C |
+| Plage du Vengeron | 9 | 16 | 36° NE | aucun | soleil-couvert | 0.0 | 4°C |
+| Plage d'Hermance | 9 | 16 | 36° NE | aucun | soleil-couvert | 0.0 | 4°C |
+| Lac d'Annecy - Plage de Sévrier | 3 | 10 | 324° NO | aucun | soleil-couvert | 0.0 | 2°C |
+| Lac du Bourget - Cap des Séselets | 2 | 11 | 30° NNE | aucun | soleil-couvert | 0.0 | 3°C |
+| Grand Lac de Laffrey - Parking du pré de la rencontre | 3 | 13 | 34° NE | aucun | couvert | 0.0 | -2°C |
+| Lac du Monteynard - Treffort - Parking du camping de la Plage | 2 | 12 | 22° NNE | aucun | couvert | 0.0 | -2°C |
+| Portes-lès-Valence - Parking des Surfeurs | 13 | 31 | 10° N | 08h-17h | soleil-couvert | 0.0 | 4°C |
+| La Roche-de-Glun - Base Nautique | 12 | 25 | 9° N | 08h-14h | soleil-couvert | 0.0 | 4°C |
+| Cruas - Nuclear Spot | 13 | 31 | 16° NNE | 08h-17h | soleil-couvert | 0.0 | 5°C |
+| Centrale de Saint-Alban-du-Rhône | 8 | 19 | 5° N | aucun | soleil-couvert | 0.0 | 4°C |
+| Nord du Pont de Chavanay | 8 | 19 | 5° N | aucun | soleil-couvert | 0.0 | 4°C |
+| Loire-sur-Rhône / Chasse-sur-Rhône | 6 | 14 | 354° N | aucun | soleil-couvert | 0.0 | 4°C |
+| Saint-Cyr-sur-le-Rhône | 8 | 18 | 356° N | aucun | soleil-couvert | 0.0 | 4°C |
+| Saint-Romain-des-Iles | 5 | 13 | 322° NO | aucun | soleil-couvert | 0.0 | 4°C |
+| Nord du Pont d'Arciat | 5 | 13 | 322° NO | aucun | soleil-couvert | 0.0 | 4°C |
+| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 5 | 15 | 344° NNO | aucun | couvert | 0.0 | 4°C |
 
 ### sam. 26/12/2026
 
 | Spot | Moy. max | Raf. | Dir. | Créneau | Icône | Pluie sur le créneau, sinon 8h-20h (mm) | T° 15h |
 |---|---|---|---|---|---|---|---|
-| Plage de la pointe - Messery | 3 | 4 | 243° OSO | aucun | soleil | 0.0 | 8°C |
-| Plage d'Excenevex | 2 | 4 | 137° SE | aucun | soleil | 0.0 | 8°C |
-| Plage du Vengeron | 3 | 4 | 243° OSO | aucun | soleil | 0.0 | 8°C |
-| Plage d'Hermance | 3 | 4 | 243° OSO | aucun | soleil | 0.0 | 8°C |
-| Lac d'Annecy - Plage de Sévrier | 2 | 6 | 120° ESE | aucun | soleil | 0.0 | 8°C |
-| Lac du Bourget - Cap des Séselets | 3 | 8 | 360° N | aucun | soleil | 0.0 | 8°C |
-| Grand Lac de Laffrey - Parking du pré de la rencontre | 2 | 8 | 183° S | aucun | soleil | 0.0 | 9°C |
-| Lac du Monteynard - Treffort - Parking du camping de la Plage | 2 | 8 | 189° S | aucun | soleil | 0.0 | 9°C |
-| Portes-lès-Valence - Parking des Surfeurs | 9 | 18 | 180° S | aucun | soleil-couvert | 0.0 | 8°C |
-| La Roche-de-Glun - Base Nautique | 11 | 21 | 188° S | aucun | soleil-couvert | 0.0 | 9°C |
-| Cruas - Nuclear Spot | 4 | 14 | 204° SSO | aucun | soleil | 0.0 | 9°C |
-| Centrale de Saint-Alban-du-Rhône | 6 | 12 | 176° S | aucun | soleil-couvert | 0.0 | 8°C |
-| Nord du Pont de Chavanay | 6 | 12 | 176° S | aucun | soleil-couvert | 0.0 | 8°C |
-| Loire-sur-Rhône / Chasse-sur-Rhône | 5 | 13 | 176° S | aucun | soleil-couvert | 0.0 | 7°C |
-| Saint-Cyr-sur-le-Rhône | 5 | 12 | 175° S | aucun | soleil-couvert | 0.0 | 7°C |
-| Saint-Romain-des-Iles | 5 | 12 | 174° S | aucun | soleil-couvert | 0.0 | 7°C |
-| Nord du Pont d'Arciat | 5 | 12 | 174° S | aucun | soleil-couvert | 0.0 | 7°C |
-| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 4 | 11 | 179° S | aucun | soleil-couvert | 0.0 | 7°C |
+| Plage de la pointe - Messery | 10 | 13 | 206° SSO | 12h-17h | couvert | 0.4 | 7°C |
+| Plage d'Excenevex | 13 | 17 | 219° SO | 09h-20h | pluie | 0.5 | 7°C |
+| Plage du Vengeron | 10 | 13 | 206° SSO | 12h-17h | couvert | 0.4 | 7°C |
+| Plage d'Hermance | 10 | 13 | 206° SSO | 12h-17h | couvert | 0.4 | 7°C |
+| Lac d'Annecy - Plage de Sévrier | 2 | 7 | 161° SSE | aucun | pluie | 1.0 | 4°C |
+| Lac du Bourget - Cap des Séselets | 2 | 9 | 201° SSO | aucun | pluie | 1.3 | 7°C |
+| Grand Lac de Laffrey - Parking du pré de la rencontre | 5 | 19 | 348° NNO | aucun | couvert | 0.2 | 3°C |
+| Lac du Monteynard - Treffort - Parking du camping de la Plage | 3 | 18 | 348° NNO | aucun | couvert | 0.1 | 3°C |
+| Portes-lès-Valence - Parking des Surfeurs | 9 | 22 | 360° N | aucun | couvert | 0.0 | 9°C |
+| La Roche-de-Glun - Base Nautique | 8 | 19 | 4° N | aucun | couvert | 0.0 | 8°C |
+| Cruas - Nuclear Spot | 9 | 21 | 10° N | aucun | soleil-couvert | 0.0 | 9°C |
+| Centrale de Saint-Alban-du-Rhône | 3 | 7 | 18° NNE | aucun | pluie | 1.3 | 6°C |
+| Nord du Pont de Chavanay | 3 | 7 | 18° NNE | aucun | pluie | 1.3 | 6°C |
+| Loire-sur-Rhône / Chasse-sur-Rhône | 2 | 7 | 345° NNO | aucun | couvert | 0.7 | 6°C |
+| Saint-Cyr-sur-le-Rhône | 2 | 6 | 7° N | aucun | pluie | 1.3 | 6°C |
+| Saint-Romain-des-Iles | 4 | 9 | 287° ONO | aucun | pluie | 2.0 | 7°C |
+| Nord du Pont d'Arciat | 4 | 9 | 287° ONO | aucun | pluie | 2.0 | 7°C |
+| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 2 | 6 | 288° ONO | aucun | pluie | 1.4 | 6°C |
 
 ### dim. 27/12/2026
 
 | Spot | Moy. max | Raf. | Dir. | Créneau | Icône | Pluie sur le créneau, sinon 8h-20h (mm) | T° 15h |
 |---|---|---|---|---|---|---|---|
-| Plage de la pointe - Messery | 8 | 13 | 225° SO | aucun | pluie | 6.0 | 5°C |
-| Plage d'Excenevex | 8 | 14 | 236° SO | aucun | pluie | 6.6 | 6°C |
-| Plage du Vengeron | 8 | 13 | 225° SO | aucun | pluie | 6.0 | 5°C |
-| Plage d'Hermance | 8 | 13 | 225° SO | aucun | pluie | 6.0 | 5°C |
-| Lac d'Annecy - Plage de Sévrier | 2 | 9 | 9° N | aucun | pluie | 6.6 | 1°C |
-| Lac du Bourget - Cap des Séselets | 3 | 7 | 200° SSO | aucun | pluie | 7.8 | 4°C |
-| Grand Lac de Laffrey - Parking du pré de la rencontre | 4 | 13 | 4° N | aucun | pluie | 5.5 | 1°C |
-| Lac du Monteynard - Treffort - Parking du camping de la Plage | 4 | 13 | 354° N | aucun | pluie | 4.9 | 1°C |
-| Portes-lès-Valence - Parking des Surfeurs | 13 | 25 | 5° N | 14h-20h | pluie | 2.4 | 5°C |
-| La Roche-de-Glun - Base Nautique | 12 | 22 | 357° N | 16h-20h | pluie | 1.6 | 5°C |
-| Cruas - Nuclear Spot | 12 | 26 | 14° NNE | 13h-20h | pluie | 3.6 | 4°C |
-| Centrale de Saint-Alban-du-Rhône | 10 | 19 | 340° NNO | aucun | pluie | 12.0 | 5°C |
-| Nord du Pont de Chavanay | 10 | 19 | 340° NNO | aucun | pluie | 12.0 | 5°C |
-| Loire-sur-Rhône / Chasse-sur-Rhône | 9 | 18 | 338° NNO | aucun | pluie | 11.4 | 5°C |
-| Saint-Cyr-sur-le-Rhône | 9 | 19 | 337° NNO | aucun | pluie | 11.4 | 5°C |
-| Saint-Romain-des-Iles | 9 | 15 | 339° NNO | aucun | pluie | 7.8 | 6°C |
-| Nord du Pont d'Arciat | 9 | 15 | 339° NNO | aucun | pluie | 7.8 | 6°C |
-| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 8 | 16 | 344° NNO | aucun | pluie | 10.2 | 5°C |
+| Plage de la pointe - Messery | 5 | 8 | 47° NE | aucun | pluie | 2.4 | 6°C |
+| Plage d'Excenevex | 8 | 12 | 24° NNE | aucun | couvert | 0.6 | 6°C |
+| Plage du Vengeron | 5 | 8 | 47° NE | aucun | pluie | 2.4 | 6°C |
+| Plage d'Hermance | 5 | 8 | 47° NE | aucun | pluie | 2.4 | 6°C |
+| Lac d'Annecy - Plage de Sévrier | 5 | 13 | 343° NNO | aucun | soleil-couvert | 0.0 | 2°C |
+| Lac du Bourget - Cap des Séselets | 4 | 11 | 27° NNE | aucun | soleil | 0.0 | 6°C |
+| Grand Lac de Laffrey - Parking du pré de la rencontre | 8 | 28 | 347° NNO | aucun | soleil-couvert | 0.0 | 1°C |
+| Lac du Monteynard - Treffort - Parking du camping de la Plage | 7 | 30 | 347° NNO | aucun | couvert | 0.0 | 1°C |
+| Portes-lès-Valence - Parking des Surfeurs | 16 | 36 | 8° N | 08h-20h | soleil-couvert | 0.0 | 7°C |
+| La Roche-de-Glun - Base Nautique | 15 | 33 | 3° N | 08h-20h | couvert | 0.0 | 7°C |
+| Cruas - Nuclear Spot | 17 | 37 | 10° N | 08h-20h | soleil-couvert | 0.0 | 7°C |
+| Centrale de Saint-Alban-du-Rhône | 12 | 27 | 351° N | 08h-16h | soleil-couvert | 0.0 | 6°C |
+| Nord du Pont de Chavanay | 12 | 27 | 351° N | 08h-16h | soleil-couvert | 0.0 | 6°C |
+| Loire-sur-Rhône / Chasse-sur-Rhône | 11 | 23 | 350° N | 11h-15h | soleil-couvert | 0.0 | 6°C |
+| Saint-Cyr-sur-le-Rhône | 12 | 26 | 349° N | 09h-16h | soleil-couvert | 0.0 | 6°C |
+| Saint-Romain-des-Iles | 9 | 18 | 343° NNO | aucun | couvert | 0.0 | 6°C |
+| Nord du Pont d'Arciat | 9 | 18 | 343° NNO | aucun | couvert | 0.0 | 6°C |
+| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 10 | 21 | 350° N | aucun | soleil-couvert | 0.6 | 6°C |
 
 ### lun. 28/12/2026
 
 | Spot | Moy. max | Raf. | Dir. | Créneau | Icône | Pluie sur le créneau, sinon 8h-20h (mm) | T° 15h |
 |---|---|---|---|---|---|---|---|
-| Plage de la pointe - Messery | 4 | 8 | 108° ESE | aucun | soleil | 0.0 | 6°C |
-| Plage d'Excenevex | 4 | 12 | 32° NNE | aucun | soleil-couvert | 0.0 | 6°C |
-| Plage du Vengeron | 4 | 8 | 108° ESE | aucun | soleil | 0.0 | 6°C |
-| Plage d'Hermance | 4 | 8 | 108° ESE | aucun | soleil | 0.0 | 6°C |
-| Lac d'Annecy - Plage de Sévrier | 2 | 8 | 298° ONO | aucun | soleil-couvert | 0.0 | 3°C |
-| Lac du Bourget - Cap des Séselets | 1 | 6 | 250° OSO | aucun | couvert | 0.0 | 4°C |
-| Grand Lac de Laffrey - Parking du pré de la rencontre | 1 | 12 | 25° NNE | aucun | couvert | 0.0 | 0°C |
-| Lac du Monteynard - Treffort - Parking du camping de la Plage | 1 | 5 | 188° S | aucun | couvert | 0.0 | 0°C |
-| Portes-lès-Valence - Parking des Surfeurs | 12 | 25 | 8° N | 08h-20h | soleil-couvert | 0.0 | 6°C |
-| La Roche-de-Glun - Base Nautique | 11 | 22 | 353° N | 08h-13h | couvert | 0.0 | 6°C |
-| Cruas - Nuclear Spot | 13 | 29 | 16° NNE | 08h-20h | soleil | 0.0 | 6°C |
-| Centrale de Saint-Alban-du-Rhône | 8 | 18 | 355° N | aucun | soleil-couvert | 0.0 | 5°C |
-| Nord du Pont de Chavanay | 8 | 18 | 355° N | aucun | soleil-couvert | 0.0 | 5°C |
-| Loire-sur-Rhône / Chasse-sur-Rhône | 7 | 16 | 351° N | aucun | soleil-couvert | 0.0 | 5°C |
-| Saint-Cyr-sur-le-Rhône | 8 | 17 | 351° N | aucun | soleil-couvert | 0.0 | 5°C |
-| Saint-Romain-des-Iles | 4 | 12 | 327° NNO | aucun | soleil-couvert | 0.0 | 4°C |
-| Nord du Pont d'Arciat | 4 | 12 | 327° NNO | aucun | soleil-couvert | 0.0 | 4°C |
-| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 7 | 16 | 353° N | aucun | soleil-couvert | 0.0 | 5°C |
+| Plage de la pointe - Messery | 4 | 6 | 119° ESE | aucun | couvert | 0.7 | 6°C |
+| Plage d'Excenevex | 3 | 7 | 66° ENE | aucun | couvert | 0.7 | 7°C |
+| Plage du Vengeron | 4 | 6 | 119° ESE | aucun | couvert | 0.7 | 6°C |
+| Plage d'Hermance | 4 | 6 | 119° ESE | aucun | couvert | 0.7 | 6°C |
+| Lac d'Annecy - Plage de Sévrier | 3 | 11 | 63° ENE | aucun | couvert | 0.1 | 4°C |
+| Lac du Bourget - Cap des Séselets | 3 | 11 | 50° NE | aucun | couvert | 0.1 | 5°C |
+| Grand Lac de Laffrey - Parking du pré de la rencontre | 3 | 16 | 10° N | aucun | soleil-couvert | 0.0 | 1°C |
+| Lac du Monteynard - Treffort - Parking du camping de la Plage | 3 | 16 | 352° N | aucun | soleil-couvert | 0.0 | 1°C |
+| Portes-lès-Valence - Parking des Surfeurs | 13 | 29 | 16° NNE | 08h-20h | couvert | 0.0 | 8°C |
+| La Roche-de-Glun - Base Nautique | 11 | 25 | 5° N | 09h-20h | couvert | 0.0 | 8°C |
+| Cruas - Nuclear Spot | 15 | 33 | 14° NNE | 08h-20h | soleil-couvert | 0.0 | 8°C |
+| Centrale de Saint-Alban-du-Rhône | 8 | 18 | 358° N | aucun | couvert | 0.0 | 7°C |
+| Nord du Pont de Chavanay | 8 | 18 | 358° N | aucun | couvert | 0.0 | 7°C |
+| Loire-sur-Rhône / Chasse-sur-Rhône | 6 | 14 | 341° NNO | aucun | couvert | 0.0 | 7°C |
+| Saint-Cyr-sur-le-Rhône | 7 | 16 | 350° N | aucun | couvert | 0.0 | 7°C |
+| Saint-Romain-des-Iles | 6 | 11 | 360° N | aucun | couvert | 0.6 | 7°C |
+| Nord du Pont d'Arciat | 6 | 11 | 360° N | aucun | couvert | 0.6 | 7°C |
+| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 6 | 11 | 344° NNO | aucun | couvert | 0.0 | 7°C |
 
 ### mar. 29/12/2026
 
 | Spot | Moy. max | Raf. | Dir. | Créneau | Icône | Pluie sur le créneau, sinon 8h-20h (mm) | T° 15h |
 |---|---|---|---|---|---|---|---|
-| Plage de la pointe - Messery | 5 | 9 | 215° SO | aucun | couvert | 0.0 | 6°C |
-| Plage d'Excenevex | 4 | 9 | 206° SSO | aucun | couvert | 0.0 | 5°C |
-| Plage du Vengeron | 5 | 9 | 215° SO | aucun | couvert | 0.0 | 6°C |
-| Plage d'Hermance | 5 | 9 | 215° SO | aucun | couvert | 0.0 | 6°C |
-| Lac d'Annecy - Plage de Sévrier | 2 | 7 | 281° O | aucun | couvert | 0.0 | 3°C |
-| Lac du Bourget - Cap des Séselets | 1 | 6 | 360° N | aucun | couvert | 0.0 | 5°C |
-| Grand Lac de Laffrey - Parking du pré de la rencontre | 1 | 6 | 220° SO | aucun | couvert | 0.0 | 1°C |
-| Lac du Monteynard - Treffort - Parking du camping de la Plage | 2 | 7 | 201° SSO | aucun | couvert | 0.0 | 1°C |
-| Portes-lès-Valence - Parking des Surfeurs | 11 | 24 | 356° N | 10h-16h | soleil-couvert | 0.0 | 6°C |
-| La Roche-de-Glun - Base Nautique | 9 | 19 | 348° NNO | aucun | soleil-couvert | 0.0 | 6°C |
-| Cruas - Nuclear Spot | 11 | 25 | 15° NNE | 09h-17h | soleil-couvert | 0.0 | 7°C |
-| Centrale de Saint-Alban-du-Rhône | 4 | 11 | 28° NNE | aucun | couvert | 0.0 | 5°C |
-| Nord du Pont de Chavanay | 4 | 11 | 28° NNE | aucun | couvert | 0.0 | 5°C |
-| Loire-sur-Rhône / Chasse-sur-Rhône | 2 | 7 | 66° ENE | aucun | couvert | 0.0 | 4°C |
-| Saint-Cyr-sur-le-Rhône | 4 | 10 | 29° NNE | aucun | couvert | 0.0 | 4°C |
-| Saint-Romain-des-Iles | 2 | 5 | 107° ESE | aucun | couvert | 0.0 | 5°C |
-| Nord du Pont d'Arciat | 2 | 5 | 107° ESE | aucun | couvert | 0.0 | 5°C |
-| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 1 | 5 | 298° ONO | aucun | couvert | 0.0 | 3°C |
+| Plage de la pointe - Messery | 6 | 8 | 49° NE | aucun | soleil | 0.0 | 8°C |
+| Plage d'Excenevex | 6 | 8 | 41° NE | aucun | soleil | 0.0 | 8°C |
+| Plage du Vengeron | 6 | 8 | 49° NE | aucun | soleil | 0.0 | 8°C |
+| Plage d'Hermance | 6 | 8 | 49° NE | aucun | soleil | 0.0 | 8°C |
+| Lac d'Annecy - Plage de Sévrier | 2 | 8 | 277° O | aucun | soleil-couvert | 0.0 | 4°C |
+| Lac du Bourget - Cap des Séselets | 2 | 10 | 21° NNE | aucun | soleil | 0.0 | 6°C |
+| Grand Lac de Laffrey - Parking du pré de la rencontre | 2 | 11 | 167° SSE | aucun | soleil-couvert | 0.0 | 1°C |
+| Lac du Monteynard - Treffort - Parking du camping de la Plage | 3 | 11 | 172° S | aucun | soleil-couvert | 0.0 | 0°C |
+| Portes-lès-Valence - Parking des Surfeurs | 12 | 28 | 9° N | 08h-17h | couvert | 0.0 | 9°C |
+| La Roche-de-Glun - Base Nautique | 10 | 21 | 4° N | 08h-12h | couvert | 0.0 | 9°C |
+| Cruas - Nuclear Spot | 14 | 32 | 16° NNE | 08h-16h | soleil-couvert | 0.0 | 9°C |
+| Centrale de Saint-Alban-du-Rhône | 8 | 17 | 1° N | aucun | couvert | 0.0 | 9°C |
+| Nord du Pont de Chavanay | 8 | 17 | 1° N | aucun | couvert | 0.0 | 9°C |
+| Loire-sur-Rhône / Chasse-sur-Rhône | 6 | 15 | 351° N | aucun | couvert | 0.0 | 9°C |
+| Saint-Cyr-sur-le-Rhône | 7 | 17 | 355° N | aucun | couvert | 0.0 | 9°C |
+| Saint-Romain-des-Iles | 7 | 13 | 1° N | aucun | couvert | 0.0 | 9°C |
+| Nord du Pont d'Arciat | 7 | 13 | 1° N | aucun | couvert | 0.0 | 9°C |
+| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 7 | 16 | 2° N | aucun | soleil-couvert | 0.0 | 10°C |
 
 ### mer. 30/12/2026
 
 | Spot | Moy. max | Raf. | Dir. | Créneau | Icône | Pluie sur le créneau, sinon 8h-20h (mm) | T° 15h |
 |---|---|---|---|---|---|---|---|
-| Plage de la pointe - Messery | 13 | 17 | 220° SO | aucun | soleil-couvert | 0.0 |  |
-| Plage d'Excenevex | 15 | 19 | 232° SO | aucun | soleil-couvert | 0.0 |  |
-| Plage du Vengeron | 13 | 17 | 220° SO | aucun | soleil-couvert | 0.0 |  |
-| Plage d'Hermance | 13 | 17 | 220° SO | aucun | soleil-couvert | 0.0 |  |
-| Lac d'Annecy - Plage de Sévrier | 4 | 13 | 202° SSO | aucun | soleil-couvert | 0.0 |  |
-| Lac du Bourget - Cap des Séselets | 3 | 12 | 234° SO | aucun | soleil-couvert | 0.0 |  |
-| Grand Lac de Laffrey - Parking du pré de la rencontre | 3 | 14 | 180° S | aucun | soleil-couvert | 0.0 |  |
-| Lac du Monteynard - Treffort - Parking du camping de la Plage | 2 | 13 | 180° S | aucun | soleil-couvert | 0.0 |  |
-| Portes-lès-Valence - Parking des Surfeurs | 9 | 20 | 186° S | aucun | soleil-couvert | 0.0 |  |
-| La Roche-de-Glun - Base Nautique | 12 | 24 | 199° SSO | aucun | soleil-couvert | 0.0 |  |
-| Cruas - Nuclear Spot | 5 | 13 | 189° S | aucun | soleil | 0.0 |  |
-| Centrale de Saint-Alban-du-Rhône | 7 | 20 | 142° SE | aucun | soleil-couvert | 0.0 |  |
-| Nord du Pont de Chavanay | 7 | 20 | 142° SE | aucun | soleil-couvert | 0.0 |  |
-| Loire-sur-Rhône / Chasse-sur-Rhône | 9 | 19 | 160° SSE | aucun | soleil-couvert | 0.0 |  |
-| Saint-Cyr-sur-le-Rhône | 7 | 16 | 150° SSE | aucun | soleil-couvert | 0.0 |  |
-| Saint-Romain-des-Iles | 5 | 10 | 164° SSE | aucun | soleil-couvert | 0.0 |  |
-| Nord du Pont d'Arciat | 5 | 10 | 164° SSE | aucun | soleil-couvert | 0.0 |  |
-| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 6 | 13 | 189° S | aucun | soleil-couvert | 0.0 |  |
+| Plage de la pointe - Messery | 3 | 6 | 27° NNE | aucun | soleil-couvert | 0.0 | 6°C |
+| Plage d'Excenevex | 3 | 6 | 49° NE | aucun | soleil-couvert | 0.0 | 6°C |
+| Plage du Vengeron | 3 | 6 | 27° NNE | aucun | soleil-couvert | 0.0 | 6°C |
+| Plage d'Hermance | 3 | 6 | 27° NNE | aucun | soleil-couvert | 0.0 | 6°C |
+| Lac d'Annecy - Plage de Sévrier | 1 | 4 | 55° NE | aucun | soleil | 0.0 | 7°C |
+| Lac du Bourget - Cap des Séselets | 4 | 10 | 31° NNE | aucun | soleil-couvert | 0.0 | 6°C |
+| Grand Lac de Laffrey - Parking du pré de la rencontre | 3 | 12 | 184° S | aucun | soleil | 0.0 | 9°C |
+| Lac du Monteynard - Treffort - Parking du camping de la Plage | 2 | 12 | 192° SSO | aucun | soleil | 0.0 | 10°C |
+| Portes-lès-Valence - Parking des Surfeurs | 7 | 14 | 182° S | aucun | soleil-couvert | 0.0 | 8°C |
+| La Roche-de-Glun - Base Nautique | 8 | 17 | 190° S | aucun | soleil-couvert | 0.0 | 8°C |
+| Cruas - Nuclear Spot | 4 | 15 | 22° NNE | aucun | soleil | 0.0 | 9°C |
+| Centrale de Saint-Alban-du-Rhône | 5 | 12 | 182° S | aucun | soleil-couvert | 0.0 | 8°C |
+| Nord du Pont de Chavanay | 5 | 12 | 182° S | aucun | soleil-couvert | 0.0 | 8°C |
+| Loire-sur-Rhône / Chasse-sur-Rhône | 4 | 11 | 164° SSE | aucun | soleil-couvert | 0.0 | 7°C |
+| Saint-Cyr-sur-le-Rhône | 4 | 11 | 168° SSE | aucun | soleil-couvert | 0.0 | 7°C |
+| Saint-Romain-des-Iles | 3 | 8 | 163° SSE | aucun | soleil-couvert | 0.0 | 5°C |
+| Nord du Pont d'Arciat | 3 | 8 | 163° SSE | aucun | soleil-couvert | 0.0 | 5°C |
+| Réservoir du Grand Large - Windfoil Windsurf Meyzieu | 3 | 10 | 133° SE | aucun | soleil | 0.0 | 7°C |
