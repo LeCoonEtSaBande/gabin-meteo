@@ -1,0 +1,61 @@
+{
+  "target_day": "2026-12-16",
+  "snapshot_at": "2026-12-16T00:00:00+01:00",
+  "valid_from": "2026-12-16T01:00",
+  "valid_to": "2026-12-17T00:00",
+  "models": [
+    "AROMEHD",
+    "ICONCH1"
+  ],
+  "collecte_run_id": "2026-12-14T18:15:00+01:00",
+  "collecte_fetched_at": "2026-12-14T23:59:50+01:00",
+  "collecte_commit": "a1b9f80975de",
+  "runs_used": [
+    {
+      "collecte_run_id": "2026-12-14T18:15:00+01:00",
+      "collecte_fetched_at": "2026-12-14T23:59:50+01:00",
+      "collecte_commit": "a1b9f80975de",
+      "dossier": "previous"
+    }
+  ],
+  "missing": [],
+  "incomplete": {
+    "cap_des_seselets/AROMEHD": 19,
+    "cap_des_seselets/ICONCH1": 7,
+    "cruas/AROMEHD": 19,
+    "cruas/ICONCH1": 7,
+    "excenevex/AROMEHD": 19,
+    "excenevex/ICONCH1": 7,
+    "hermance/AROMEHD": 19,
+    "hermance/ICONCH1": 7,
+    "loire_sur_rhone/AROMEHD": 19,
+    "loire_sur_rhone/ICONCH1": 7,
+    "messery/AROMEHD": 19,
+    "messery/ICONCH1": 7,
+    "parking_pre_rencontre/AROMEHD": 19,
+    "parking_pre_rencontre/ICONCH1": 7,
+    "plage_de_sevrier/AROMEHD": 19,
+    "plage_de_sevrier/ICONCH1": 7,
+    "pont_darciat/AROMEHD": 19,
+    "pont_darciat/ICONCH1": 7,
+    "pont_de_chavanay/AROMEHD": 19,
+    "pont_de_chavanay/ICONCH1": 7,
+    "portes_les_valence/AROMEHD": 19,
+    "portes_les_valence/ICONCH1": 7,
+    "roche_de_glun/AROMEHD": 19,
+    "roche_de_glun/ICONCH1": 7,
+    "st_alban_du_rhone/AROMEHD": 19,
+    "st_alban_du_rhone/ICONCH1": 7,
+    "st_cyr_sur_le_rhone/AROMEHD": 19,
+    "st_cyr_sur_le_rhone/ICONCH1": 7,
+    "st_romain_des_iles/AROMEHD": 19,
+    "st_romain_des_iles/ICONCH1": 7,
+    "treffort/AROMEHD": 19,
+    "treffort/ICONCH1": 7,
+    "vengeron/AROMEHD": 19,
+    "vengeron/ICONCH1": 7,
+    "wwmeyzieu/AROMEHD": 19,
+    "wwmeyzieu/ICONCH1": 7
+  },
+  "archived_at": "2026-12-16T11:09:34+01:00"
+}
