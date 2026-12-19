@@ -2,7 +2,7 @@
 
 - Spot : `pont_darciat` · zone : Saône - Nord de Villefranche (`saone`)
 - Modèle court terme du spot : AROMEHD
-- Prévisions collectées le : 18/12/2026 22:14 (Europe/Paris)
+- Prévisions collectées le : 19/12/2026 11:54 (Europe/Paris)
 - Conditions de vent : Fonctionne par Nord. Le pont perturbe le vent du Sud
 - Infos pratiques : Les péniches sont prioritaires! Débris possibles en hiver après les crues!
 
@@ -14,483 +14,483 @@
 
 | Jour | AROMEIFS créneau | AROMEIFS moy. max | AROMEIFS raf. max | ICONGFS créneau | ICONGFS moy. max | ICONGFS raf. max |
 |---|---|---|---|---|---|---|
-| ven. 18/12/2026 | 13h-17h | 13 (16h) | 21 (16h) | aucun | 14 (15h) | 24 (15h) |
-| sam. 19/12/2026 | 08h-15h | 19 (09h) | 30 (10h) | 08h-14h | 17 (08h) | 27 (09h) |
-| dim. 20/12/2026 | 08h-14h | 18 (12h) | 27 (12h) | 08h-15h | 18 (12h) | 28 (12h) |
-| lun. 21/12/2026 | aucun | 7 (20h) | 13 (13h) | aucun | 8 (13h) | 13 (13h) |
-| mar. 22/12/2026 | 08h-20h | 16 (15h) | 29 (15h) | 10h-17h | 14 (13h) | 22 (13h) |
-| mer. 23/12/2026 | aucun | 5 (15h) | 12 (16h) | aucun | 10 (13h) | 19 (11h) |
-| jeu. 24/12/2026 | aucun | 3 (10h) | 6 (17h) | 12h-17h | 11 (14h) | 22 (17h) |
-| ven. 25/12/2026 | aucun | 8 (13h) | 16 (14h) | aucun | 5 (08h) | 15 (08h) |
-| sam. 26/12/2026 | aucun | 4 (10h) | 9 (12h) | aucun | 3 (16h) | 4 (08h) |
-| dim. 27/12/2026 | 08h-15h | 10 (12h) | 20 (14h) | aucun | 5 (14h) | 7 (13h) |
-| lun. 28/12/2026 | aucun | 2 (13h) | 7 (18h) | aucun | 5 (13h) | 9 (12h) |
-| mar. 29/12/2026 | aucun | 5 (20h) | 9 (20h) | aucun | 2 (13h) | 2 (20h) |
-| mer. 30/12/2026 | aucun | 9 (13h) | 18 (15h) | aucun | 8 (14h) | 18 (14h) |
-| jeu. 31/12/2026 | 08h-16h | 18 (08h) | 38 (13h) | aucun | 3 (13h) | 4 (13h) |
-| ven. 01/01/2027 | 12h-16h | 11 (13h) | 21 (15h) | aucun | 2 (19h) | 2 (19h) |
-| sam. 02/01/2027 | aucun | 8 (13h) | 17 (13h) | aucun | 2 (10h) | 2 (10h) |
-
-## ven. 18/12/2026 — heure par heure
-
-| Heure | AROMEIFS moy. | AROMEIFS raf. | AROMEIFS dir. | AROMEIFS pluie | AROMEIFS nuages | AROMEIFS modèle | ICONGFS moy. | ICONGFS raf. | ICONGFS dir. | ICONGFS pluie | ICONGFS nuages | ICONGFS modèle |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 00h | 2 | 2 | 203° SSO | 0.0 | 94 | AROMEHD | 3 | 6 | 180° S | 0.0 | 100 | ICONCH1 |
-| 01h | 1 | 0 | 82° E | 0.0 | 53 | AROMEHD | 2 | 0 | 189° S | 0.2 | 100 | ICONCH1 |
-| 02h | 2 | 3 | 333° NNO | 0.0 | 100 | AROMEHD | 1 | 4 | 270° O | 0.0 | 100 | ICONCH1 |
-| 03h | 1 | 4 | 292° ONO | 0.0 | 100 | AROMEHD | 2 | 3 | 52° NE | 0.0 | 100 | ICONCH1 |
-| 04h | 3 | 3 | 106° ESE | 0.0 | 100 | AROMEHD | 2 | 0 | 63° ENE | 0.0 | 100 | ICONCH1 |
-| 05h | 1 | 3 | 342° NNO | 0.0 | 100 | AROMEHD | 3 | 4 | 225° SO | 0.0 | 100 | ICONCH1 |
-| 06h | 5 | 9 | 193° SSO | 0.0 | 100 | AROMEHD | 3 | 5 | 201° SSO | 0.0 | 100 | ICONCH1 |
-| 07h | 5 | 8 | 192° SSO | 0.0 | 100 | AROMEHD | 3 | 0 | 202° SSO | 0.0 | 100 | ICONCH1 |
-| 08h | 6 | 8 | 176° S | 0.0 | 100 | AROMEHD | 4 | 6 | 205° SSO | 0.0 | 100 | ICONCH1 |
-| 09h | 7 | 10 | 174° S | 0.0 | 100 | AROMEHD | 4 | 6 | 161° SSE | 0.0 | 99 | ICONCH1 |
-| 10h | 6 | 10 | 188° S | 0.0 | 100 | AROMEHD | 7 | 0 | 175° S | 0.2 | 100 | ICONCH1 |
-| 11h | 7 | 10 | 167° SSE | 0.0 | 100 | AROMEHD | 6 | 10 | 190° S | 0.1 | 100 | ICONCH1 |
-| 12h | 12 | 18 | 184° S | 0.8 | 100 | AROMEHD | 9 | 14 | 179° S | 0.0 | 100 | ICONCH1 |
-| 13h | 9 | 18 | 193° SSO | 1.1 | 100 | AROMEHD | 6 | 0 | 174° S | 0.0 | 100 | ICONCH1 |
-| 14h | 11 | 17 | 186° S | 0.6 | 100 | AROMEHD | 12 | 16 | 186° S | 0.0 | 100 | ICONCH1 |
-| 15h | 11 | 17 | 194° SSO | 0.0 | 99 | AROMEHD | 14 | 24 | 184° S | 0.0 | 100 | ICONCH1 |
-| 16h | 13 | 21 | 194° SSO | 0.3 | 100 | AROMEHD | 11 | 0 | 181° S | 0.5 | 100 | ICONCH1 |
-| 17h | 7 | 21 | 182° S | 0.2 | 100 | AROMEHD | 7 | 15 | 191° S | 0.1 | 98 | ICONCH1 |
-| 18h | 6 | 9 | 197° SSO | 0.0 | 24 | AROMEHD | 7 | 12 | 204° SSO | 0.0 | 96 | ICONCH1 |
-| 19h | 8 | 11 | 196° SSO | 0.0 | 19 | AROMEHD | 6 | 0 | 196° SSO | 0.0 | 92 | ICONCH1 |
-| 20h | 6 | 11 | 208° SSO | 0.0 | 7 | AROMEHD | 6 | 11 | 192° SSO | 0.0 | 97 | ICONCH1 |
-| 21h | 6 | 9 | 201° SSO | 0.0 | 76 | AROMEHD | 5 | 9 | 205° SSO | 0.0 | 95 | ICONCH1 |
-| 22h | 6 | 8 | 208° SSO | 0.0 | 78 | AROMEHD | 7 | 10 | 190° S | 0.0 | 100 | ICONCH1 |
-| 23h | 6 | 9 | 203° SSO | 0.0 | 100 | AROMEHD | 7 | 11 | 194° SSO | 0.0 | 49 | ICONCH1 |
+| sam. 19/12/2026 | 08h-15h | 20 (09h) | 33 (08h) | 08h-14h | 16 (08h) | 29 (08h) |
+| dim. 20/12/2026 | aucun | 11 (12h) | 17 (13h) | aucun | 8 (15h) | 13 (15h) |
+| lun. 21/12/2026 | aucun | 7 (08h) | 15 (08h) | aucun | 11 (14h) | 18 (14h) |
+| mar. 22/12/2026 | 09h-20h | 15 (12h) | 25 (13h) | 10h-19h | 15 (13h) | 25 (14h) |
+| mer. 23/12/2026 | aucun | 7 (14h) | 16 (14h) | aucun | 8 (12h) | 13 (12h) |
+| jeu. 24/12/2026 | aucun | 2 (20h) | 4 (13h) | aucun | 7 (08h) | 18 (08h) |
+| ven. 25/12/2026 | aucun | 3 (17h) | 8 (19h) | aucun | 5 (16h) | 12 (14h) |
+| sam. 26/12/2026 | aucun | 4 (20h) | 9 (20h) | aucun | 3 (09h) | 6 (08h) |
+| dim. 27/12/2026 | aucun | 7 (11h) | 18 (08h) | aucun | 2 (13h) | 2 (13h) |
+| lun. 28/12/2026 | aucun | 6 (13h) | 14 (14h) | aucun | 5 (20h) | 8 (20h) |
+| mar. 29/12/2026 | aucun | 5 (12h) | 12 (18h) | 16h-20h | 12 (20h) | 30 (18h) |
+| mer. 30/12/2026 | aucun | 10 (20h) | 19 (20h) | 08h-17h | 18 (10h) | 38 (10h) |
+| jeu. 31/12/2026 | 11h-19h | 11 (14h) | 21 (16h) | aucun | 6 (16h) | 10 (17h) |
+| ven. 01/01/2027 | aucun | 5 (08h) | 13 (12h) | aucun | 5 (08h) | 8 (09h) |
+| sam. 02/01/2027 | aucun | 5 (20h) | 12 (20h) | aucun | 6 (13h) | 12 (16h) |
+| dim. 03/01/2027 |  |  |  | aucun | 10 (15h) | 23 (15h) |
 
 ## sam. 19/12/2026 — heure par heure
 
 | Heure | AROMEIFS moy. | AROMEIFS raf. | AROMEIFS dir. | AROMEIFS pluie | AROMEIFS nuages | AROMEIFS modèle | ICONGFS moy. | ICONGFS raf. | ICONGFS dir. | ICONGFS pluie | ICONGFS nuages | ICONGFS modèle |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 00h | 7 | 10 | 216° SO | 0.0 | 100 | AROMEHD | 6 | 11 | 202° SSO | 0.0 | 100 | ICONCH1 |
-| 01h | 6 | 9 | 212° SSO | 0.0 | 29 | AROMEHD | 6 | 10 | 198° SSO | 0.0 | 100 | ICONCH1 |
-| 02h | 7 | 10 | 196° SSO | 0.0 | 100 | AROMEHD | 8 | 12 | 192° SSO | 0.0 | 100 | ICONCH1 |
-| 03h | 9 | 12 | 194° SSO | 0.0 | 99 | AROMEHD | 7 | 14 | 201° SSO | 0.0 | 100 | ICONCH1 |
-| 04h | 13 | 18 | 188° S | 0.0 | 100 | AROMEHD | 10 | 14 | 199° SSO | 0.2 | 100 | ICONCH1 |
-| 05h | 14 | 22 | 192° SSO | 0.0 | 100 | AROMEHD | 9 | 14 | 192° SSO | 0.7 | 100 | ICONCH1 |
-| 06h | 16 | 25 | 187° S | 0.0 | 100 | AROMEHD | 10 | 14 | 195° SSO | 0.6 | 100 | ICONCH1 |
-| 07h | 16 | 25 | 184° S | 1.3 | 100 | AROMEHD | 15 | 22 | 189° S | 0.5 | 100 | ICONCH1 |
-| 08h | 18 | 28 | 185° S | 1.1 | 100 | AROMEHD | 17 | 27 | 188° S | 0.7 | 100 | ICONCH1 |
-| 09h | 19 | 29 | 182° S | 0.6 | 100 | AROMEHD | 16 | 27 | 186° S | 0.9 | 96 | ICONCH1 |
-| 10h | 18 | 30 | 183° S | 0.5 | 100 | AROMEHD | 16 | 26 | 188° S | 0.0 | 100 | ICONCH1 |
-| 11h | 17 | 27 | 181° S | 0.1 | 100 | AROMEHD | 15 | 24 | 182° S | 0.0 | 100 | ICONCH1 |
-| 12h | 16 | 26 | 183° S | 0.0 | 100 | AROMEHD | 14 | 22 | 183° S | 0.1 | 94 | ICONCH1 |
-| 13h | 17 | 26 | 183° S | 0.0 | 100 | AROMEHD | 14 | 24 | 186° S | 0.4 | 100 | ICONCH1 |
-| 14h | 16 | 26 | 183° S | 0.0 | 100 | AROMEHD | 10 | 21 | 187° S | 1.0 | 100 | ICONCH1 |
-| 15h | 10 | 24 | 193° SSO | 4.2 | 100 | AROMEHD | 8 | 14 | 173° S | 0.9 | 100 | ICONCH1 |
-| 16h | 5 | 16 | 239° OSO | 5.3 | 100 | AROMEHD | 6 | 11 | 187° S | 0.9 | 100 | ICONCH1 |
-| 17h | 1 | 8 | 278° O | 6.3 | 100 | AROMEHD | 9 | 15 | 178° S | 1.2 | 100 | ICONCH1 |
-| 18h | 9 | 11 | 153° SSE | 2.3 | 100 | AROMEHD | 10 | 22 | 203° SSO | 0.1 | 100 | ICONCH1 |
-| 19h | 10 | 17 | 183° S | 0.0 | 100 | AROMEHD | 10 | 14 | 195° SSO | 0.0 | 100 | ICONCH1 |
-| 20h | 12 | 18 | 172° S | 0.0 | 100 | AROMEHD | 6 | 13 | 182° S | 0.0 | 100 | ICONCH1 |
-| 21h | 7 | 18 | 186° S | 0.0 | 100 | AROMEHD | 3 | 9 | 122° ESE | 0.0 | 100 | ICONCH1 |
-| 22h | 10 | 20 | 186° S | 0.0 | 100 | AROMEHD | 8 | 11 | 163° SSE | 0.0 | 100 | ICONCH1 |
-| 23h | 8 | 15 | 198° SSO | 0.0 | 100 | AROMEHD | 3 | 12 | 196° SSO | 0.0 | 100 | ICONCH1 |
+| 00h | 8 | 11 | 207° SSO | 0.0 | 100 | AROMEHD | 7 | 11 | 206° SSO | 0.0 | 48 | ICONCH1 |
+| 01h | 9 | 14 | 198° SSO | 0.0 | 56 | AROMEHD | 8 | 0 | 199° SSO | 0.0 | 100 | ICONCH1 |
+| 02h | 11 | 16 | 193° SSO | 0.0 | 97 | AROMEHD | 7 | 12 | 199° SSO | 0.0 | 100 | ICONCH1 |
+| 03h | 13 | 19 | 193° SSO | 0.0 | 100 | AROMEHD | 10 | 16 | 200° SSO | 0.0 | 100 | ICONCH1 |
+| 04h | 14 | 21 | 188° S | 0.0 | 100 | AROMEHD | 9 | 0 | 197° SSO | 0.4 | 100 | ICONCH1 |
+| 05h | 14 | 22 | 187° S | 0.1 | 100 | AROMEHD | 10 | 16 | 191° S | 0.2 | 100 | ICONCH1 |
+| 06h | 16 | 24 | 186° S | 0.7 | 100 | AROMEHD | 13 | 19 | 192° SSO | 0.4 | 100 | ICONCH1 |
+| 07h | 18 | 27 | 186° S | 0.3 | 100 | AROMEHD | 16 | 0 | 187° S | 0.7 | 100 | ICONCH1 |
+| 08h | 20 | 33 | 185° S | 0.8 | 100 | AROMEHD | 16 | 29 | 178° S | 1.2 | 100 | ICONCH1 |
+| 09h | 20 | 31 | 181° S | 0.9 | 100 | AROMEHD | 15 | 25 | 184° S | 0.2 | 84 | ICONCH1 |
+| 10h | 19 | 30 | 183° S | 0.2 | 97 | AROMEHD | 15 | 23 | 188° S | 0.1 | 97 | ICONCH1 |
+| 11h | 16 | 28 | 186° S | 0.0 | 100 | AROMEHD | 16 | 24 | 187° S | 0.0 | 100 | ICONCH1 |
+| 12h | 16 | 24 | 184° S | 0.0 | 100 | AROMEHD | 16 | 24 | 185° S | 0.2 | 99 | ICONCH1 |
+| 13h | 16 | 24 | 184° S | 0.0 | 100 | AROMEHD | 14 | 24 | 195° SSO | 0.5 | 100 | ICONCH1 |
+| 14h | 14 | 24 | 200° SSO | 1.5 | 100 | AROMEHD | 12 | 23 | 194° SSO | 1.1 | 100 | ICONCH1 |
+| 15h | 7 | 21 | 185° S | 5.6 | 100 | AROMEHD | 7 | 18 | 180° S | 3.0 | 100 | ICONCH1 |
+| 16h | 6 | 11 | 189° S | 1.6 | 100 | AROMEHD | 7 | 11 | 177° S | 1.4 | 100 | ICONCH1 |
+| 17h | 6 | 10 | 211° SSO | 0.2 | 100 | AROMEHD | 7 | 11 | 183° S | 0.8 | 100 | ICONCH1 |
+| 18h | 12 | 17 | 174° S | 0.1 | 100 | AROMEHD | 11 | 20 | 187° S | 0.1 | 100 | ICONCH1 |
+| 19h | 11 | 18 | 163° SSE | 0.0 | 100 | AROMEHD | 9 | 16 | 187° S | 0.0 | 100 | ICONCH1 |
+| 20h | 8 | 15 | 163° SSE | 0.0 | 100 | AROMEHD | 9 | 16 | 212° SSO | 0.0 | 100 | ICONCH1 |
+| 21h | 12 | 17 | 169° S | 0.0 | 100 | AROMEHD | 6 | 12 | 174° S | 0.0 | 100 | ICONCH1 |
+| 22h | 10 | 17 | 192° SSO | 0.0 | 100 | AROMEHD | 3 | 8 | 253° OSO | 0.0 | 100 | ICONCH1 |
+| 23h | 10 | 16 | 182° S | 0.0 | 100 | AROMEHD | 4 | 6 | 198° SSO | 0.0 | 100 | ICONCH1 |
 
 ## dim. 20/12/2026 — heure par heure
 
 | Heure | AROMEIFS moy. | AROMEIFS raf. | AROMEIFS dir. | AROMEIFS pluie | AROMEIFS nuages | AROMEIFS modèle | ICONGFS moy. | ICONGFS raf. | ICONGFS dir. | ICONGFS pluie | ICONGFS nuages | ICONGFS modèle |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 00h | 8 | 12 | 195° SSO | 0.0 | 100 | AROMEHD | 4 | 5 | 183° S | 0.0 | 100 | ICONCH1 |
-| 01h | 5 | 10 | 189° S | 0.0 | 25 | AROMEHD | 4 | 7 | 209° SSO | 0.0 | 100 | ICONCH1 |
-| 02h | 8 | 11 | 196° SSO | 0.0 | 25 | AROMEHD | 5 | 7 | 203° SSO | 0.0 | 83 | ICONCH1 |
-| 03h | 10 | 15 | 205° SSO | 0.0 | 0 | AROMEHD | 6 | 8 | 198° SSO | 0.0 | 0 | ICONCH1 |
-| 04h | 8 | 15 | 197° SSO | 0.0 | 19 | AROMEHD | 5 | 9 | 201° SSO | 0.0 | 48 | ICONCH1 |
-| 05h | 10 | 17 | 189° S | 0.0 | 28 | AROMEHD | 5 | 8 | 220° SO | 0.0 | 100 | ICONCH2 |
-| 06h | 12 | 18 | 190° S | 0.0 | 100 | AROMEHD | 4 | 7 | 227° SO | 0.0 | 100 | ICONCH2 |
-| 07h | 13 | 19 | 187° S | 0.0 | 100 | AROMEHD | 6 | 8 | 222° SO | 0.0 | 100 | ICONCH2 |
-| 08h | 13 | 19 | 196° SSO | 0.0 | 100 | AROMEHD | 9 | 14 | 196° SSO | 0.0 | 100 | ICONCH2 |
-| 09h | 11 | 19 | 199° SSO | 0.0 | 96 | AROMEHD | 15 | 23 | 180° S | 0.1 | 100 | ICONCH2 |
-| 10h | 11 | 18 | 193° SSO | 0.0 | 100 | AROMEHD | 13 | 24 | 180° S | 0.2 | 80 | ICONCH2 |
-| 11h | 12 | 19 | 193° SSO | 0.0 | 100 | AROMEHD | 13 | 22 | 178° S | 0.0 | 78 | ICONCH2 |
-| 12h | 18 | 27 | 180° S | 0.0 | 95 | AROMEHD | 18 | 28 | 182° S | 0.0 | 100 | ICONCH2 |
-| 13h | 15 | 27 | 189° S | 0.1 | 100 | AROMEHD | 16 | 28 | 186° S | 0.5 | 100 | ICONCH2 |
-| 14h | 10 | 22 | 237° OSO | 0.0 | 100 | AROMEHD | 12 | 27 | 199° SSO | 0.2 | 100 | ICONCH2 |
-| 15h | 0 | 16 | 270° O | 0.0 | 100 | AROMEHD | 10 | 19 | 252° OSO | 0.1 | 96 | ICONCH2 |
-| 16h | 4 | 8 | 81° E | 1.1 | 100 | AROMEHD | 10 | 16 | 243° OSO | 0.6 | 100 | ICONCH2 |
-| 17h | 1 | 9 | 198° SSO | 1.4 | 80 | AROMEHD | 7 | 15 | 221° SO | 0.3 | 100 | ICONCH2 |
-| 18h | 6 | 12 | 259° O | 0.3 | 100 | AROMEHD | 7 | 12 | 212° SSO | 0.3 | 100 | ICONCH2 |
-| 19h | 5 | 12 | 291° ONO | 0.0 | 100 | AROMEHD | 7 | 11 | 238° OSO | 0.3 | 100 | ICONCH2 |
-| 20h | 4 | 9 | 262° O | 0.1 | 98 | ARPEGE | 6 | 11 | 238° OSO | 0.1 | 100 | ICONCH2 |
-| 21h | 8 | 13 | 300° ONO | 0.1 | 77 | ARPEGE | 5 | 11 | 272° O | 0.3 | 100 | ICONCH2 |
-| 22h | 6 | 14 | 294° ONO | 0.1 | 93 | ARPEGE | 5 | 8 | 277° O | 0.2 | 100 | ICONCH2 |
-| 23h | 7 | 12 | 303° ONO | 0.1 | 100 | ARPEGE | 4 | 10 | 293° ONO | 0.0 | 100 | ICONCH2 |
+| 00h | 10 | 15 | 193° SSO | 0.0 | 25 | AROMEHD | 3 | 6 | 187° S | 0.0 | 96 | ICONCH1 |
+| 01h | 10 | 15 | 186° S | 0.0 | 0 | AROMEHD | 4 | 6 | 200° SSO | 0.0 | 100 | ICONCH1 |
+| 02h | 7 | 14 | 193° SSO | 0.0 | 0 | AROMEHD | 5 | 6 | 230° SO | 0.0 | 0 | ICONCH1 |
+| 03h | 8 | 11 | 203° SSO | 0.0 | 0 | AROMEHD | 6 | 9 | 198° SSO | 0.0 | 0 | ICONCH1 |
+| 04h | 6 | 11 | 204° SSO | 0.0 | 0 | AROMEHD | 7 | 11 | 204° SSO | 0.0 | 0 | ICONCH1 |
+| 05h | 8 | 10 | 215° SO | 0.0 | 0 | AROMEHD | 4 | 10 | 198° SSO | 0.0 | 0 | ICONCH1 |
+| 06h | 8 | 13 | 212° SSO | 0.0 | 100 | AROMEHD | 3 | 6 | 205° SSO | 0.0 | 100 | ICONCH1 |
+| 07h | 11 | 15 | 198° SSO | 0.0 | 100 | AROMEHD | 5 | 7 | 210° SSO | 0.0 | 100 | ICONCH1 |
+| 08h | 9 | 16 | 201° SSO | 0.0 | 100 | AROMEHD | 5 | 8 | 261° O | 0.0 | 100 | ICONCH1 |
+| 09h | 7 | 15 | 210° SSO | 0.1 | 100 | AROMEHD | 7 | 11 | 203° SSO | 0.0 | 100 | ICONCH1 |
+| 10h | 5 | 10 | 227° SO | 0.0 | 100 | AROMEHD | 8 | 12 | 192° SSO | 0.0 | 100 | ICONCH1 |
+| 11h | 5 | 8 | 208° SSO | 0.0 | 100 | AROMEHD | 4 | 9 | 219° SO | 0.0 | 73 | ICONCH1 |
+| 12h | 11 | 17 | 191° S | 0.1 | 100 | AROMEHD | 4 | 8 | 208° SSO | 0.0 | 100 | ICONCH1 |
+| 13h | 9 | 17 | 186° S | 0.0 | 100 | AROMEHD | 7 | 12 | 186° S | 0.0 | 100 | ICONCH1 |
+| 14h | 10 | 15 | 183° S | 0.0 | 25 | AROMEHD | 8 | 13 | 179° S | 0.0 | 100 | ICONCH1 |
+| 15h | 10 | 15 | 184° S | 0.1 | 100 | AROMEHD | 8 | 13 | 203° SSO | 0.3 | 100 | ICONCH1 |
+| 16h | 5 | 15 | 234° SO | 0.8 | 100 | AROMEHD | 5 | 11 | 219° SO | 0.2 | 90 | ICONCH1 |
+| 17h | 4 | 8 | 183° S | 0.0 | 100 | AROMEHD | 6 | 10 | 239° OSO | 0.0 | 88 | ICONCH2 |
+| 18h | 6 | 11 | 216° SO | 0.0 | 100 | AROMEHD | 6 | 9 | 208° SSO | 0.0 | 95 | ICONCH2 |
+| 19h | 5 | 8 | 187° S | 0.0 | 100 | AROMEHD | 6 | 10 | 191° S | 0.0 | 100 | ICONCH2 |
+| 20h | 5 | 7 | 204° SSO | 0.0 | 100 | AROMEHD | 8 | 11 | 195° SSO | 0.2 | 100 | ICONCH2 |
+| 21h | 4 | 7 | 229° SO | 0.1 | 100 | AROMEHD | 7 | 11 | 188° S | 0.0 | 100 | ICONCH2 |
+| 22h | 4 | 7 | 186° S | 0.1 | 100 | AROMEHD | 7 | 11 | 260° O | 0.1 | 100 | ICONCH2 |
+| 23h | 6 | 8 | 191° S | 0.9 | 100 | AROMEHD | 9 | 14 | 288° ONO | 0.0 | 100 | ICONCH2 |
 
 ## lun. 21/12/2026 — heure par heure
 
 | Heure | AROMEIFS moy. | AROMEIFS raf. | AROMEIFS dir. | AROMEIFS pluie | AROMEIFS nuages | AROMEIFS modèle | ICONGFS moy. | ICONGFS raf. | ICONGFS dir. | ICONGFS pluie | ICONGFS nuages | ICONGFS modèle |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 00h | 9 | 15 | 302° ONO | 0.5 | 100 | ARPEGE | 3 | 6 | 300° ONO | 0.0 | 55 | ICONCH2 |
-| 01h | 10 | 18 | 307° NO | 1.1 | 100 | ARPEGE | 3 | 6 | 274° O | 0.0 | 81 | ICONCH2 |
-| 02h | 12 | 21 | 307° NO | 0.8 | 100 | ARPEGE | 3 | 4 | 303° ONO | 0.0 | 91 | ICONCH2 |
-| 03h | 13 | 23 | 308° NO | 0.1 | 87 | ARPEGE | 2 | 4 | 235° SO | 0.0 | 86 | ICONCH2 |
-| 04h | 12 | 24 | 316° NO | 0.0 | 93 | ARPEGE | 2 | 3 | 193° SSO | 0.0 | 100 | ICONCH2 |
-| 05h | 9 | 22 | 322° NO | 0.0 | 79 | ARPEGE | 4 | 6 | 156° SSE | 0.0 | 100 | ICONCH2 |
-| 06h | 8 | 18 | 325° NO | 0.0 | 35 | ARPEGE | 2 | 6 | 113° ESE | 0.0 | 100 | ICONCH2 |
-| 07h | 7 | 16 | 328° NNO | 0.0 | 9 | ARPEGE | 2 | 4 | 60° ENE | 0.0 | 100 | ICONCH2 |
-| 08h | 4 | 12 | 336° NNO | 0.0 | 94 | ARPEGE | 2 | 4 | 103° ESE | 0.0 | 100 | ICONCH2 |
-| 09h | 2 | 7 | 324° NO | 0.3 | 100 | ARPEGE | 3 | 4 | 172° S | 0.0 | 100 | ICONCH2 |
-| 10h | 4 | 8 | 295° ONO | 0.6 | 89 | ARPEGE | 3 | 5 | 191° S | 0.0 | 100 | ICONCH2 |
-| 11h | 6 | 11 | 279° O | 0.0 | 63 | ARPEGE | 3 | 6 | 201° SSO | 0.1 | 100 | ICONCH2 |
-| 12h | 6 | 12 | 275° O | 0.0 | 77 | ARPEGE | 7 | 12 | 298° ONO | 0.0 | 100 | ICONCH2 |
-| 13h | 6 | 13 | 286° ONO | 0.0 | 72 | ARPEGE | 8 | 13 | 289° ONO | 0.0 | 100 | ICONCH2 |
-| 14h | 5 | 13 | 292° ONO | 0.0 | 96 | ARPEGE | 5 | 13 | 300° ONO | 0.0 | 95 | ICONCH2 |
-| 15h | 2 | 12 | 283° ONO | 0.0 | 81 | ARPEGE | 2 | 9 | 321° NO | 0.0 | 100 | ICONCH2 |
-| 16h | 1 | 6 | 191° S | 0.0 | 89 | ARPEGE | 1 | 3 | 143° SE | 0.0 | 87 | ICONCH2 |
-| 17h | 3 | 4 | 149° SSE | 0.0 | 90 | ARPEGE | 4 | 7 | 155° SSE | 0.0 | 65 | ICONCH2 |
-| 18h | 4 | 4 | 150° SSE | 0.0 | 88 | ARPEGE | 3 | 6 | 148° SSE | 0.0 | 38 | ICONCH2 |
-| 19h | 4 | 4 | 163° SSE | 0.0 | 100 | ARPEGE | 3 | 5 | 196° SSO | 0.0 | 99 | ICONCH2 |
-| 20h | 7 | 11 | 173° S | 0.0 | 100 | ARPEGE | 4 | 6 | 201° SSO | 0.0 | 100 | ICONCH2 |
-| 21h | 8 | 11 | 195° SSO | 0.0 | 100 | ARPEGE | 4 | 7 | 182° S | 0.0 | 100 | ICONCH2 |
-| 22h | 8 | 12 | 197° SSO | 0.1 | 100 | ARPEGE | 5 | 7 | 201° SSO | 0.2 | 99 | ICONCH2 |
-| 23h | 8 | 12 | 192° SSO | 0.1 | 100 | ARPEGE | 6 | 10 | 203° SSO | 0.2 | 97 | ICONCH2 |
+| 00h | 6 | 8 | 205° SSO | 0.9 | 100 | AROMEHD | 11 | 16 | 287° ONO | 0.0 | 100 | ICONCH2 |
+| 01h | 8 | 13 | 312° NO | 0.1 | 100 | AROMEHD | 8 | 17 | 294° ONO | 0.0 | 100 | ICONCH2 |
+| 02h | 10 | 17 | 300° ONO | 0.1 | 100 | AROMEHD | 6 | 12 | 287° ONO | 0.2 | 100 | ICONCH2 |
+| 03h | 13 | 22 | 297° ONO | 0.0 | 100 | AROMEHD | 6 | 11 | 287° ONO | 0.3 | 100 | ICONCH2 |
+| 04h | 12 | 22 | 297° ONO | 0.0 | 100 | AROMEHD | 8 | 12 | 301° ONO | 0.1 | 100 | ICONCH2 |
+| 05h | 11 | 20 | 299° ONO | 0.0 | 100 | AROMEHD | 9 | 14 | 312° NO | 0.1 | 97 | ICONCH2 |
+| 06h | 10 | 18 | 306° NO | 0.0 | 100 | AROMEHD | 9 | 15 | 308° NO | 0.3 | 97 | ICONCH2 |
+| 07h | 8 | 16 | 298° ONO | 0.0 | 100 | AROMEHD | 10 | 15 | 309° NO | 0.0 | 100 | ICONCH2 |
+| 08h | 7 | 15 | 303° ONO | 0.0 | 13 | ARPEGE | 10 | 14 | 310° NO | 0.0 | 98 | ICONCH2 |
+| 09h | 5 | 12 | 306° NO | 0.0 | 32 | ARPEGE | 8 | 15 | 314° NO | 0.0 | 95 | ICONCH2 |
+| 10h | 6 | 10 | 284° ONO | 0.0 | 47 | ARPEGE | 8 | 14 | 324° NO | 0.0 | 100 | ICONCH2 |
+| 11h | 5 | 10 | 297° ONO | 0.0 | 13 | ARPEGE | 9 | 14 | 314° NO | 0.0 | 98 | ICONCH2 |
+| 12h | 6 | 11 | 307° NO | 0.0 | 43 | ARPEGE | 10 | 16 | 309° NO | 0.2 | 98 | ICONCH2 |
+| 13h | 3 | 11 | 301° ONO | 0.1 | 100 | ARPEGE | 10 | 17 | 313° NO | 0.1 | 100 | ICONCH2 |
+| 14h | 4 | 7 | 236° SO | 0.3 | 100 | ARPEGE | 11 | 18 | 315° NO | 0.1 | 99 | ICONCH2 |
+| 15h | 4 | 7 | 195° SSO | 0.3 | 86 | ARPEGE | 8 | 16 | 323° NO | 0.2 | 85 | ICONCH2 |
+| 16h | 3 | 6 | 189° S | 0.1 | 75 | ARPEGE | 3 | 12 | 300° ONO | 0.0 | 100 | ICONCH2 |
+| 17h | 3 | 5 | 217° SO | 0.0 | 69 | ARPEGE | 3 | 5 | 310° NO | 0.0 | 100 | ICONCH2 |
+| 18h | 3 | 5 | 187° S | 0.0 | 59 | ARPEGE | 1 | 4 | 270° O | 0.0 | 95 | ICONCH2 |
+| 19h | 5 | 5 | 159° SSE | 0.0 | 100 | ARPEGE | 2 | 2 | 173° S | 0.0 | 100 | ICONCH2 |
+| 20h | 5 | 7 | 189° S | 0.0 | 99 | ARPEGE | 2 | 5 | 194° SSO | 0.0 | 100 | ICONCH2 |
+| 21h | 6 | 9 | 198° SSO | 0.1 | 100 | ARPEGE | 3 | 4 | 192° SSO | 0.0 | 100 | ICONCH2 |
+| 22h | 6 | 9 | 201° SSO | 0.1 | 100 | ARPEGE | 4 | 7 | 201° SSO | 0.0 | 100 | ICONCH2 |
+| 23h | 8 | 11 | 193° SSO | 0.2 | 99 | ARPEGE | 5 | 8 | 193° SSO | 0.0 | 100 | ICONCH2 |
 
 ## mar. 22/12/2026 — heure par heure
 
 | Heure | AROMEIFS moy. | AROMEIFS raf. | AROMEIFS dir. | AROMEIFS pluie | AROMEIFS nuages | AROMEIFS modèle | ICONGFS moy. | ICONGFS raf. | ICONGFS dir. | ICONGFS pluie | ICONGFS nuages | ICONGFS modèle |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 00h | 10 | 15 | 187° S | 0.2 | 97 | ARPEGE | 6 | 10 | 202° SSO | 0.4 | 100 | ICONCH2 |
-| 01h | 11 | 17 | 189° S | 0.9 | 100 | ARPEGE | 6 | 10 | 204° SSO | 0.4 | 100 | ICONCH2 |
-| 02h | 11 | 18 | 188° S | 1.3 | 99 | ARPEGE | 6 | 9 | 207° SSO | 0.4 | 100 | ICONCH2 |
-| 03h | 14 | 20 | 191° S | 0.5 | 100 | ARPEGE | 6 | 9 | 194° SSO | 2.1 | 100 | ICONCH2 |
-| 04h | 14 | 22 | 187° S | 1.4 | 100 | ARPEGE | 6 | 10 | 201° SSO | 2.8 | 100 | ICONCH2 |
-| 05h | 14 | 23 | 194° SSO | 3.2 | 100 | ARPEGE | 8 | 14 | 201° SSO | 0.9 | 100 | ICONCH2 |
-| 06h | 11 | 23 | 198° SSO | 4.6 | 100 | ARPEGE | 8 | 13 | 201° SSO | 0.3 | 100 | ICONCH2 |
-| 07h | 9 | 16 | 188° S | 3.0 | 100 | ARPEGE | 6 | 12 | 306° NO | 0.4 | 100 | ICONCH2 |
-| 08h | 10 | 12 | 295° ONO | 0.9 | 100 | ARPEGE | 8 | 12 | 316° NO | 0.2 | 100 | ICONCH2 |
-| 09h | 11 | 20 | 293° ONO | 0.3 | 100 | ARPEGE | 8 | 14 | 312° NO | 0.0 | 100 | ICONCH2 |
-| 10h | 12 | 21 | 294° ONO | 0.0 | 100 | ARPEGE | 10 | 16 | 317° NO | 0.0 | 97 | ICONCH2 |
-| 11h | 11 | 21 | 297° ONO | 0.0 | 100 | ARPEGE | 12 | 18 | 324° NO | 0.0 | 100 | ICONCH2 |
-| 12h | 11 | 21 | 296° ONO | 0.0 | 100 | ARPEGE | 12 | 21 | 328° NNO | 0.0 | 100 | ICONCH2 |
-| 13h | 12 | 23 | 300° ONO | 0.0 | 100 | ARPEGE | 14 | 22 | 327° NNO | 0.0 | 100 | ICONCH2 |
-| 14h | 14 | 27 | 309° NO | 0.0 | 100 | ARPEGE | 13 | 22 | 327° NNO | 0.0 | 98 | ICONCH2 |
-| 15h | 16 | 29 | 321° NO | 0.0 | 100 | ARPEGE | 13 | 22 | 324° NO | 0.0 | 99 | ICONCH2 |
-| 16h | 16 | 29 | 326° NO | 0.0 | 99 | ARPEGE | 12 | 21 | 322° NO | 0.0 | 94 | ICONCH2 |
-| 17h | 14 | 27 | 329° NNO | 0.0 | 100 | ARPEGE | 8 | 19 | 323° NO | 0.0 | 85 | ICONCH2 |
-| 18h | 12 | 23 | 330° NNO | 0.0 | 97 | ARPEGE | 8 | 13 | 324° NO | 0.0 | 47 | ICONCH2 |
-| 19h | 12 | 19 | 327° NNO | 0.0 | 85 | ARPEGE | 8 | 13 | 329° NNO | 0.0 | 75 | ICONCH2 |
-| 20h | 10 | 20 | 325° NO | 0.0 | 64 | IFS | 7 | 12 | 333° NNO | 0.0 | 47 | ICONCH2 |
-| 21h | 8 | 20 | 325° NO | 0.0 | 28 | IFS | 6 | 10 | 343° NNO | 0.0 | 60 | ICONCH2 |
-| 22h | 7 | 19 | 325° NO | 0.0 | 3 | IFS | 6 | 10 | 342° NNO | 0.0 | 78 | ICONCH2 |
-| 23h | 6 | 17 | 321° NO | 0.0 | 0 | IFS | 7 | 11 | 330° NNO | 0.0 | 76 | ICONCH2 |
+| 00h | 9 | 13 | 198° SSO | 0.5 | 100 | ARPEGE | 6 | 8 | 192° SSO | 0.0 | 100 | ICONCH2 |
+| 01h | 9 | 13 | 190° S | 1.3 | 100 | ARPEGE | 6 | 9 | 200° SSO | 0.1 | 98 | ICONCH2 |
+| 02h | 13 | 20 | 185° S | 2.1 | 100 | ARPEGE | 6 | 9 | 198° SSO | 0.3 | 100 | ICONCH2 |
+| 03h | 14 | 22 | 186° S | 1.4 | 100 | ARPEGE | 6 | 10 | 196° SSO | 0.7 | 100 | ICONCH2 |
+| 04h | 14 | 22 | 190° S | 0.1 | 100 | ARPEGE | 7 | 11 | 196° SSO | 1.2 | 100 | ICONCH2 |
+| 05h | 12 | 22 | 192° SSO | 0.2 | 100 | ARPEGE | 8 | 13 | 195° SSO | 2.8 | 100 | ICONCH2 |
+| 06h | 9 | 18 | 186° S | 0.1 | 100 | ARPEGE | 7 | 13 | 204° SSO | 2.6 | 100 | ICONCH2 |
+| 07h | 5 | 12 | 182° S | 0.1 | 100 | ARPEGE | 8 | 12 | 197° SSO | 1.2 | 100 | ICONCH2 |
+| 08h | 8 | 14 | 293° ONO | 0.1 | 100 | ARPEGE | 5 | 13 | 194° SSO | 0.2 | 100 | ICONCH2 |
+| 09h | 11 | 19 | 312° NO | 0.3 | 100 | ARPEGE | 10 | 16 | 300° ONO | 0.1 | 100 | ICONCH2 |
+| 10h | 12 | 21 | 316° NO | 0.0 | 99 | ARPEGE | 10 | 16 | 306° NO | 0.3 | 100 | ICONCH2 |
+| 11h | 14 | 23 | 319° NO | 0.0 | 98 | ARPEGE | 12 | 19 | 313° NO | 0.4 | 100 | ICONCH2 |
+| 12h | 15 | 25 | 320° NO | 0.0 | 97 | ARPEGE | 14 | 24 | 314° NO | 0.0 | 100 | ICONCH2 |
+| 13h | 14 | 25 | 324° NO | 0.0 | 100 | ARPEGE | 15 | 24 | 319° NO | 0.0 | 95 | ICONCH2 |
+| 14h | 14 | 24 | 325° NO | 0.0 | 100 | ARPEGE | 14 | 25 | 323° NO | 0.0 | 100 | ICONCH2 |
+| 15h | 13 | 22 | 328° NNO | 0.0 | 100 | ARPEGE | 14 | 23 | 322° NO | 0.0 | 100 | ICONCH2 |
+| 16h | 12 | 22 | 330° NNO | 0.0 | 99 | ARPEGE | 14 | 22 | 324° NO | 0.0 | 100 | ICONCH2 |
+| 17h | 12 | 20 | 332° NNO | 0.0 | 87 | ARPEGE | 13 | 21 | 327° NNO | 0.0 | 99 | ICONCH2 |
+| 18h | 11 | 18 | 329° NNO | 0.0 | 67 | ARPEGE | 11 | 19 | 329° NNO | 0.0 | 90 | ICONCH2 |
+| 19h | 12 | 18 | 324° NO | 0.0 | 41 | ARPEGE | 10 | 17 | 329° NNO | 0.0 | 94 | ICONCH2 |
+| 20h | 12 | 19 | 323° NO | 0.0 | 38 | ARPEGE | 8 | 16 | 333° NNO | 0.0 | 86 | ICONCH2 |
+| 21h | 12 | 19 | 321° NO | 0.0 | 56 | ARPEGE | 8 | 13 | 334° NNO | 0.0 | 92 | ICONCH2 |
+| 22h | 11 | 18 | 320° NO | 0.0 | 54 | ARPEGE | 8 | 12 | 339° NNO | 0.0 | 93 | ICONCH2 |
+| 23h | 11 | 16 | 320° NO | 0.0 | 39 | ARPEGE | 7 | 12 | 338° NNO | 0.0 | 89 | ICONCH2 |
 
 ## mer. 23/12/2026 — heure par heure
 
 | Heure | AROMEIFS moy. | AROMEIFS raf. | AROMEIFS dir. | AROMEIFS pluie | AROMEIFS nuages | AROMEIFS modèle | ICONGFS moy. | ICONGFS raf. | ICONGFS dir. | ICONGFS pluie | ICONGFS nuages | ICONGFS modèle |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 00h | 6 | 15 | 314° NO | 0.0 | 7 | IFS | 8 | 12 | 325° NO | 0.0 | 100 | ICONCH2 |
-| 01h | 5 | 12 | 307° NO | 0.0 | 18 | IFS | 7 | 12 | 332° NNO | 0.0 | 41 | ICONCH2 |
-| 02h | 5 | 11 | 304° NO | 0.0 | 32 | IFS | 6 | 11 | 333° NNO | 0.0 | 80 | ICONCH2 |
-| 03h | 4 | 10 | 303° ONO | 0.0 | 50 | IFS | 5 | 9 | 344° NNO | 0.0 | 74 | ICONCH2 |
-| 04h | 4 | 9 | 303° ONO | 0.0 | 66 | IFS | 4 | 7 | 25° NNE | 0.0 | 92 | ICONCH2 |
-| 05h | 4 | 8 | 304° NO | 0.0 | 77 | IFS | 4 | 6 | 45° NE | 0.0 | 100 | ICONCH2 |
-| 06h | 3 | 7 | 304° NO | 0.0 | 85 | IFS | 4 | 6 | 61° ENE | 0.0 | 100 | ICONCH2 |
-| 07h | 3 | 7 | 307° NO | 0.0 | 91 | IFS | 3 | 6 | 58° ENE | 0.0 | 100 | ICONCH2 |
-| 08h | 3 | 7 | 310° NO | 0.0 | 98 | IFS | 8 | 18 | 326° NO | 0.0 | 61 | ICON13KM |
-| 09h | 3 | 7 | 313° NO | 0.0 | 100 | IFS | 7 | 18 | 326° NO | 0.0 | 63 | ICON13KM |
-| 10h | 4 | 7 | 316° NO | 0.0 | 100 | IFS | 7 | 18 | 328° NNO | 0.0 | 64 | ICON13KM |
-| 11h | 4 | 8 | 323° NO | 0.0 | 79 | IFS | 8 | 19 | 335° NNO | 0.0 | 74 | ICON13KM |
-| 12h | 4 | 9 | 331° NNO | 0.0 | 49 | IFS | 9 | 19 | 342° NNO | 0.0 | 85 | ICON13KM |
-| 13h | 5 | 10 | 335° NNO | 0.0 | 30 | IFS | 10 | 19 | 347° NNO | 0.0 | 95 | ICON13KM |
-| 14h | 5 | 11 | 335° NNO | 0.0 | 34 | IFS | 10 | 18 | 351° N | 0.0 | 91 | ICON13KM |
-| 15h | 5 | 12 | 334° NNO | 0.0 | 48 | IFS | 10 | 18 | 354° N | 0.0 | 86 | ICON13KM |
-| 16h | 5 | 12 | 334° NNO | 0.0 | 54 | IFS | 9 | 18 | 358° N | 0.0 | 82 | ICON13KM |
-| 17h | 4 | 11 | 335° NNO | 0.0 | 40 | IFS | 8 | 14 | 359° N | 0.0 | 83 | ICON13KM |
-| 18h | 2 | 10 | 340° NNO | 0.0 | 17 | IFS | 6 | 14 | 357° N | 0.0 | 84 | ICON13KM |
-| 19h | 1 | 9 | 345° NNO | 0.0 | 1 | IFS | 5 | 14 | 354° N | 0.0 | 85 | ICON13KM |
-| 20h | 1 | 7 | 315° NO | 0.0 | 0 | IFS | 5 | 15 | 350° N | 0.0 | 80 | ICON13KM |
-| 21h | 1 | 5 | 288° ONO | 0.0 | 1 | IFS | 6 | 15 | 343° NNO | 0.0 | 74 | ICON13KM |
-| 22h | 2 | 3 | 277° O | 0.0 | 12 | IFS | 7 | 15 | 342° NNO | 0.0 | 69 | ICON13KM |
-| 23h | 2 | 3 | 270° O | 0.0 | 38 | IFS | 7 | 17 | 341° NNO | 0.0 | 71 | ICON13KM |
+| 00h | 9 | 16 | 323° NO | 0.0 | 10 | ARPEGE | 7 | 11 | 335° NNO | 0.0 | 99 | ICONCH2 |
+| 01h | 9 | 15 | 324° NO | 0.0 | 10 | ARPEGE | 8 | 12 | 333° NNO | 0.0 | 100 | ICONCH2 |
+| 02h | 8 | 14 | 338° NNO | 0.0 | 33 | ARPEGE | 8 | 12 | 328° NNO | 0.0 | 85 | ICONCH2 |
+| 03h | 8 | 12 | 342° NNO | 0.0 | 95 | ARPEGE | 8 | 12 | 329° NNO | 0.0 | 95 | ICONCH2 |
+| 04h | 9 | 13 | 342° NNO | 0.0 | 100 | ARPEGE | 8 | 12 | 332° NNO | 0.0 | 82 | ICONCH2 |
+| 05h | 8 | 13 | 339° NNO | 0.0 | 100 | ARPEGE | 7 | 12 | 331° NNO | 0.0 | 100 | ICONCH2 |
+| 06h | 7 | 13 | 342° NNO | 0.0 | 100 | ARPEGE | 7 | 11 | 335° NNO | 0.0 | 100 | ICONCH2 |
+| 07h | 6 | 10 | 326° NO | 0.0 | 100 | ARPEGE | 7 | 11 | 338° NNO | 0.0 | 100 | ICONCH2 |
+| 08h | 2 | 8 | 326° NO | 0.0 | 100 | ARPEGE | 6 | 11 | 339° NNO | 0.0 | 92 | ICONCH2 |
+| 09h | 2 | 3 | 284° ONO | 0.0 | 100 | ARPEGE | 6 | 10 | 339° NNO | 0.0 | 97 | ICONCH2 |
+| 10h | 1 | 4 | 286° ONO | 0.0 | 100 | ARPEGE | 6 | 10 | 339° NNO | 0.0 | 96 | ICONCH2 |
+| 11h | 0 | 1 | 243° OSO | 0.0 | 99 | ARPEGE | 8 | 12 | 340° NNO | 0.0 | 62 | ICONCH2 |
+| 12h | 2 | 4 | 146° SE | 0.0 | 91 | ARPEGE | 8 | 13 | 342° NNO | 0.0 | 36 | ICONCH2 |
+| 13h | 3 | 6 | 138° SE | 0.0 | 91 | ARPEGE | 8 | 13 | 338° NNO | 0.0 | 47 | ICONCH2 |
+| 14h | 7 | 16 | 337° NNO | 0.0 | 63 | IFS | 8 | 13 | 343° NNO | 0.0 | 71 | ICONCH2 |
+| 15h | 6 | 16 | 346° NNO | 0.0 | 50 | IFS | 7 | 12 | 349° N | 0.0 | 74 | ICONCH2 |
+| 16h | 5 | 15 | 353° N | 0.0 | 41 | IFS | 6 | 11 | 343° NNO | 0.0 | 74 | ICONCH2 |
+| 17h | 4 | 13 | 355° N | 0.0 | 36 | IFS | 5 | 9 | 332° NNO | 0.0 | 88 | ICONCH2 |
+| 18h | 2 | 11 | 345° NNO | 0.0 | 34 | IFS | 4 | 8 | 336° NNO | 0.0 | 91 | ICONCH2 |
+| 19h | 1 | 9 | 319° NO | 0.0 | 39 | IFS | 4 | 7 | 341° NNO | 0.0 | 83 | ICONCH2 |
+| 20h | 1 | 6 | 304° NO | 0.0 | 58 | IFS | 3 | 6 | 23° NNE | 0.0 | 67 | ICONCH2 |
+| 21h | 1 | 4 | 319° NO | 0.0 | 84 | IFS | 3 | 5 | 25° NNE | 0.0 | 0 | ICONCH2 |
+| 22h | 1 | 3 | 326° NO | 0.0 | 100 | IFS | 3 | 5 | 32° NNE | 0.0 | 1 | ICONCH2 |
+| 23h | 1 | 2 | 318° NO | 0.0 | 95 | IFS | 3 | 5 | 45° NE | 0.0 | 15 | ICONCH2 |
 
 ## jeu. 24/12/2026 — heure par heure
 
 | Heure | AROMEIFS moy. | AROMEIFS raf. | AROMEIFS dir. | AROMEIFS pluie | AROMEIFS nuages | AROMEIFS modèle | ICONGFS moy. | ICONGFS raf. | ICONGFS dir. | ICONGFS pluie | ICONGFS nuages | ICONGFS modèle |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 00h | 1 | 3 | 262° O | 0.0 | 71 | IFS | 7 | 17 | 339° NNO | 0.0 | 73 | ICON13KM |
-| 01h | 1 | 3 | 250° OSO | 0.0 | 96 | IFS | 7 | 17 | 339° NNO | 0.0 | 75 | ICON13KM |
-| 02h | 1 | 3 | 218° SO | 0.0 | 100 | IFS | 7 | 14 | 338° NNO | 0.0 | 78 | ICON13KM |
-| 03h | 2 | 3 | 188° S | 0.0 | 100 | IFS | 7 | 14 | 338° NNO | 0.0 | 81 | ICON13KM |
-| 04h | 2 | 3 | 174° S | 0.0 | 97 | IFS | 6 | 14 | 337° NNO | 0.0 | 84 | ICON13KM |
-| 05h | 2 | 3 | 164° SSE | 0.0 | 99 | IFS | 7 | 18 | 341° NNO | 0.0 | 80 | ICON13KM |
-| 06h | 1 | 4 | 152° SSE | 0.0 | 100 | IFS | 7 | 18 | 345° NNO | 0.0 | 76 | ICON13KM |
-| 07h | 1 | 4 | 146° SE | 0.0 | 100 | IFS | 7 | 18 | 347° NNO | 0.0 | 72 | ICON13KM |
-| 08h | 2 | 5 | 158° SSE | 0.0 | 94 | IFS | 7 | 18 | 346° NNO | 0.0 | 69 | ICON13KM |
-| 09h | 2 | 5 | 171° S | 0.0 | 85 | IFS | 7 | 18 | 343° NNO | 0.0 | 66 | ICON13KM |
-| 10h | 3 | 6 | 176° S | 0.0 | 77 | IFS | 7 | 18 | 342° NNO | 0.0 | 63 | ICON13KM |
-| 11h | 2 | 5 | 159° SSE | 0.0 | 80 | IFS | 8 | 20 | 344° NNO | 0.0 | 64 | ICON13KM |
-| 12h | 2 | 5 | 163° SSE | 0.0 | 73 | IFS | 10 | 20 | 346° NNO | 0.0 | 64 | ICON13KM |
-| 13h | 2 | 6 | 165° SSE | 0.0 | 66 | IFS | 11 | 20 | 346° NNO | 0.0 | 65 | ICON13KM |
-| 14h | 2 | 6 | 167° SSE | 0.0 | 57 | IFS | 11 | 20 | 345° NNO | 0.0 | 60 | ICON13KM |
-| 15h | 2 | 6 | 168° SSE | 0.0 | 46 | IFS | 11 | 20 | 341° NNO | 0.0 | 55 | ICON13KM |
-| 16h | 2 | 6 | 169° S | 0.0 | 34 | IFS | 10 | 20 | 341° NNO | 0.0 | 50 | ICON13KM |
-| 17h | 1 | 6 | 171° S | 0.0 | 23 | IFS | 10 | 22 | 344° NNO | 0.0 | 58 | ICON13KM |
-| 18h | 1 | 6 | 180° S | 0.0 | 17 | IFS | 9 | 22 | 351° N | 0.0 | 65 | ICON13KM |
-| 19h | 1 | 6 | 198° SSO | 0.0 | 16 | IFS | 8 | 22 | 355° N | 0.0 | 73 | ICON13KM |
-| 20h | 1 | 6 | 239° OSO | 0.0 | 23 | IFS | 8 | 21 | 350° N | 0.0 | 75 | ICON13KM |
-| 21h | 1 | 6 | 264° O | 0.0 | 37 | IFS | 8 | 21 | 343° NNO | 0.0 | 78 | ICON13KM |
-| 22h | 1 | 5 | 274° O | 0.0 | 55 | IFS | 8 | 21 | 337° NNO | 0.0 | 80 | ICON13KM |
-| 23h | 2 | 5 | 283° ONO | 0.0 | 73 | IFS | 8 | 21 | 335° NNO | 0.0 | 80 | ICON13KM |
+| 00h | 1 | 3 | 309° NO | 0.0 | 79 | IFS | 3 | 5 | 36° NE | 0.0 | 0 | ICONCH2 |
+| 01h | 1 | 3 | 299° ONO | 0.0 | 70 | IFS | 2 | 4 | 48° NE | 0.0 | 20 | ICONCH2 |
+| 02h | 1 | 3 | 287° ONO | 0.0 | 77 | IFS | 1 | 4 | 53° NE | 0.0 | 37 | ICONCH2 |
+| 03h | 1 | 3 | 270° O | 0.0 | 91 | IFS | 1 | 1 | 90° E | 0.0 | 33 | ICONCH2 |
+| 04h | 1 | 3 | 239° OSO | 0.0 | 99 | IFS | 0 | 1 | 135° SE | 0.0 | 61 | ICONCH2 |
+| 05h | 1 | 3 | 211° SSO | 0.0 | 93 | IFS | 1 | 1 | 194° SSO | 0.0 | 72 | ICONCH2 |
+| 06h | 1 | 2 | 189° S | 0.0 | 80 | IFS | 2 | 2 | 203° SSO | 0.0 | 94 | ICONCH2 |
+| 07h | 1 | 2 | 180° S | 0.0 | 73 | IFS | 2 | 3 | 220° SO | 0.0 | 72 | ICONCH2 |
+| 08h | 1 | 2 | 174° S | 0.0 | 78 | IFS | 7 | 18 | 342° NNO | 0.0 | 61 | ICON13KM |
+| 09h | 1 | 2 | 174° S | 0.0 | 88 | IFS | 7 | 18 | 343° NNO | 0.0 | 68 | ICON13KM |
+| 10h | 1 | 3 | 175° S | 0.0 | 93 | IFS | 6 | 18 | 344° NNO | 0.0 | 74 | ICON13KM |
+| 11h | 1 | 3 | 180° S | 0.0 | 84 | IFS | 6 | 13 | 347° NNO | 0.0 | 73 | ICON13KM |
+| 12h | 1 | 4 | 194° SSO | 0.0 | 69 | IFS | 6 | 13 | 352° N | 0.0 | 72 | ICON13KM |
+| 13h | 1 | 4 | 207° SSO | 0.0 | 61 | IFS | 6 | 13 | 354° N | 0.0 | 71 | ICON13KM |
+| 14h | 0 | 4 | 194° SSO | 0.0 | 68 | IFS | 5 | 11 | 352° N | 0.0 | 72 | ICON13KM |
+| 15h | 0 | 4 | 146° SE | 0.0 | 80 | IFS | 5 | 11 | 347° NNO | 0.0 | 74 | ICON13KM |
+| 16h | 0 | 4 | 124° SE | 0.0 | 86 | IFS | 5 | 11 | 344° NNO | 0.0 | 75 | ICON13KM |
+| 17h | 0 | 3 | 207° SSO | 0.0 | 74 | IFS | 4 | 10 | 342° NNO | 0.0 | 80 | ICON13KM |
+| 18h | 1 | 3 | 254° OSO | 0.0 | 54 | IFS | 4 | 10 | 341° NNO | 0.0 | 84 | ICON13KM |
+| 19h | 1 | 2 | 256° OSO | 0.0 | 45 | IFS | 3 | 10 | 340° NNO | 0.0 | 89 | ICON13KM |
+| 20h | 2 | 3 | 245° OSO | 0.0 | 57 | IFS | 3 | 7 | 337° NNO | 0.0 | 89 | ICON13KM |
+| 21h | 2 | 4 | 234° SO | 0.0 | 79 | IFS | 3 | 7 | 332° NNO | 0.0 | 88 | ICON13KM |
+| 22h | 2 | 4 | 228° SO | 0.0 | 96 | IFS | 3 | 7 | 332° NNO | 0.0 | 88 | ICON13KM |
+| 23h | 1 | 4 | 243° OSO | 0.0 | 82 | IFS | 3 | 4 | 339° NNO | 0.0 | 90 | ICON13KM |
 
 ## ven. 25/12/2026 — heure par heure
 
 | Heure | AROMEIFS moy. | AROMEIFS raf. | AROMEIFS dir. | AROMEIFS pluie | AROMEIFS nuages | AROMEIFS modèle | ICONGFS moy. | ICONGFS raf. | ICONGFS dir. | ICONGFS pluie | ICONGFS nuages | ICONGFS modèle |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 00h | 2 | 5 | 287° ONO | 0.0 | 89 | IFS | 7 | 21 | 336° NNO | 0.0 | 81 | ICON13KM |
-| 01h | 2 | 5 | 290° ONO | 0.0 | 100 | IFS | 7 | 21 | 336° NNO | 0.0 | 81 | ICON13KM |
-| 02h | 2 | 5 | 292° ONO | 0.0 | 100 | IFS | 6 | 18 | 334° NNO | 0.0 | 81 | ICON13KM |
-| 03h | 2 | 5 | 295° ONO | 0.0 | 100 | IFS | 5 | 18 | 333° NNO | 0.0 | 82 | ICON13KM |
-| 04h | 2 | 6 | 300° ONO | 0.0 | 100 | IFS | 4 | 18 | 336° NNO | 0.0 | 82 | ICON13KM |
-| 05h | 2 | 6 | 305° NO | 0.0 | 100 | IFS | 4 | 14 | 342° NNO | 0.0 | 86 | ICON13KM |
-| 06h | 2 | 7 | 313° NO | 0.0 | 100 | IFS | 5 | 14 | 347° NNO | 0.0 | 90 | ICON13KM |
-| 07h | 2 | 8 | 322° NO | 0.0 | 100 | IFS | 6 | 14 | 350° N | 0.0 | 94 | ICON13KM |
-| 08h | 3 | 9 | 330° NNO | 0.0 | 95 | IFS | 5 | 15 | 350° N | 0.0 | 92 | ICON13KM |
-| 09h | 4 | 10 | 336° NNO | 0.0 | 89 | IFS | 5 | 15 | 344° NNO | 0.0 | 89 | ICON13KM |
-| 10h | 6 | 12 | 340° NNO | 0.0 | 81 | IFS | 4 | 15 | 342° NNO | 0.0 | 87 | ICON13KM |
-| 11h | 7 | 14 | 342° NNO | 0.0 | 73 | IFS | 5 | 14 | 345° NNO | 0.0 | 82 | ICON13KM |
-| 12h | 8 | 15 | 343° NNO | 0.0 | 67 | IFS | 5 | 14 | 351° N | 0.0 | 76 | ICON13KM |
-| 13h | 8 | 16 | 342° NNO | 0.0 | 63 | IFS | 5 | 14 | 353° N | 0.0 | 71 | ICON13KM |
-| 14h | 8 | 16 | 341° NNO | 0.0 | 63 | IFS | 4 | 13 | 355° N | 0.0 | 47 | ICON13KM |
-| 15h | 7 | 16 | 339° NNO | 0.0 | 66 | IFS | 4 | 13 | 355° N | 0.0 | 24 | ICON13KM |
-| 16h | 6 | 16 | 334° NNO | 0.0 | 70 | IFS | 4 | 13 | 354° N | 0.0 | 0 | ICON13KM |
-| 17h | 5 | 16 | 329° NNO | 0.0 | 74 | IFS | 3 | 12 | 353° N | 0.0 | 23 | ICON13KM |
-| 18h | 4 | 15 | 321° NO | 0.0 | 77 | IFS | 3 | 12 | 349° N | 0.0 | 47 | ICON13KM |
-| 19h | 4 | 15 | 316° NO | 0.0 | 77 | IFS | 3 | 12 | 343° NNO | 0.0 | 70 | ICON13KM |
-| 20h | 4 | 15 | 315° NO | 0.0 | 74 | IFS | 2 | 11 | 329° NNO | 0.0 | 67 | ICON13KM |
-| 21h | 4 | 14 | 316° NO | 0.0 | 68 | IFS | 2 | 11 | 304° NO | 0.0 | 65 | ICON13KM |
-| 22h | 4 | 13 | 320° NO | 0.0 | 61 | IFS | 2 | 11 | 285° ONO | 0.0 | 62 | ICON13KM |
-| 23h | 5 | 13 | 322° NO | 0.0 | 54 | IFS | 2 | 7 | 280° O | 0.0 | 49 | ICON13KM |
+| 00h | 0 | 4 | 243° OSO | 0.0 | 91 | IFS | 2 | 4 | 355° N | 0.0 | 93 | ICON13KM |
+| 01h | 0 | 4 | 243° OSO | 0.0 | 98 | IFS | 2 | 4 | 13° NNE | 0.0 | 95 | ICON13KM |
+| 02h | 0 | 4 | 259° O | 0.0 | 100 | IFS | 2 | 4 | 18° NNE | 0.0 | 97 | ICON13KM |
+| 03h | 1 | 4 | 262° O | 0.0 | 100 | IFS | 2 | 4 | 11° N | 0.0 | 98 | ICON13KM |
+| 04h | 1 | 4 | 270° O | 0.0 | 100 | IFS | 2 | 4 | 11° N | 0.0 | 100 | ICON13KM |
+| 05h | 1 | 3 | 275° O | 0.0 | 100 | IFS | 2 | 5 | 17° NNE | 0.0 | 100 | ICON13KM |
+| 06h | 1 | 3 | 278° O | 0.0 | 100 | IFS | 2 | 5 | 27° NNE | 0.0 | 100 | ICON13KM |
+| 07h | 2 | 3 | 284° ONO | 0.0 | 99 | IFS | 2 | 5 | 34° NE | 0.0 | 100 | ICON13KM |
+| 08h | 2 | 4 | 289° ONO | 0.0 | 99 | IFS | 2 | 6 | 45° NE | 0.0 | 100 | ICON13KM |
+| 09h | 2 | 4 | 298° ONO | 0.0 | 99 | IFS | 2 | 6 | 54° NE | 0.0 | 100 | ICON13KM |
+| 10h | 2 | 4 | 307° NO | 0.0 | 99 | IFS | 1 | 6 | 82° E | 0.0 | 100 | ICON13KM |
+| 11h | 2 | 5 | 313° NO | 0.0 | 98 | IFS | 2 | 8 | 130° SE | 0.0 | 91 | ICON13KM |
+| 12h | 2 | 5 | 318° NO | 0.0 | 98 | IFS | 3 | 8 | 153° SSE | 0.0 | 83 | ICON13KM |
+| 13h | 3 | 6 | 321° NO | 0.0 | 98 | IFS | 4 | 8 | 161° SSE | 0.0 | 74 | ICON13KM |
+| 14h | 3 | 6 | 322° NO | 0.0 | 98 | IFS | 4 | 12 | 155° SSE | 0.0 | 78 | ICON13KM |
+| 15h | 3 | 7 | 323° NO | 0.0 | 98 | IFS | 4 | 12 | 148° SSE | 0.0 | 81 | ICON13KM |
+| 16h | 3 | 7 | 323° NO | 0.0 | 99 | IFS | 5 | 12 | 144° SE | 0.0 | 85 | ICON13KM |
+| 17h | 3 | 8 | 322° NO | 0.0 | 99 | IFS | 4 | 9 | 146° SE | 0.0 | 82 | ICON13KM |
+| 18h | 3 | 8 | 321° NO | 0.0 | 99 | IFS | 3 | 9 | 155° SSE | 0.0 | 79 | ICON13KM |
+| 19h | 3 | 8 | 320° NO | 0.0 | 99 | IFS | 3 | 9 | 164° SSE | 0.0 | 76 | ICON13KM |
+| 20h | 3 | 8 | 318° NO | 0.0 | 99 | IFS | 3 | 10 | 168° SSE | 0.0 | 63 | ICON13KM |
+| 21h | 3 | 8 | 314° NO | 0.0 | 98 | IFS | 3 | 10 | 172° S | 0.0 | 49 | ICON13KM |
+| 22h | 2 | 7 | 310° NO | 0.0 | 97 | IFS | 3 | 10 | 176° S | 0.0 | 36 | ICON13KM |
+| 23h | 2 | 7 | 300° ONO | 0.0 | 97 | IFS | 3 | 9 | 184° S | 0.0 | 24 | ICON13KM |
 
 ## sam. 26/12/2026 — heure par heure
 
 | Heure | AROMEIFS moy. | AROMEIFS raf. | AROMEIFS dir. | AROMEIFS pluie | AROMEIFS nuages | AROMEIFS modèle | ICONGFS moy. | ICONGFS raf. | ICONGFS dir. | ICONGFS pluie | ICONGFS nuages | ICONGFS modèle |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 00h | 5 | 12 | 324° NO | 0.0 | 48 | IFS | 2 | 7 | 288° ONO | 0.0 | 35 | ICON13KM |
-| 01h | 5 | 12 | 326° NO | 0.0 | 44 | IFS | 2 | 7 | 291° ONO | 0.0 | 22 | ICON13KM |
-| 02h | 5 | 11 | 326° NO | 0.0 | 42 | IFS | 3 | 4 | 328° NNO | 0.0 | 16 | GFS |
-| 03h | 5 | 10 | 326° NO | 0.0 | 41 | IFS | 3 | 4 | 339° NNO | 0.0 | 26 | GFS |
-| 04h | 5 | 10 | 325° NO | 0.0 | 42 | IFS | 3 | 3 | 347° NNO | 0.0 | 40 | GFS |
-| 05h | 5 | 10 | 324° NO | 0.0 | 43 | IFS | 3 | 3 | 351° N | 0.0 | 59 | GFS |
-| 06h | 4 | 9 | 324° NO | 0.0 | 46 | IFS | 3 | 4 | 351° N | 0.0 | 83 | GFS |
-| 07h | 4 | 9 | 324° NO | 0.0 | 49 | IFS | 3 | 4 | 351° N | 0.0 | 100 | GFS |
-| 08h | 4 | 9 | 327° NNO | 0.0 | 54 | IFS | 3 | 4 | 351° N | 0.0 | 100 | GFS |
-| 09h | 4 | 9 | 329° NNO | 0.0 | 61 | IFS | 2 | 3 | 356° N | 0.0 | 100 | GFS |
-| 10h | 4 | 9 | 333° NNO | 0.0 | 70 | IFS | 2 | 3 | 360° N | 0.0 | 100 | GFS |
-| 11h | 4 | 9 | 337° NNO | 0.0 | 78 | IFS | 2 | 2 | 9° N | 0.0 | 100 | GFS |
-| 12h | 4 | 9 | 339° NNO | 0.0 | 85 | IFS | 2 | 2 | 15° NNE | 0.0 | 100 | GFS |
-| 13h | 4 | 9 | 342° NNO | 0.0 | 91 | IFS | 2 | 2 | 24° NNE | 0.0 | 100 | GFS |
-| 14h | 3 | 9 | 345° NNO | 0.0 | 95 | IFS | 3 | 3 | 30° NNE | 0.0 | 100 | GFS |
-| 15h | 2 | 9 | 348° NNO | 0.0 | 97 | IFS | 3 | 3 | 34° NE | 0.0 | 100 | GFS |
-| 16h | 1 | 9 | 360° N | 0.0 | 98 | IFS | 3 | 4 | 28° NNE | 0.0 | 100 | GFS |
-| 17h | 0 | 9 | 63° ENE | 0.0 | 99 | IFS | 3 | 3 | 13° NNE | 0.0 | 100 | GFS |
-| 18h | 1 | 9 | 135° SE | 0.0 | 99 | IFS | 2 | 3 | 342° NNO | 0.0 | 100 | GFS |
-| 19h | 2 | 9 | 148° SSE | 0.0 | 100 | IFS | 3 | 2 | 324° NO | 0.0 | 96 | GFS |
-| 20h | 2 | 8 | 158° SSE | 0.2 | 100 | IFS | 3 | 2 | 318° NO | 0.0 | 82 | GFS |
-| 21h | 2 | 7 | 169° S | 0.2 | 100 | IFS | 2 | 2 | 319° NO | 0.0 | 63 | GFS |
-| 22h | 1 | 5 | 188° S | 0.2 | 100 | IFS | 2 | 2 | 319° NO | 0.0 | 46 | GFS |
-| 23h | 1 | 4 | 219° SO | 0.2 | 100 | IFS | 2 | 2 | 320° NO | 0.0 | 34 | GFS |
+| 00h | 2 | 6 | 291° ONO | 0.0 | 96 | IFS | 2 | 9 | 190° S | 0.0 | 12 | ICON13KM |
+| 01h | 2 | 6 | 281° O | 0.0 | 96 | IFS | 2 | 9 | 202° SSO | 0.0 | 0 | ICON13KM |
+| 02h | 2 | 5 | 274° O | 0.0 | 96 | IFS | 2 | 9 | 211° SSO | 0.0 | 0 | ICON13KM |
+| 03h | 2 | 5 | 266° O | 0.0 | 97 | IFS | 3 | 9 | 216° SO | 0.0 | 0 | ICON13KM |
+| 04h | 2 | 5 | 260° O | 0.0 | 98 | IFS | 3 | 9 | 219° SO | 0.0 | 0 | ICON13KM |
+| 05h | 2 | 4 | 257° OSO | 0.0 | 99 | IFS | 3 | 7 | 225° SO | 0.0 | 0 | ICON13KM |
+| 06h | 2 | 4 | 249° OSO | 0.0 | 99 | IFS | 2 | 7 | 231° SO | 0.0 | 0 | ICON13KM |
+| 07h | 2 | 4 | 243° OSO | 0.0 | 100 | IFS | 2 | 7 | 235° SO | 0.0 | 0 | ICON13KM |
+| 08h | 1 | 4 | 225° SO | 0.0 | 100 | IFS | 3 | 6 | 234° SO | 0.0 | 0 | ICON13KM |
+| 09h | 1 | 5 | 174° S | 0.0 | 100 | IFS | 3 | 6 | 231° SO | 0.0 | 0 | ICON13KM |
+| 10h | 1 | 6 | 138° SE | 0.0 | 100 | IFS | 3 | 6 | 225° SO | 0.0 | 0 | ICON13KM |
+| 11h | 2 | 6 | 123° ESE | 0.0 | 100 | IFS | 2 | 5 | 211° SSO | 0.0 | 1 | ICON13KM |
+| 12h | 3 | 7 | 117° ESE | 0.0 | 100 | IFS | 2 | 5 | 186° S | 0.0 | 2 | ICON13KM |
+| 13h | 3 | 7 | 115° ESE | 0.0 | 100 | IFS | 2 | 5 | 163° SSE | 0.0 | 3 | ICON13KM |
+| 14h | 3 | 7 | 116° ESE | 0.1 | 100 | IFS | 2 | 1 | 96° E | 0.0 | 79 | GFS |
+| 15h | 2 | 7 | 125° SE | 0.1 | 100 | IFS | 1 | 1 | 90° E | 0.0 | 53 | GFS |
+| 16h | 1 | 6 | 148° SSE | 0.1 | 100 | IFS | 1 | 1 | 90° E | 0.0 | 34 | GFS |
+| 17h | 1 | 6 | 204° SSO | 0.1 | 100 | IFS | 0 | 1 | 90° E | 0.0 | 29 | GFS |
+| 18h | 2 | 6 | 252° OSO | 0.1 | 100 | IFS | 0 | 1 | 270° O | 0.0 | 32 | GFS |
+| 19h | 2 | 7 | 270° O | 0.1 | 100 | IFS | 1 | 1 | 281° O | 0.0 | 32 | GFS |
+| 20h | 4 | 9 | 282° ONO | 0.1 | 99 | IFS | 1 | 1 | 292° ONO | 0.0 | 25 | GFS |
+| 21h | 5 | 11 | 292° ONO | 0.1 | 97 | IFS | 1 | 1 | 315° NO | 0.0 | 16 | GFS |
+| 22h | 7 | 14 | 297° ONO | 0.1 | 95 | IFS | 1 | 1 | 329° NNO | 0.0 | 12 | GFS |
+| 23h | 8 | 17 | 302° ONO | 0.1 | 93 | IFS | 1 | 1 | 323° NO | 0.0 | 16 | GFS |
 
 ## dim. 27/12/2026 — heure par heure
 
 | Heure | AROMEIFS moy. | AROMEIFS raf. | AROMEIFS dir. | AROMEIFS pluie | AROMEIFS nuages | AROMEIFS modèle | ICONGFS moy. | ICONGFS raf. | ICONGFS dir. | ICONGFS pluie | ICONGFS nuages | ICONGFS modèle |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 00h | 1 | 4 | 250° OSO | 0.2 | 100 | IFS | 1 | 2 | 321° NO | 0.0 | 23 | GFS |
-| 01h | 2 | 4 | 276° O | 0.2 | 100 | IFS | 1 | 2 | 329° NNO | 0.0 | 16 | GFS |
-| 02h | 3 | 5 | 296° ONO | 0.1 | 100 | IFS | 1 | 2 | 333° NNO | 0.0 | 11 | GFS |
-| 03h | 4 | 7 | 309° NO | 0.1 | 100 | IFS | 2 | 2 | 330° NNO | 0.0 | 8 | GFS |
-| 04h | 6 | 10 | 316° NO | 0.1 | 99 | IFS | 2 | 2 | 333° NNO | 0.0 | 11 | GFS |
-| 05h | 7 | 13 | 320° NO | 0.1 | 99 | IFS | 2 | 2 | 336° NNO | 0.0 | 26 | GFS |
-| 06h | 8 | 15 | 324° NO | 0.1 | 99 | IFS | 2 | 2 | 343° NNO | 0.0 | 47 | GFS |
-| 07h | 9 | 17 | 328° NNO | 0.1 | 99 | IFS | 2 | 2 | 349° N | 0.0 | 58 | GFS |
-| 08h | 10 | 18 | 332° NNO | 0.0 | 99 | IFS | 2 | 2 | 347° NNO | 0.0 | 49 | GFS |
-| 09h | 10 | 19 | 338° NNO | 0.0 | 99 | IFS | 2 | 2 | 346° NNO | 0.0 | 31 | GFS |
-| 10h | 10 | 19 | 344° NNO | 0.0 | 99 | IFS | 2 | 2 | 353° N | 0.0 | 16 | GFS |
-| 11h | 10 | 20 | 350° N | 0.0 | 100 | IFS | 2 | 4 | 5° N | 0.0 | 8 | GFS |
-| 12h | 10 | 20 | 355° N | 0.0 | 100 | IFS | 4 | 5 | 13° NNE | 0.0 | 5 | GFS |
-| 13h | 10 | 20 | 357° N | 0.0 | 100 | IFS | 4 | 7 | 15° NNE | 0.0 | 7 | GFS |
-| 14h | 10 | 20 | 356° N | 0.0 | 100 | IFS | 5 | 7 | 15° NNE | 0.0 | 20 | GFS |
-| 15h | 10 | 20 | 353° N | 0.0 | 100 | IFS | 4 | 6 | 13° NNE | 0.0 | 40 | GFS |
-| 16h | 10 | 20 | 348° NNO | 0.0 | 100 | IFS | 4 | 5 | 9° N | 0.0 | 54 | GFS |
-| 17h | 9 | 20 | 343° NNO | 0.0 | 100 | IFS | 4 | 5 | 357° N | 0.0 | 54 | GFS |
-| 18h | 9 | 19 | 338° NNO | 0.0 | 100 | IFS | 3 | 4 | 339° NNO | 0.0 | 48 | GFS |
-| 19h | 8 | 19 | 333° NNO | 0.0 | 100 | IFS | 3 | 3 | 327° NNO | 0.0 | 49 | GFS |
-| 20h | 8 | 18 | 329° NNO | 0.0 | 99 | IFS | 3 | 3 | 322° NO | 0.0 | 66 | GFS |
-| 21h | 6 | 18 | 325° NO | 0.0 | 97 | IFS | 3 | 3 | 325° NO | 0.0 | 90 | GFS |
-| 22h | 6 | 17 | 321° NO | 0.0 | 95 | IFS | 3 | 3 | 328° NNO | 0.0 | 100 | GFS |
-| 23h | 4 | 16 | 316° NO | 0.0 | 93 | IFS | 3 | 3 | 328° NNO | 0.0 | 85 | GFS |
+| 00h | 10 | 19 | 304° NO | 0.1 | 92 | IFS | 0 | 1 | 297° ONO | 0.0 | 25 | GFS |
+| 01h | 10 | 21 | 305° NO | 0.1 | 91 | IFS | 0 | 1 | 243° OSO | 0.0 | 37 | GFS |
+| 02h | 10 | 21 | 306° NO | 0.0 | 92 | IFS | 0 | 1 | 225° SO | 0.0 | 53 | GFS |
+| 03h | 10 | 21 | 306° NO | 0.0 | 93 | IFS | 0 | 1 | 225° SO | 0.0 | 71 | GFS |
+| 04h | 9 | 21 | 307° NO | 0.0 | 95 | IFS | 0 | 1 | 225° SO | 0.0 | 84 | GFS |
+| 05h | 8 | 20 | 307° NO | 0.0 | 97 | IFS | 0 | 1 | 225° SO | 0.0 | 89 | GFS |
+| 06h | 8 | 19 | 307° NO | 0.0 | 99 | IFS | 1 | 1 | 252° OSO | 0.0 | 90 | GFS |
+| 07h | 7 | 18 | 307° NO | 0.0 | 100 | IFS | 1 | 1 | 270° O | 0.0 | 83 | GFS |
+| 08h | 7 | 18 | 307° NO | 0.0 | 100 | IFS | 0 | 1 | 297° ONO | 0.0 | 65 | GFS |
+| 09h | 7 | 17 | 307° NO | 0.0 | 100 | IFS | 0 | 1 | 360° N | 0.0 | 41 | GFS |
+| 10h | 7 | 16 | 306° NO | 0.0 | 99 | IFS | 0 | 1 | 63° ENE | 0.0 | 22 | GFS |
+| 11h | 7 | 15 | 306° NO | 0.0 | 99 | IFS | 1 | 1 | 127° SE | 0.0 | 10 | GFS |
+| 12h | 7 | 14 | 305° NO | 0.0 | 98 | IFS | 2 | 2 | 148° SSE | 0.0 | 3 | GFS |
+| 13h | 7 | 13 | 304° NO | 0.0 | 98 | IFS | 2 | 2 | 151° SSE | 0.0 | 5 | GFS |
+| 14h | 6 | 13 | 303° ONO | 0.0 | 98 | IFS | 2 | 2 | 145° SE | 0.0 | 22 | GFS |
+| 15h | 6 | 13 | 300° ONO | 0.0 | 98 | IFS | 2 | 1 | 135° SE | 0.0 | 49 | GFS |
+| 16h | 5 | 13 | 298° ONO | 0.0 | 99 | IFS | 2 | 1 | 131° SE | 0.0 | 71 | GFS |
+| 17h | 4 | 13 | 293° ONO | 0.0 | 99 | IFS | 1 | 1 | 141° SE | 0.0 | 85 | GFS |
+| 18h | 3 | 13 | 287° ONO | 0.0 | 100 | IFS | 1 | 1 | 191° S | 0.0 | 95 | GFS |
+| 19h | 3 | 13 | 284° ONO | 0.0 | 100 | IFS | 1 | 2 | 225° SO | 0.0 | 100 | GFS |
+| 20h | 2 | 13 | 283° ONO | 0.0 | 100 | IFS | 1 | 2 | 239° OSO | 0.0 | 97 | GFS |
+| 21h | 2 | 12 | 286° ONO | 0.0 | 100 | IFS | 1 | 2 | 261° O | 0.0 | 89 | GFS |
+| 22h | 2 | 12 | 291° ONO | 0.0 | 100 | IFS | 1 | 2 | 261° O | 0.0 | 85 | GFS |
+| 23h | 2 | 12 | 298° ONO | 0.0 | 100 | IFS | 1 | 2 | 243° OSO | 0.0 | 88 | GFS |
 
 ## lun. 28/12/2026 — heure par heure
 
 | Heure | AROMEIFS moy. | AROMEIFS raf. | AROMEIFS dir. | AROMEIFS pluie | AROMEIFS nuages | AROMEIFS modèle | ICONGFS moy. | ICONGFS raf. | ICONGFS dir. | ICONGFS pluie | ICONGFS nuages | ICONGFS modèle |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 00h | 4 | 15 | 308° NO | 0.0 | 88 | IFS | 3 | 3 | 330° NNO | 0.0 | 57 | GFS |
-| 01h | 3 | 14 | 299° ONO | 0.0 | 82 | IFS | 3 | 3 | 330° NNO | 0.0 | 33 | GFS |
-| 02h | 3 | 12 | 292° ONO | 0.0 | 71 | IFS | 3 | 3 | 328° NNO | 0.0 | 20 | GFS |
-| 03h | 2 | 11 | 286° ONO | 0.0 | 56 | IFS | 3 | 2 | 326° NO | 0.0 | 11 | GFS |
-| 04h | 2 | 9 | 285° ONO | 0.0 | 40 | IFS | 3 | 2 | 326° NO | 0.0 | 5 | GFS |
-| 05h | 2 | 8 | 284° ONO | 0.0 | 25 | IFS | 3 | 2 | 332° NNO | 0.0 | 1 | GFS |
-| 06h | 2 | 6 | 283° ONO | 0.0 | 14 | IFS | 3 | 2 | 338° NNO | 0.0 | 0 | GFS |
-| 07h | 2 | 5 | 277° O | 0.0 | 11 | IFS | 3 | 3 | 339° NNO | 0.0 | 0 | GFS |
-| 08h | 1 | 5 | 266° O | 0.0 | 18 | IFS | 3 | 4 | 335° NNO | 0.0 | 0 | GFS |
-| 09h | 1 | 4 | 243° OSO | 0.0 | 33 | IFS | 3 | 6 | 330° NNO | 0.0 | 0 | GFS |
-| 10h | 1 | 4 | 215° SO | 0.0 | 52 | IFS | 3 | 7 | 330° NNO | 0.0 | 0 | GFS |
-| 11h | 1 | 4 | 196° SSO | 0.0 | 72 | IFS | 4 | 8 | 342° NNO | 0.0 | 0 | GFS |
-| 12h | 2 | 5 | 187° S | 0.0 | 89 | IFS | 4 | 9 | 355° N | 0.0 | 0 | GFS |
-| 13h | 2 | 5 | 180° S | 0.0 | 99 | IFS | 5 | 9 | 2° N | 0.0 | 0 | GFS |
-| 14h | 2 | 5 | 180° S | 0.0 | 100 | IFS | 4 | 7 | 5° N | 0.0 | 2 | GFS |
-| 15h | 2 | 6 | 184° S | 0.0 | 98 | IFS | 4 | 5 | 9° N | 0.0 | 4 | GFS |
-| 16h | 1 | 6 | 189° S | 0.0 | 92 | IFS | 3 | 3 | 8° N | 0.0 | 6 | GFS |
-| 17h | 1 | 7 | 202° SSO | 0.0 | 84 | IFS | 2 | 2 | 355° N | 0.0 | 7 | GFS |
-| 18h | 1 | 7 | 216° SO | 0.0 | 78 | IFS | 3 | 2 | 333° NNO | 0.0 | 6 | GFS |
-| 19h | 1 | 7 | 225° SO | 0.0 | 76 | IFS | 3 | 2 | 321° NO | 0.0 | 6 | GFS |
-| 20h | 0 | 7 | 225° SO | 0.0 | 77 | IFS | 3 | 2 | 315° NO | 0.0 | 5 | GFS |
-| 21h | 0 | 6 | 225° SO | 0.0 | 81 | IFS | 2 | 2 | 312° NO | 0.0 | 5 | GFS |
-| 22h | 0 | 5 | 207° SSO | 0.0 | 86 | IFS | 2 | 2 | 311° NO | 0.0 | 4 | GFS |
-| 23h | 0 | 4 | 180° S | 0.0 | 91 | IFS | 2 | 2 | 311° NO | 0.0 | 3 | GFS |
+| 00h | 2 | 11 | 302° ONO | 0.0 | 100 | IFS | 2 | 2 | 221° SO | 0.0 | 95 | GFS |
+| 01h | 2 | 10 | 306° NO | 0.0 | 100 | IFS | 2 | 2 | 211° SSO | 0.0 | 100 | GFS |
+| 02h | 2 | 10 | 308° NO | 0.0 | 100 | IFS | 2 | 2 | 203° SSO | 0.0 | 100 | GFS |
+| 03h | 2 | 8 | 309° NO | 0.0 | 99 | IFS | 3 | 2 | 192° SSO | 0.0 | 100 | GFS |
+| 04h | 2 | 7 | 308° NO | 0.0 | 99 | IFS | 3 | 3 | 188° S | 0.0 | 100 | GFS |
+| 05h | 2 | 6 | 310° NO | 0.0 | 98 | IFS | 3 | 4 | 187° S | 0.6 | 100 | GFS |
+| 06h | 1 | 5 | 309° NO | 0.0 | 97 | IFS | 3 | 6 | 187° S | 0.6 | 100 | GFS |
+| 07h | 2 | 5 | 310° NO | 0.0 | 96 | IFS | 3 | 7 | 183° S | 0.6 | 100 | GFS |
+| 08h | 2 | 6 | 309° NO | 0.0 | 95 | IFS | 3 | 7 | 180° S | 0.4 | 100 | GFS |
+| 09h | 3 | 7 | 310° NO | 0.0 | 93 | IFS | 3 | 7 | 173° S | 0.4 | 100 | GFS |
+| 10h | 4 | 9 | 308° NO | 0.0 | 91 | IFS | 3 | 6 | 166° SSE | 0.4 | 100 | GFS |
+| 11h | 5 | 11 | 308° NO | 0.0 | 89 | IFS | 3 | 6 | 163° SSE | 0.1 | 100 | GFS |
+| 12h | 6 | 13 | 307° NO | 0.0 | 87 | IFS | 4 | 7 | 161° SSE | 0.1 | 100 | GFS |
+| 13h | 6 | 14 | 308° NO | 0.0 | 87 | IFS | 4 | 7 | 162° SSE | 0.1 | 100 | GFS |
+| 14h | 6 | 14 | 310° NO | 0.0 | 89 | IFS | 4 | 6 | 162° SSE | 0.1 | 100 | GFS |
+| 15h | 5 | 13 | 313° NO | 0.0 | 92 | IFS | 4 | 6 | 167° SSE | 0.1 | 100 | GFS |
+| 16h | 4 | 13 | 317° NO | 0.0 | 96 | IFS | 4 | 6 | 170° S | 0.1 | 100 | GFS |
+| 17h | 4 | 12 | 323° NO | 0.0 | 99 | IFS | 4 | 6 | 172° S | 0.0 | 100 | GFS |
+| 18h | 3 | 11 | 329° NNO | 0.0 | 100 | IFS | 4 | 7 | 173° S | 0.0 | 100 | GFS |
+| 19h | 2 | 10 | 333° NNO | 0.0 | 99 | IFS | 4 | 7 | 175° S | 0.0 | 100 | GFS |
+| 20h | 2 | 10 | 330° NNO | 0.0 | 93 | IFS | 5 | 8 | 175° S | 0.0 | 100 | GFS |
+| 21h | 2 | 10 | 319° NO | 0.0 | 84 | IFS | 5 | 8 | 175° S | 0.0 | 100 | GFS |
+| 22h | 2 | 10 | 305° NO | 0.0 | 73 | IFS | 5 | 9 | 176° S | 0.0 | 100 | GFS |
+| 23h | 2 | 10 | 292° ONO | 0.0 | 62 | IFS | 6 | 10 | 176° S | 0.0 | 100 | GFS |
 
 ## mar. 29/12/2026 — heure par heure
 
 | Heure | AROMEIFS moy. | AROMEIFS raf. | AROMEIFS dir. | AROMEIFS pluie | AROMEIFS nuages | AROMEIFS modèle | ICONGFS moy. | ICONGFS raf. | ICONGFS dir. | ICONGFS pluie | ICONGFS nuages | ICONGFS modèle |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 00h | 0 | 3 | 146° SE | 0.0 | 96 | IFS | 2 | 2 | 320° NO | 0.0 | 3 | GFS |
-| 01h | 0 | 2 | 143° SE | 0.0 | 99 | IFS | 1 | 1 | 329° NNO | 0.0 | 3 | GFS |
-| 02h | 1 | 2 | 146° SE | 0.1 | 100 | IFS | 1 | 1 | 326° NO | 0.0 | 3 | GFS |
-| 03h | 1 | 2 | 158° SSE | 0.1 | 100 | IFS | 0 | 1 | 333° NNO | 0.0 | 4 | GFS |
-| 04h | 1 | 3 | 160° SSE | 0.1 | 100 | IFS | 0 | 0 | 270° O | 0.0 | 5 | GFS |
-| 05h | 2 | 3 | 164° SSE | 0.1 | 100 | IFS | 0 | 0 | 180° S | 0.0 | 7 | GFS |
-| 06h | 2 | 4 | 167° SSE | 0.1 | 100 | IFS | 1 | 0 | 180° S | 0.0 | 10 | GFS |
-| 07h | 2 | 4 | 169° S | 0.1 | 100 | IFS | 1 | 1 | 180° S | 0.0 | 12 | GFS |
-| 08h | 3 | 4 | 172° S | 0.1 | 100 | IFS | 0 | 1 | 180° S | 0.0 | 10 | GFS |
-| 09h | 3 | 5 | 172° S | 0.1 | 100 | IFS | 0 | 1 | 27° NNE | 0.0 | 7 | GFS |
-| 10h | 3 | 5 | 174° S | 0.1 | 100 | IFS | 1 | 1 | 18° NNE | 0.0 | 8 | GFS |
-| 11h | 3 | 6 | 176° S | 0.1 | 100 | IFS | 0 | 1 | 90° E | 0.0 | 16 | GFS |
-| 12h | 3 | 6 | 180° S | 0.1 | 100 | IFS | 1 | 1 | 149° SSE | 0.0 | 28 | GFS |
-| 13h | 3 | 6 | 182° S | 0.1 | 100 | IFS | 2 | 1 | 159° SSE | 0.0 | 40 | GFS |
-| 14h | 3 | 7 | 184° S | 0.1 | 100 | IFS | 2 | 1 | 159° SSE | 0.0 | 54 | GFS |
-| 15h | 4 | 7 | 186° S | 0.1 | 100 | IFS | 1 | 1 | 158° SSE | 0.0 | 68 | GFS |
-| 16h | 4 | 7 | 189° S | 0.1 | 100 | IFS | 1 | 1 | 146° SE | 0.0 | 76 | GFS |
-| 17h | 4 | 7 | 189° S | 0.1 | 100 | IFS | 1 | 1 | 90° E | 0.0 | 73 | GFS |
-| 18h | 5 | 8 | 191° S | 0.1 | 100 | IFS | 1 | 1 | 45° NE | 0.0 | 64 | GFS |
-| 19h | 5 | 8 | 192° SSO | 0.1 | 100 | IFS | 1 | 1 | 39° NE | 0.0 | 61 | GFS |
-| 20h | 5 | 9 | 193° SSO | 0.2 | 100 | IFS | 0 | 2 | 63° ENE | 0.0 | 71 | GFS |
-| 21h | 5 | 9 | 195° SSO | 0.2 | 100 | IFS | 1 | 2 | 198° SSO | 0.0 | 88 | GFS |
-| 22h | 5 | 10 | 196° SSO | 0.2 | 100 | IFS | 2 | 2 | 200° SSO | 0.0 | 100 | GFS |
-| 23h | 5 | 11 | 197° SSO | 0.2 | 100 | IFS | 3 | 2 | 197° SSO | 0.0 | 100 | GFS |
+| 00h | 2 | 10 | 282° ONO | 0.0 | 53 | IFS | 6 | 11 | 176° S | 0.0 | 100 | GFS |
+| 01h | 2 | 9 | 279° O | 0.0 | 48 | IFS | 6 | 12 | 176° S | 0.0 | 100 | GFS |
+| 02h | 2 | 9 | 279° O | 0.0 | 48 | IFS | 6 | 13 | 177° S | 0.0 | 100 | GFS |
+| 03h | 2 | 8 | 284° ONO | 0.0 | 51 | IFS | 7 | 15 | 178° S | 0.0 | 100 | GFS |
+| 04h | 2 | 7 | 289° ONO | 0.0 | 57 | IFS | 7 | 16 | 178° S | 0.0 | 100 | GFS |
+| 05h | 2 | 6 | 298° ONO | 0.0 | 63 | IFS | 6 | 16 | 178° S | 0.3 | 100 | GFS |
+| 06h | 2 | 6 | 304° NO | 0.0 | 69 | IFS | 6 | 16 | 180° S | 0.3 | 100 | GFS |
+| 07h | 3 | 5 | 309° NO | 0.0 | 74 | IFS | 6 | 16 | 180° S | 0.3 | 100 | GFS |
+| 08h | 3 | 6 | 310° NO | 0.0 | 77 | IFS | 7 | 16 | 180° S | 0.4 | 100 | GFS |
+| 09h | 4 | 6 | 312° NO | 0.0 | 80 | IFS | 7 | 18 | 180° S | 0.4 | 100 | GFS |
+| 10h | 4 | 7 | 311° NO | 0.0 | 83 | IFS | 8 | 19 | 183° S | 0.4 | 100 | GFS |
+| 11h | 5 | 8 | 312° NO | 0.0 | 85 | IFS | 9 | 21 | 189° S | 0.1 | 100 | GFS |
+| 12h | 5 | 9 | 311° NO | 0.0 | 87 | IFS | 10 | 24 | 195° SSO | 0.1 | 100 | GFS |
+| 13h | 5 | 10 | 311° NO | 0.0 | 88 | IFS | 10 | 26 | 205° SSO | 0.1 | 100 | GFS |
+| 14h | 5 | 10 | 311° NO | 0.0 | 89 | IFS | 8 | 27 | 229° SO | 0.7 | 92 | GFS |
+| 15h | 4 | 11 | 310° NO | 0.0 | 89 | IFS | 9 | 28 | 267° O | 0.7 | 80 | GFS |
+| 16h | 3 | 11 | 309° NO | 0.0 | 89 | IFS | 11 | 29 | 287° ONO | 0.7 | 72 | GFS |
+| 17h | 2 | 12 | 305° NO | 0.0 | 89 | IFS | 12 | 30 | 288° ONO | 0.1 | 71 | GFS |
+| 18h | 0 | 12 | 281° O | 0.0 | 89 | IFS | 12 | 30 | 283° ONO | 0.1 | 72 | GFS |
+| 19h | 0 | 12 | 180° S | 0.0 | 89 | IFS | 12 | 30 | 279° O | 0.1 | 70 | GFS |
+| 20h | 1 | 11 | 162° SSE | 0.0 | 89 | IFS | 12 | 29 | 278° O | 0.0 | 59 | GFS |
+| 21h | 1 | 9 | 162° SSE | 0.0 | 90 | IFS | 13 | 27 | 278° O | 0.0 | 44 | GFS |
+| 22h | 1 | 8 | 160° SSE | 0.0 | 90 | IFS | 13 | 27 | 278° O | 0.0 | 33 | GFS |
+| 23h | 2 | 6 | 167° SSE | 0.0 | 90 | IFS | 13 | 29 | 277° O | 0.0 | 30 | GFS |
 
 ## mer. 30/12/2026 — heure par heure
 
 | Heure | AROMEIFS moy. | AROMEIFS raf. | AROMEIFS dir. | AROMEIFS pluie | AROMEIFS nuages | AROMEIFS modèle | ICONGFS moy. | ICONGFS raf. | ICONGFS dir. | ICONGFS pluie | ICONGFS nuages | ICONGFS modèle |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 00h | 5 | 12 | 197° SSO | 0.2 | 100 | IFS | 3 | 2 | 193° SSO | 0.0 | 100 | GFS |
-| 01h | 5 | 12 | 197° SSO | 0.2 | 100 | IFS | 3 | 2 | 189° S | 0.0 | 100 | GFS |
-| 02h | 5 | 12 | 195° SSO | 1.3 | 100 | IFS | 2 | 2 | 180° S | 0.1 | 100 | GFS |
-| 03h | 5 | 11 | 191° S | 1.3 | 100 | IFS | 2 | 2 | 165° SSE | 0.1 | 100 | GFS |
-| 04h | 4 | 10 | 185° S | 1.3 | 100 | IFS | 2 | 1 | 156° SSE | 0.1 | 100 | GFS |
-| 05h | 4 | 10 | 181° S | 1.3 | 100 | IFS | 1 | 1 | 153° SSE | 0.0 | 100 | GFS |
-| 06h | 4 | 9 | 180° S | 1.3 | 100 | IFS | 0 | 2 | 135° SE | 0.0 | 100 | GFS |
-| 07h | 4 | 9 | 186° S | 1.3 | 100 | IFS | 1 | 3 | 18° NNE | 0.0 | 100 | GFS |
-| 08h | 3 | 10 | 208° SSO | 0.6 | 100 | IFS | 2 | 5 | 13° NNE | 0.4 | 100 | GFS |
-| 09h | 4 | 12 | 243° OSO | 0.6 | 100 | IFS | 3 | 9 | 15° NNE | 0.4 | 100 | GFS |
-| 10h | 5 | 13 | 267° O | 0.6 | 100 | IFS | 4 | 12 | 13° NNE | 0.4 | 100 | GFS |
-| 11h | 7 | 15 | 277° O | 0.6 | 100 | IFS | 6 | 14 | 4° N | 0.0 | 100 | GFS |
-| 12h | 9 | 17 | 282° ONO | 0.6 | 100 | IFS | 7 | 17 | 357° N | 0.0 | 100 | GFS |
-| 13h | 9 | 18 | 284° ONO | 0.6 | 98 | IFS | 8 | 18 | 353° N | 0.0 | 100 | GFS |
-| 14h | 9 | 18 | 285° ONO | 0.1 | 95 | IFS | 8 | 18 | 351° N | 0.0 | 100 | GFS |
-| 15h | 8 | 18 | 285° ONO | 0.1 | 91 | IFS | 7 | 18 | 350° N | 0.0 | 100 | GFS |
-| 16h | 7 | 18 | 284° ONO | 0.1 | 86 | IFS | 6 | 17 | 349° N | 0.0 | 100 | GFS |
-| 17h | 5 | 18 | 280° O | 0.1 | 81 | IFS | 6 | 16 | 350° N | 0.0 | 100 | GFS |
-| 18h | 3 | 18 | 270° O | 0.1 | 78 | IFS | 5 | 15 | 356° N | 0.0 | 100 | GFS |
-| 19h | 3 | 17 | 252° OSO | 0.1 | 76 | IFS | 4 | 13 | 358° N | 0.0 | 100 | GFS |
-| 20h | 2 | 16 | 231° SO | 0.0 | 77 | IFS | 4 | 12 | 357° N | 0.0 | 100 | GFS |
-| 21h | 3 | 15 | 212° SSO | 0.0 | 80 | IFS | 4 | 12 | 355° N | 0.0 | 100 | GFS |
-| 22h | 4 | 14 | 203° SSO | 0.0 | 84 | IFS | 4 | 11 | 351° N | 0.0 | 100 | GFS |
-| 23h | 5 | 12 | 197° SSO | 0.0 | 88 | IFS | 2 | 9 | 342° NNO | 0.0 | 100 | GFS |
+| 00h | 2 | 5 | 168° SSE | 0.0 | 91 | IFS | 13 | 32 | 276° O | 0.0 | 30 | GFS |
+| 01h | 2 | 4 | 172° S | 0.0 | 91 | IFS | 13 | 34 | 276° O | 0.0 | 30 | GFS |
+| 02h | 2 | 4 | 176° S | 0.1 | 92 | IFS | 13 | 33 | 279° O | 0.0 | 26 | GFS |
+| 03h | 3 | 5 | 178° S | 0.1 | 92 | IFS | 12 | 32 | 283° ONO | 0.0 | 20 | GFS |
+| 04h | 4 | 6 | 180° S | 0.1 | 93 | IFS | 12 | 31 | 286° ONO | 0.0 | 19 | GFS |
+| 05h | 4 | 7 | 183° S | 0.1 | 94 | IFS | 12 | 31 | 288° ONO | 0.2 | 24 | GFS |
+| 06h | 4 | 8 | 184° S | 0.1 | 94 | IFS | 12 | 33 | 289° ONO | 0.2 | 34 | GFS |
+| 07h | 5 | 8 | 186° S | 0.1 | 95 | IFS | 13 | 34 | 290° ONO | 0.2 | 46 | GFS |
+| 08h | 5 | 8 | 187° S | 0.1 | 96 | IFS | 15 | 36 | 289° ONO | 0.4 | 66 | GFS |
+| 09h | 5 | 8 | 187° S | 0.1 | 98 | IFS | 17 | 38 | 288° ONO | 0.4 | 89 | GFS |
+| 10h | 5 | 8 | 186° S | 0.1 | 99 | IFS | 18 | 38 | 289° ONO | 0.4 | 100 | GFS |
+| 11h | 4 | 8 | 187° S | 0.1 | 100 | IFS | 18 | 35 | 294° ONO | 0.0 | 88 | GFS |
+| 12h | 4 | 9 | 192° SSO | 0.1 | 100 | IFS | 17 | 32 | 302° ONO | 0.0 | 64 | GFS |
+| 13h | 4 | 9 | 202° SSO | 0.1 | 100 | IFS | 16 | 28 | 308° NO | 0.0 | 45 | GFS |
+| 14h | 3 | 10 | 224° SO | 0.3 | 97 | IFS | 14 | 26 | 310° NO | 0.0 | 38 | GFS |
+| 15h | 4 | 12 | 254° OSO | 0.3 | 93 | IFS | 12 | 25 | 311° NO | 0.0 | 36 | GFS |
+| 16h | 5 | 14 | 275° O | 0.3 | 87 | IFS | 11 | 24 | 311° NO | 0.0 | 38 | GFS |
+| 17h | 7 | 16 | 287° ONO | 0.3 | 82 | IFS | 10 | 22 | 313° NO | 0.0 | 42 | GFS |
+| 18h | 8 | 18 | 293° ONO | 0.3 | 78 | IFS | 9 | 20 | 312° NO | 0.0 | 49 | GFS |
+| 19h | 9 | 19 | 296° ONO | 0.3 | 76 | IFS | 9 | 19 | 312° NO | 0.0 | 59 | GFS |
+| 20h | 10 | 19 | 298° ONO | 0.0 | 76 | IFS | 8 | 18 | 312° NO | 0.1 | 73 | GFS |
+| 21h | 9 | 19 | 298° ONO | 0.0 | 78 | IFS | 8 | 19 | 311° NO | 0.1 | 89 | GFS |
+| 22h | 8 | 18 | 299° ONO | 0.0 | 81 | IFS | 8 | 19 | 309° NO | 0.1 | 100 | GFS |
+| 23h | 8 | 18 | 300° ONO | 0.0 | 85 | IFS | 8 | 20 | 306° NO | 0.1 | 100 | GFS |
 
 ## jeu. 31/12/2026 — heure par heure
 
 | Heure | AROMEIFS moy. | AROMEIFS raf. | AROMEIFS dir. | AROMEIFS pluie | AROMEIFS nuages | AROMEIFS modèle | ICONGFS moy. | ICONGFS raf. | ICONGFS dir. | ICONGFS pluie | ICONGFS nuages | ICONGFS modèle |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 00h | 6 | 12 | 192° SSO | 0.0 | 92 | IFS | 1 | 7 | 217° SO | 0.0 | 100 | GFS |
-| 01h | 7 | 12 | 189° S | 0.0 | 95 | IFS | 2 | 5 | 189° S | 0.0 | 100 | GFS |
-| 02h | 9 | 14 | 184° S | 0.0 | 97 | IFS | 2 | 4 | 175° S | 0.0 | 100 | GFS |
-| 03h | 11 | 18 | 181° S | 0.0 | 98 | IFS | 2 | 2 | 144° SE | 0.0 | 100 | GFS |
-| 04h | 13 | 21 | 179° S | 0.0 | 99 | IFS | 2 | 2 | 120° ESE | 0.0 | 100 | GFS |
-| 05h | 15 | 25 | 177° S | 0.0 | 99 | IFS | 2 | 2 | 131° SE | 0.0 | 98 | GFS |
-| 06h | 17 | 29 | 177° S | 0.0 | 100 | IFS | 2 | 2 | 151° SSE | 0.0 | 94 | GFS |
-| 07h | 18 | 32 | 178° S | 0.0 | 100 | IFS | 2 | 2 | 165° SSE | 0.0 | 87 | GFS |
-| 08h | 18 | 34 | 181° S | 0.5 | 100 | IFS | 2 | 2 | 169° S | 0.0 | 74 | GFS |
-| 09h | 17 | 35 | 185° S | 0.5 | 100 | IFS | 1 | 2 | 172° S | 0.0 | 56 | GFS |
-| 10h | 16 | 36 | 191° S | 0.5 | 100 | IFS | 1 | 2 | 171° S | 0.0 | 41 | GFS |
-| 11h | 15 | 37 | 198° SSO | 0.5 | 100 | IFS | 2 | 3 | 162° SSE | 0.0 | 29 | GFS |
-| 12h | 14 | 38 | 204° SSO | 0.5 | 100 | IFS | 3 | 4 | 159° SSE | 0.0 | 18 | GFS |
-| 13h | 13 | 38 | 209° SSO | 0.5 | 100 | IFS | 3 | 4 | 159° SSE | 0.0 | 10 | GFS |
-| 14h | 12 | 38 | 210° SSO | 0.2 | 93 | IFS | 3 | 4 | 163° SSE | 0.0 | 5 | GFS |
-| 15h | 11 | 37 | 209° SSO | 0.2 | 82 | IFS | 3 | 3 | 168° SSE | 0.0 | 2 | GFS |
-| 16h | 10 | 36 | 207° SSO | 0.2 | 70 | IFS | 2 | 2 | 175° S | 0.0 | 0 | GFS |
-| 17h | 9 | 35 | 203° SSO | 0.2 | 57 | IFS | 2 | 2 | 187° S | 0.0 | 0 | GFS |
-| 18h | 8 | 33 | 199° SSO | 0.2 | 47 | IFS | 1 | 1 | 225° SO | 0.0 | 0 | GFS |
-| 19h | 7 | 31 | 196° SSO | 0.2 | 41 | IFS | 1 | 1 | 270° O | 0.0 | 0 | GFS |
-| 20h | 6 | 29 | 198° SSO | 0.0 | 40 | IFS | 1 | 1 | 259° O | 0.0 | 0 | GFS |
-| 21h | 5 | 25 | 201° SSO | 0.0 | 42 | IFS | 1 | 2 | 231° SO | 0.0 | 0 | GFS |
-| 22h | 5 | 21 | 208° SSO | 0.0 | 46 | IFS | 2 | 2 | 216° SO | 0.0 | 0 | GFS |
-| 23h | 4 | 18 | 215° SO | 0.0 | 51 | IFS | 2 | 2 | 209° SSO | 0.0 | 1 | GFS |
+| 00h | 7 | 17 | 301° ONO | 0.0 | 88 | IFS | 8 | 21 | 304° NO | 0.1 | 100 | GFS |
+| 01h | 6 | 16 | 303° ONO | 0.0 | 91 | IFS | 8 | 22 | 302° ONO | 0.1 | 100 | GFS |
+| 02h | 6 | 16 | 308° NO | 0.1 | 93 | IFS | 8 | 21 | 303° ONO | 0.1 | 100 | GFS |
+| 03h | 6 | 15 | 314° NO | 0.1 | 95 | IFS | 7 | 20 | 308° NO | 0.1 | 100 | GFS |
+| 04h | 6 | 14 | 321° NO | 0.1 | 97 | IFS | 6 | 18 | 311° NO | 0.1 | 100 | GFS |
+| 05h | 6 | 13 | 327° NNO | 0.1 | 98 | IFS | 4 | 15 | 313° NO | 0.1 | 100 | GFS |
+| 06h | 7 | 13 | 332° NNO | 0.1 | 99 | IFS | 2 | 12 | 311° NO | 0.1 | 100 | GFS |
+| 07h | 7 | 13 | 336° NNO | 0.1 | 100 | IFS | 0 | 9 | 270° O | 0.1 | 100 | GFS |
+| 08h | 8 | 13 | 338° NNO | 0.0 | 100 | IFS | 1 | 7 | 171° S | 0.3 | 100 | GFS |
+| 09h | 9 | 15 | 340° NNO | 0.0 | 100 | IFS | 2 | 5 | 175° S | 0.3 | 100 | GFS |
+| 10h | 10 | 16 | 341° NNO | 0.0 | 100 | IFS | 3 | 4 | 172° S | 0.3 | 100 | GFS |
+| 11h | 10 | 18 | 341° NNO | 0.0 | 100 | IFS | 3 | 4 | 170° S | 0.0 | 100 | GFS |
+| 12h | 11 | 19 | 341° NNO | 0.0 | 100 | IFS | 3 | 4 | 167° SSE | 0.0 | 100 | GFS |
+| 13h | 11 | 20 | 341° NNO | 0.0 | 99 | IFS | 4 | 4 | 167° SSE | 0.0 | 100 | GFS |
+| 14h | 11 | 20 | 341° NNO | 0.0 | 98 | IFS | 4 | 6 | 169° S | 0.0 | 100 | GFS |
+| 15h | 11 | 21 | 340° NNO | 0.0 | 97 | IFS | 5 | 9 | 173° S | 0.0 | 100 | GFS |
+| 16h | 11 | 21 | 339° NNO | 0.0 | 96 | IFS | 6 | 10 | 174° S | 0.0 | 100 | GFS |
+| 17h | 11 | 21 | 338° NNO | 0.0 | 94 | IFS | 6 | 10 | 172° S | 0.0 | 100 | GFS |
+| 18h | 10 | 21 | 338° NNO | 0.0 | 93 | IFS | 5 | 10 | 171° S | 0.0 | 100 | GFS |
+| 19h | 10 | 21 | 337° NNO | 0.0 | 93 | IFS | 5 | 9 | 169° S | 0.0 | 100 | GFS |
+| 20h | 9 | 21 | 336° NNO | 0.0 | 94 | IFS | 5 | 10 | 169° S | 0.0 | 100 | GFS |
+| 21h | 8 | 21 | 337° NNO | 0.0 | 97 | IFS | 5 | 10 | 170° S | 0.0 | 100 | GFS |
+| 22h | 6 | 20 | 337° NNO | 0.0 | 100 | IFS | 5 | 10 | 172° S | 0.0 | 100 | GFS |
+| 23h | 5 | 20 | 338° NNO | 0.0 | 100 | IFS | 5 | 10 | 176° S | 0.0 | 100 | GFS |
 
 ## ven. 01/01/2027 — heure par heure
 
 | Heure | AROMEIFS moy. | AROMEIFS raf. | AROMEIFS dir. | AROMEIFS pluie | AROMEIFS nuages | AROMEIFS modèle | ICONGFS moy. | ICONGFS raf. | ICONGFS dir. | ICONGFS pluie | ICONGFS nuages | ICONGFS modèle |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 00h | 4 | 15 | 222° SO | 0.0 | 54 | IFS | 2 | 2 | 207° SSO | 0.0 | 1 | GFS |
-| 01h | 4 | 12 | 226° SO | 0.0 | 55 | IFS | 2 | 2 | 200° SSO | 0.0 | 3 | GFS |
-| 02h | 4 | 10 | 227° SO | 0.0 | 52 | IFS | 2 | 2 | 195° SSO | 0.0 | 7 | GFS |
-| 03h | 4 | 9 | 226° SO | 0.0 | 45 | IFS | 2 | 2 | 191° S | 0.0 | 11 | GFS |
-| 04h | 3 | 8 | 223° SO | 0.0 | 37 | IFS | 2 | 2 | 186° S | 0.0 | 13 | GFS |
-| 05h | 3 | 7 | 217° SO | 0.0 | 30 | IFS | 1 | 1 | 180° S | 0.0 | 10 | GFS |
-| 06h | 3 | 7 | 208° SSO | 0.0 | 25 | IFS | 1 | 1 | 162° SSE | 0.0 | 4 | GFS |
-| 07h | 4 | 8 | 201° SSO | 0.0 | 25 | IFS | 0 | 0 | 135° SE | 0.0 | 0 | GFS |
-| 08h | 4 | 9 | 195° SSO | 0.2 | 30 | IFS | 0 | 0 | 90° E | 0.0 | 0 | GFS |
-| 09h | 6 | 11 | 191° S | 0.2 | 39 | IFS | 0 | 0 | 45° NE | 0.0 | 1 | GFS |
-| 10h | 8 | 13 | 187° S | 0.2 | 51 | IFS | 0 | 0 | 45° NE | 0.0 | 2 | GFS |
-| 11h | 9 | 16 | 186° S | 0.2 | 63 | IFS | 1 | 0 | 72° ENE | 0.0 | 3 | GFS |
-| 12h | 10 | 18 | 185° S | 0.2 | 74 | IFS | 1 | 1 | 79° E | 0.0 | 5 | GFS |
-| 13h | 11 | 20 | 185° S | 0.2 | 82 | IFS | 1 | 1 | 81° E | 0.0 | 6 | GFS |
-| 14h | 11 | 21 | 185° S | 0.2 | 87 | IFS | 1 | 1 | 63° ENE | 0.0 | 8 | GFS |
-| 15h | 10 | 21 | 185° S | 0.2 | 91 | IFS | 2 | 1 | 45° NE | 0.0 | 9 | GFS |
-| 16h | 10 | 21 | 185° S | 0.2 | 94 | IFS | 2 | 1 | 27° NNE | 0.0 | 10 | GFS |
-| 17h | 9 | 21 | 186° S | 0.2 | 96 | IFS | 2 | 2 | 360° N | 0.0 | 9 | GFS |
-| 18h | 8 | 21 | 187° S | 0.2 | 98 | IFS | 2 | 2 | 338° NNO | 0.0 | 7 | GFS |
-| 19h | 7 | 21 | 188° S | 0.2 | 99 | IFS | 2 | 2 | 325° NO | 0.0 | 5 | GFS |
-| 20h | 7 | 21 | 188° S | 0.9 | 100 | IFS | 2 | 2 | 322° NO | 0.0 | 5 | GFS |
-| 21h | 6 | 22 | 190° S | 0.9 | 100 | IFS | 2 | 2 | 324° NO | 0.0 | 6 | GFS |
-| 22h | 6 | 22 | 191° S | 0.9 | 100 | IFS | 1 | 1 | 333° NNO | 0.0 | 6 | GFS |
-| 23h | 5 | 22 | 193° SSO | 0.9 | 100 | IFS | 1 | 1 | 338° NNO | 0.0 | 6 | GFS |
+| 00h | 4 | 19 | 337° NNO | 0.0 | 100 | IFS | 5 | 10 | 180° S | 0.0 | 100 | GFS |
+| 01h | 3 | 18 | 332° NNO | 0.0 | 100 | IFS | 5 | 10 | 182° S | 0.0 | 100 | GFS |
+| 02h | 3 | 18 | 321° NO | 0.0 | 92 | IFS | 4 | 10 | 182° S | 0.0 | 100 | GFS |
+| 03h | 3 | 16 | 308° NO | 0.0 | 80 | IFS | 4 | 9 | 180° S | 0.0 | 100 | GFS |
+| 04h | 3 | 15 | 297° ONO | 0.0 | 65 | IFS | 4 | 9 | 180° S | 0.0 | 100 | GFS |
+| 05h | 4 | 14 | 292° ONO | 0.0 | 51 | IFS | 4 | 8 | 182° S | 0.0 | 100 | GFS |
+| 06h | 5 | 13 | 288° ONO | 0.0 | 41 | IFS | 4 | 8 | 185° S | 0.0 | 99 | GFS |
+| 07h | 5 | 12 | 287° ONO | 0.0 | 37 | IFS | 5 | 8 | 187° S | 0.0 | 99 | GFS |
+| 08h | 5 | 12 | 288° ONO | 0.0 | 41 | IFS | 5 | 8 | 185° S | 0.0 | 99 | GFS |
+| 09h | 4 | 12 | 291° ONO | 0.0 | 50 | IFS | 4 | 8 | 182° S | 0.0 | 100 | GFS |
+| 10h | 4 | 12 | 297° ONO | 0.0 | 63 | IFS | 4 | 8 | 180° S | 0.0 | 100 | GFS |
+| 11h | 3 | 13 | 303° ONO | 0.0 | 77 | IFS | 4 | 7 | 177° S | 0.0 | 100 | GFS |
+| 12h | 3 | 13 | 311° NO | 0.0 | 90 | IFS | 4 | 6 | 177° S | 0.0 | 100 | GFS |
+| 13h | 2 | 13 | 313° NO | 0.0 | 98 | IFS | 4 | 5 | 175° S | 0.0 | 100 | GFS |
+| 14h | 2 | 12 | 308° NO | 0.0 | 100 | IFS | 4 | 5 | 171° S | 0.0 | 100 | GFS |
+| 15h | 1 | 11 | 287° ONO | 0.0 | 100 | IFS | 4 | 4 | 171° S | 0.0 | 100 | GFS |
+| 16h | 1 | 10 | 221° SO | 0.0 | 100 | IFS | 3 | 4 | 169° S | 0.0 | 100 | GFS |
+| 17h | 2 | 9 | 193° SSO | 0.0 | 100 | IFS | 3 | 4 | 176° S | 0.0 | 100 | GFS |
+| 18h | 2 | 9 | 184° S | 0.0 | 100 | IFS | 3 | 3 | 187° S | 0.0 | 100 | GFS |
+| 19h | 3 | 8 | 180° S | 0.0 | 100 | IFS | 3 | 3 | 194° SSO | 0.0 | 100 | GFS |
+| 20h | 4 | 8 | 179° S | 0.0 | 100 | IFS | 3 | 3 | 202° SSO | 0.0 | 82 | GFS |
+| 21h | 4 | 8 | 180° S | 0.0 | 100 | IFS | 3 | 3 | 207° SSO | 0.0 | 57 | GFS |
+| 22h | 5 | 9 | 181° S | 0.0 | 100 | IFS | 3 | 3 | 208° SSO | 0.0 | 36 | GFS |
+| 23h | 5 | 10 | 182° S | 0.0 | 100 | IFS | 3 | 2 | 207° SSO | 0.0 | 23 | GFS |
 
 ## sam. 02/01/2027 — heure par heure
 
 | Heure | AROMEIFS moy. | AROMEIFS raf. | AROMEIFS dir. | AROMEIFS pluie | AROMEIFS nuages | AROMEIFS modèle | ICONGFS moy. | ICONGFS raf. | ICONGFS dir. | ICONGFS pluie | ICONGFS nuages | ICONGFS modèle |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 00h | 5 | 22 | 195° SSO | 0.9 | 100 | IFS | 1 | 1 | 338° NNO | 0.0 | 6 | GFS |
-| 01h | 4 | 21 | 198° SSO | 0.9 | 100 | IFS | 1 | 1 | 333° NNO | 0.0 | 5 | GFS |
-| 02h | 4 | 20 | 201° SSO | 0.0 | 100 | IFS | 1 | 1 | 326° NO | 0.0 | 4 | GFS |
-| 03h | 4 | 17 | 202° SSO | 0.0 | 99 | IFS | 1 | 1 | 326° NO | 0.0 | 3 | GFS |
-| 04h | 4 | 15 | 204° SSO | 0.0 | 99 | IFS | 0 | 1 | 315° NO | 0.0 | 2 | GFS |
-| 05h | 4 | 12 | 207° SSO | 0.0 | 99 | IFS | 0 | 1 | 270° O | 0.0 | 1 | GFS |
-| 06h | 4 | 10 | 211° SSO | 0.0 | 98 | IFS | 0 | 1 | 225° SO | 0.0 | 0 | GFS |
-| 07h | 4 | 9 | 218° SO | 0.0 | 98 | IFS | 1 | 1 | 207° SSO | 0.0 | 0 | GFS |
-| 08h | 4 | 9 | 228° SO | 0.1 | 98 | IFS | 1 | 1 | 189° S | 0.0 | 0 | GFS |
-| 09h | 5 | 10 | 240° OSO | 0.1 | 98 | IFS | 1 | 2 | 180° S | 0.0 | 0 | GFS |
-| 10h | 6 | 12 | 249° OSO | 0.1 | 98 | IFS | 2 | 2 | 173° S | 0.0 | 0 | GFS |
-| 11h | 7 | 14 | 256° OSO | 0.1 | 99 | IFS | 2 | 2 | 157° SSE | 0.0 | 0 | GFS |
-| 12h | 8 | 16 | 260° O | 0.1 | 99 | IFS | 2 | 1 | 140° SE | 0.0 | 0 | GFS |
-| 13h | 8 | 17 | 263° O | 0.1 | 99 | IFS | 2 | 1 | 120° ESE | 0.0 | 0 | GFS |
-| 14h |  |  |  |  |  |  | 1 | 1 | 106° ESE | 0.0 | 1 | GFS |
-| 15h |  |  |  |  |  |  | 1 | 1 | 90° E | 0.0 | 2 | GFS |
-| 16h |  |  |  |  |  |  | 1 | 1 | 79° E | 0.0 | 3 | GFS |
-| 17h |  |  |  |  |  |  | 0 | 1 | 90° E | 0.0 | 6 | GFS |
-| 18h |  |  |  |  |  |  | 1 | 2 | 225° SO | 0.0 | 9 | GFS |
-| 19h |  |  |  |  |  |  | 2 | 2 | 230° SO | 0.0 | 11 | GFS |
-| 20h |  |  |  |  |  |  | 2 | 2 | 225° SO | 0.0 | 11 | GFS |
-| 21h |  |  |  |  |  |  | 2 | 2 | 216° SO | 0.0 | 11 | GFS |
-| 22h |  |  |  |  |  |  | 2 | 2 | 207° SSO | 0.0 | 12 | GFS |
-| 23h |  |  |  |  |  |  | 2 | 2 | 204° SSO | 0.0 | 14 | GFS |
+| 00h | 6 | 10 | 182° S | 0.0 | 100 | IFS | 2 | 2 | 203° SSO | 0.0 | 14 | GFS |
+| 01h | 6 | 10 | 182° S | 0.0 | 100 | IFS | 2 | 2 | 198° SSO | 0.0 | 12 | GFS |
+| 02h | 6 | 10 | 181° S | 0.3 | 100 | IFS | 2 | 2 | 198° SSO | 0.0 | 21 | GFS |
+| 03h | 6 | 11 | 179° S | 0.3 | 100 | IFS | 3 | 2 | 201° SSO | 0.0 | 37 | GFS |
+| 04h | 6 | 11 | 176° S | 0.3 | 100 | IFS | 3 | 2 | 200° SSO | 0.0 | 52 | GFS |
+| 05h | 6 | 11 | 174° S | 0.3 | 100 | IFS | 3 | 2 | 198° SSO | 0.0 | 65 | GFS |
+| 06h | 6 | 11 | 172° S | 0.3 | 100 | IFS | 3 | 3 | 198° SSO | 0.0 | 76 | GFS |
+| 07h | 5 | 11 | 172° S | 0.3 | 100 | IFS | 3 | 3 | 197° SSO | 0.0 | 86 | GFS |
+| 08h | 5 | 11 | 172° S | 0.4 | 100 | IFS | 3 | 4 | 193° SSO | 0.0 | 93 | GFS |
+| 09h | 5 | 10 | 175° S | 0.4 | 100 | IFS | 3 | 6 | 190° S | 0.0 | 97 | GFS |
+| 10h | 4 | 10 | 180° S | 0.4 | 100 | IFS | 4 | 7 | 186° S | 0.0 | 100 | GFS |
+| 11h | 4 | 10 | 186° S | 0.4 | 100 | IFS | 4 | 8 | 180° S | 0.0 | 100 | GFS |
+| 12h | 4 | 9 | 191° S | 0.4 | 100 | IFS | 5 | 9 | 176° S | 0.0 | 100 | GFS |
+| 13h | 4 | 9 | 194° SSO | 0.4 | 100 | IFS | 6 | 10 | 174° S | 0.0 | 100 | GFS |
+| 14h | 3 | 9 | 196° SSO | 1.2 | 92 | IFS | 6 | 11 | 172° S | 0.0 | 100 | GFS |
+| 15h | 4 | 10 | 198° SSO | 1.2 | 81 | IFS | 6 | 11 | 172° S | 0.0 | 100 | GFS |
+| 16h | 4 | 10 | 197° SSO | 1.2 | 68 | IFS | 5 | 12 | 174° S | 0.0 | 100 | GFS |
+| 17h | 4 | 10 | 197° SSO | 1.2 | 56 | IFS | 5 | 11 | 178° S | 0.0 | 100 | GFS |
+| 18h | 4 | 11 | 196° SSO | 1.2 | 45 | IFS | 6 | 10 | 184° S | 0.0 | 100 | GFS |
+| 19h | 4 | 12 | 193° SSO | 1.2 | 38 | IFS | 6 | 10 | 188° S | 0.0 | 100 | GFS |
+| 20h | 5 | 12 | 190° S | 0.0 | 36 | IFS | 6 | 9 | 190° S | 0.0 | 99 | GFS |
+| 21h | 6 | 13 | 187° S | 0.0 | 36 | IFS | 6 | 9 | 190° S | 0.0 | 97 | GFS |
+| 22h | 7 | 14 | 185° S | 0.0 | 39 | IFS | 6 | 9 | 190° S | 0.0 | 90 | GFS |
+| 23h | 8 | 15 | 183° S | 0.0 | 43 | IFS | 6 | 10 | 192° SSO | 0.0 | 75 | GFS |
+
+## dim. 03/01/2027 — heure par heure
+
+| Heure | AROMEIFS moy. | AROMEIFS raf. | AROMEIFS dir. | AROMEIFS pluie | AROMEIFS nuages | AROMEIFS modèle | ICONGFS moy. | ICONGFS raf. | ICONGFS dir. | ICONGFS pluie | ICONGFS nuages | ICONGFS modèle |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 00h | 9 | 16 | 182° S | 0.0 | 46 | IFS | 6 | 11 | 193° SSO | 0.0 | 55 | GFS |
+| 01h | 10 | 17 | 181° S | 0.0 | 48 | IFS | 6 | 12 | 194° SSO | 0.0 | 40 | GFS |
+| 02h |  |  |  |  |  |  | 6 | 13 | 196° SSO | 0.0 | 33 | GFS |
+| 03h |  |  |  |  |  |  | 7 | 14 | 195° SSO | 0.0 | 32 | GFS |
+| 04h |  |  |  |  |  |  | 7 | 14 | 194° SSO | 0.0 | 32 | GFS |
+| 05h |  |  |  |  |  |  | 7 | 14 | 194° SSO | 0.0 | 34 | GFS |
+| 06h |  |  |  |  |  |  | 7 | 14 | 193° SSO | 0.0 | 38 | GFS |
+| 07h |  |  |  |  |  |  | 7 | 14 | 191° S | 0.0 | 45 | GFS |
+| 08h |  |  |  |  |  |  | 7 | 16 | 191° S | 0.0 | 58 | GFS |
+| 09h |  |  |  |  |  |  | 7 | 19 | 190° S | 0.0 | 73 | GFS |
+| 10h |  |  |  |  |  |  | 7 | 21 | 188° S | 0.0 | 86 | GFS |
+| 11h |  |  |  |  |  |  | 8 | 22 | 184° S | 0.0 | 93 | GFS |
+| 12h |  |  |  |  |  |  | 8 | 22 | 180° S | 0.0 | 97 | GFS |
+| 13h |  |  |  |  |  |  | 9 | 22 | 178° S | 0.0 | 100 | GFS |
+| 14h |  |  |  |  |  |  | 9 | 22 | 178° S | 0.0 | 100 | GFS |
+| 15h |  |  |  |  |  |  | 10 | 23 | 178° S | 0.0 | 100 | GFS |
+| 16h |  |  |  |  |  |  | 10 | 22 | 179° S | 0.0 | 100 | GFS |
+| 17h |  |  |  |  |  |  | 9 | 21 | 181° S | 0.0 | 100 | GFS |
+| 18h |  |  |  |  |  |  | 7 | 18 | 186° S | 0.0 | 99 | GFS |
+| 19h |  |  |  |  |  |  | 6 | 16 | 189° S | 0.0 | 99 | GFS |
+| 20h |  |  |  |  |  |  | 6 | 15 | 187° S | 0.1 | 99 | GFS |
+| 21h |  |  |  |  |  |  | 6 | 15 | 184° S | 0.1 | 100 | GFS |
+| 22h |  |  |  |  |  |  | 6 | 15 | 182° S | 0.1 | 100 | GFS |
+| 23h |  |  |  |  |  |  | 6 | 14 | 182° S | 0.1 | 100 | GFS |
