@@ -1,9 +1,9 @@
 {
-  "last_update_at": "2026-12-21T14:19:48+01:00",
-  "last_update_label": "21/12/2026 14:19",
+  "last_update_at": "2026-12-22T00:41:17+01:00",
+  "last_update_label": "22/12/2026 00:41",
   "timezone": "Europe/Paris",
-  "run_id": "2026-12-21T06:15:00+01:00",
-  "n_ok": 113,
-  "n_partial": 13,
+  "run_id": "2026-12-21T18:15:00+01:00",
+  "n_ok": 108,
+  "n_partial": 18,
   "n_failed": 0
 }
