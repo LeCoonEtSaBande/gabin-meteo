@@ -1,13 +1,13 @@
 {
-  "run_id": "2026-12-28T18:15:00+01:00",
-  "fetched_at": "2026-12-29T02:10:10+01:00",
-  "last_update_at": "2026-12-29T02:10:10+01:00",
-  "last_update_label": "29/12/2026 02:10",
+  "run_id": "2026-12-29T06:15:00+01:00",
+  "fetched_at": "2026-12-29T14:46:24+01:00",
+  "last_update_at": "2026-12-29T14:46:24+01:00",
+  "last_update_label": "29/12/2026 14:46",
   "timezone": "Europe/Paris",
-  "n_forecast_rows": 21474,
-  "n_ok": 108,
-  "n_partial": 18,
+  "n_forecast_rows": 22842,
+  "n_ok": 126,
+  "n_partial": 0,
   "n_failed": 0,
-  "nulls_replaced_by_zero": 108,
+  "nulls_replaced_by_zero": 0,
   "failed": []
 }
