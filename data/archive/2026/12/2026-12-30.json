@@ -1,0 +1,24 @@
+{
+  "target_day": "2026-12-30",
+  "snapshot_at": "2026-12-30T00:00:00+01:00",
+  "valid_from": "2026-12-30T01:00",
+  "valid_to": "2026-12-31T00:00",
+  "models": [
+    "AROMEHD",
+    "ICONCH1"
+  ],
+  "collecte_run_id": "2026-12-29T18:15:00+01:00",
+  "collecte_fetched_at": "2026-12-29T23:45:36+01:00",
+  "collecte_commit": "6b1d66d50ba9",
+  "runs_used": [
+    {
+      "collecte_run_id": "2026-12-29T18:15:00+01:00",
+      "collecte_fetched_at": "2026-12-29T23:45:36+01:00",
+      "collecte_commit": "6b1d66d50ba9",
+      "dossier": "current"
+    }
+  ],
+  "missing": [],
+  "incomplete": {},
+  "archived_at": "2026-12-30T04:25:59+01:00"
+}
